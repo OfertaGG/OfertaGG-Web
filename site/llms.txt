@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 29 de noviembre de 2026. 675 juegos.
+Precios comprobados el 30 de noviembre de 2026. 700 juegos.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -29,7 +29,7 @@ Precios comprobados el 29 de noviembre de 2026. 675 juegos.
 - [Black Friday 2026 juegos: ofertas en claves de PC, Xbox, PS y Switch](https://ofertagg.com/black-friday/)
 
 ## Juegos populares (precio más barato de la clave de Steam)
-- [Terraria](https://ofertagg.com/juego/terraria/): desde 6,39 € en Loaded
+- [Terraria](https://ofertagg.com/juego/terraria/): desde 5,61 € en Kinguin
 - [Rust](https://ofertagg.com/juego/rust/): desde 23,99 € en Loaded
 - [Garry's Mod](https://ofertagg.com/juego/garry-s-mod/): desde 4,99 € en Steam
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
@@ -50,7 +50,7 @@ Precios comprobados el 29 de noviembre de 2026. 675 juegos.
 - [The Forest](https://ofertagg.com/juego/the-forest/): desde 16,79 € en Steam
 - [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 10,97 € en Kinguin
 - [Valheim](https://ofertagg.com/juego/valheim/): desde 17,99 € en Loaded
-- [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 3,45 € en Kinguin
+- [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 3,44 € en Kinguin
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 14,99 € en Steam
 - [Palworld](https://ofertagg.com/juego/palworld/): desde 16,38 € en Kinguin
 - [Lethal Company](https://ofertagg.com/juego/lethal-company/): desde 9,75 € en Steam
