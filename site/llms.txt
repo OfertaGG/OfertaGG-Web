@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 30 de noviembre de 2026. 700 juegos.
+Precios comprobados el 1 de diciembre de 2026. 700 juegos.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -29,7 +29,7 @@ Precios comprobados el 30 de noviembre de 2026. 700 juegos.
 - [Black Friday 2026 juegos: ofertas en claves de PC, Xbox, PS y Switch](https://ofertagg.com/black-friday/)
 
 ## Juegos populares (precio más barato de la clave de Steam)
-- [Terraria](https://ofertagg.com/juego/terraria/): desde 5,61 € en Kinguin
+- [Terraria](https://ofertagg.com/juego/terraria/): desde 5,99 € en Kinguin
 - [Rust](https://ofertagg.com/juego/rust/): desde 23,99 € en Loaded
 - [Garry's Mod](https://ofertagg.com/juego/garry-s-mod/): desde 4,99 € en Steam
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
@@ -41,18 +41,18 @@ Precios comprobados el 30 de noviembre de 2026. 700 juegos.
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 32,99 € en Loaded
 - [Left 4 Dead 2](https://ofertagg.com/juego/left-4-dead-2/): desde 9,69 € en Steam
 - [Euro Truck Simulator 2](https://ofertagg.com/juego/euro-truck-simulator-2/): desde 8,99 € en Kinguin
-- [Baldur's Gate 3](https://ofertagg.com/juego/baldur-s-gate-3/): desde 41,99 € en Steam
+- [Baldur's Gate 3](https://ofertagg.com/juego/baldur-s-gate-3/): desde 59,99 € en Steam
 - [Dead by Daylight](https://ofertagg.com/juego/dead-by-daylight/): desde 6,99 € en Loaded
 - [Phasmophobia](https://ofertagg.com/juego/phasmophobia/): desde 18,99 € en Steam
 - [Among Us](https://ofertagg.com/juego/among-us/): desde 2,39 € en Loaded
 - [Geometry Dash](https://ofertagg.com/juego/geometry-dash/): desde 4,99 € en Steam
 - [ARK: Survival Evolved](https://ofertagg.com/juego/ark-survival-evolved/): desde 14,79 € en Steam
 - [The Forest](https://ofertagg.com/juego/the-forest/): desde 16,79 € en Steam
-- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 10,97 € en Kinguin
+- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 10,95 € en Kinguin
 - [Valheim](https://ofertagg.com/juego/valheim/): desde 17,99 € en Loaded
-- [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 3,44 € en Kinguin
+- [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 3,43 € en Kinguin
+- [Palworld](https://ofertagg.com/juego/palworld/): desde 16,53 € en Kinguin
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 14,99 € en Steam
-- [Palworld](https://ofertagg.com/juego/palworld/): desde 16,38 € en Kinguin
 - [Lethal Company](https://ofertagg.com/juego/lethal-company/): desde 9,75 € en Steam
 - [BeamNG.drive](https://ofertagg.com/juego/beamng-drive/): desde 22,50 € en Steam
 - [Hollow Knight: Silksong](https://ofertagg.com/juego/hollow-knight-silksong/): desde 19,50 € en Steam
