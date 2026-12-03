@@ -3060,6 +3060,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=VALHEIMPC&u=https%3A%2F%2Fwww.loaded.com%2Fvalheim-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 895870,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 9.39,
+"was": 9.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PROJWINGPC&u=https%3A%2F%2Fwww.loaded.com%2Fproject-wingman-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 920210,
 "store": "loaded",
 "platform": "pc",
@@ -4922,18 +4934,6 @@
 {
 "appid": 1364780,
 "store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Europa",
-"price": 12.59,
-"was": 12.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SRTFT6PC&u=https%3A%2F%2Fwww.loaded.com%2Fstreet-fighter-6-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1364780,
-"store": "loaded",
 "platform": "xbox",
 "version": "Xbox Series X|S",
 "edition": "Standard",
@@ -6072,18 +6072,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TLSTCRTKRPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-last-caretaker-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 1790600,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Europa",
-"price": 25.09,
-"was": 25.09,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DBLSZPC&u=https%3A%2F%2Fwww.loaded.com%2Fdragon-ball-sparking-zero-pc-steam-ww%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 1794680,
 "store": "loaded",
 "platform": "pc",
@@ -6202,6 +6190,18 @@
 "was": 16.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRLSMRPC&u=https%3A%2F%2Fwww.loaded.com%2Fmarvel-s-spider-man-remastered-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1817070,
+"store": "loaded",
+"platform": "ps",
+"version": "PlayStation",
+"edition": "Standard",
+"region": "Europa",
+"price": 29.79,
+"was": 29.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MARSMREPS5_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmarvels-spider-man-remastered-ps5-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1817190,
@@ -7624,18 +7624,6 @@
 "store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
-"edition": "Gold Edition",
-"region": "Europa",
-"price": 8.99,
-"was": 8.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGRBGEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancy-s-ghost-recon-breakpoint-gold-edition-xbox-one-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 2231380,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox One / Series X|S",
 "edition": "Standard",
 "region": "Europa",
 "price": 6.59,
@@ -7698,8 +7686,8 @@
 "version": "PC",
 "edition": "Commander Edition",
 "region": "Global",
-"price": 57.99,
-"was": 57.99,
+"price": 61.19,
+"was": 61.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WH40KDW4CEPC&u=https%3A%2F%2Fwww.loaded.com%2Fwarhammer-40000-dawn-of-war-iv-commander-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -9886,6 +9874,18 @@
 "was": 44.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=007FRSTLTXS_EU&u=https%3A%2F%2Fwww.loaded.com%2F007-first-light-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3784030,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 7.89,
+"was": 7.89,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=RACPRPC&u=https%3A%2F%2Fwww.loaded.com%2Fraccoin-coin-pusher-roguelike-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 3787240,
