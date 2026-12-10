@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 9 de diciembre de 2026. 899 juegos.
+Precios comprobados el 10 de diciembre de 2026. 899 juegos.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -35,7 +35,7 @@ Precios comprobados el 9 de diciembre de 2026. 899 juegos.
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
 - [Stardew Valley](https://ofertagg.com/juego/stardew-valley/): desde 13,99 € en Steam
 - [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 59,99 € en Steam
-- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 32,48 € en Kinguin
+- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 32,50 € en Kinguin
 - [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 19,99 € en Steam
 - [HELLDIVERS™ 2](https://ofertagg.com/juego/helldiverstm-2/): desde 22,19 € en Loaded
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 32,99 € en Loaded
@@ -52,10 +52,10 @@ Precios comprobados el 9 de diciembre de 2026. 899 juegos.
 - [Valheim](https://ofertagg.com/juego/valheim/): desde 18,02 € en Kinguin
 - [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 3,43 € en Kinguin
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 14,99 € en Steam
-- [Palworld](https://ofertagg.com/juego/palworld/): desde 15,76 € en Kinguin
+- [Palworld](https://ofertagg.com/juego/palworld/): desde 15,59 € en Kinguin
 - [Lethal Company](https://ofertagg.com/juego/lethal-company/): desde 9,75 € en Steam
 - [BeamNG.drive](https://ofertagg.com/juego/beamng-drive/): desde 22,50 € en Steam
-- [Hollow Knight: Silksong](https://ofertagg.com/juego/hollow-knight-silksong/): desde 14,52 € en Kinguin
+- [Hollow Knight: Silksong](https://ofertagg.com/juego/hollow-knight-silksong/): desde 14,49 € en Kinguin
 - [Portal 2](https://ofertagg.com/juego/portal-2/): desde 9,69 € en Steam
 - [DayZ](https://ofertagg.com/juego/dayz/): desde 21,59 € en Steam
-- [Dying Light](https://ofertagg.com/juego/dying-light/): desde 24,99 € en Steam
+- [Dying Light](https://ofertagg.com/juego/dying-light/): desde 2,49 € en Steam
