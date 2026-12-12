@@ -1490,18 +1490,6 @@
 {
 "appid": 377840,
 "store": "loaded",
-"platform": "switch",
-"version": "Switch",
-"edition": "Standard",
-"region": "Europa",
-"price": 13.89,
-"was": 13.89,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FNLFNTYIXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-ix-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 377840,
-"store": "loaded",
 "platform": "xbox",
 "version": "Xbox Play Anywhere",
 "edition": "Standard",
@@ -1594,18 +1582,6 @@
 "was": 10.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DBDSPEDXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdead-by-daylight-xbox-one-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 383980,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 6.59,
-"was": 6.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=RVLAETPC&u=https%3A%2F%2Fwww.loaded.com%2Frivals-of-aether-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 387990,
@@ -3480,6 +3456,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 871980,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 6.79,
+"was": 6.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSVXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 881020,
 "store": "loaded",
 "platform": "pc",
@@ -5172,18 +5160,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SKTSTRYPC&u=https%3A%2F%2Fwww.loaded.com%2Fskate-story-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 1268750,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 4.19,
-"was": 4.19,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SSPTPSENPC&u=https%3A%2F%2Fwww.loaded.com%2Fstarship-troopers-extermination-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 1272080,
 "store": "loaded",
 "platform": "pc",
@@ -5566,18 +5542,6 @@
 "was": 14.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=STYXOPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fstray-xbox-one-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1336490,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 3.59,
-"was": 3.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AGTSTMPC&u=https%3A%2F%2Fwww.loaded.com%2Fagainst-the-storm-pc-steamm%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1336490,
@@ -6082,6 +6046,30 @@
 "was": 1.89,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=5907813599514&u=https%3A%2F%2Fwww.loaded.com%2Flords-of-the-fallen-game-of-the-year-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1501750,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 7.19,
+"was": 7.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=LRDOTFNPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Flords-of-the-fallen-pc-2023-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1501750,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 7.19,
+"was": 7.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=LRDOTFNPC&u=https%3A%2F%2Fwww.loaded.com%2Flords-of-the-fallen-pc-2023-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1501750,
@@ -6718,6 +6706,18 @@
 "was": 32.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SHTFPC&u=https%3A%2F%2Fwww.loaded.com%2Fsilent-hill-townfall-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1637320,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 2.19,
+"was": 2.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DMKPRPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdome-keeper-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1637320,
@@ -7548,6 +7548,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ADCIVFRPC&u=https%3A%2F%2Fwww.loaded.com%2Farmored-core-vi-fires-of-rubicon-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1888160,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 33.79,
+"was": 33.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AMCVFBDEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Farmored-core-vi-fires-of-rubicon-deluxe-edition-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1888930,
 "store": "loaded",
 "platform": "pc",
@@ -7630,18 +7642,6 @@
 "was": 32.49,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=COE33XSPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fclair-obscur-expedition-33-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1912410,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox Play Anywhere",
-"edition": "Deluxe Edition",
-"region": "Global",
-"price": 35.99,
-"was": 35.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MCD2DEXS_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-dungeons-ii-deluxe-edition-xbox-series-x-s-pc-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1912410,
@@ -10140,6 +10140,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TFBRKPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-first-berserker-khazan-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 2686630,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 13.19,
+"was": 13.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=VYGRNERAPC&u=https%3A%2F%2Fwww.loaded.com%2Fvoyagers-of-nera-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 2688950,
 "store": "loaded",
 "platform": "pc",
@@ -10896,18 +10908,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WINDRPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fwindrose-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 3041230,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 23.19,
-"was": 23.19,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WNDRPC&u=https%3A%2F%2Fwww.loaded.com%2Fwindrose-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 3058630,
 "store": "loaded",
 "platform": "pc",
@@ -11002,6 +11002,18 @@
 "was": 15.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRTHNPC&u=https%3A%2F%2Fwww.loaded.com%2Fmarathon-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3065800,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 20.49,
+"was": 20.49,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRTNXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmarathon-xbox-series-xs-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 3079210,
