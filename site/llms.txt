@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 13 de diciembre de 2026. 989 juegos.
+Precios comprobados el 14 de diciembre de 2026. 989 juegos.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -52,7 +52,7 @@ Precios comprobados el 13 de diciembre de 2026. 989 juegos.
 - [Valheim](https://ofertagg.com/juego/valheim/): desde 17,99 € en Kinguin
 - [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 3,44 € en Kinguin
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 14,99 € en Steam
-- [Palworld](https://ofertagg.com/juego/palworld/): desde 15,51 € en Kinguin
+- [Palworld](https://ofertagg.com/juego/palworld/): desde 16,50 € en Kinguin
 - [Lethal Company](https://ofertagg.com/juego/lethal-company/): desde 9,75 € en Steam
 - [Hollow Knight: Silksong](https://ofertagg.com/juego/hollow-knight-silksong/): desde 14,18 € en Kinguin
 - [BeamNG.drive](https://ofertagg.com/juego/beamng-drive/): desde 22,50 € en Steam
