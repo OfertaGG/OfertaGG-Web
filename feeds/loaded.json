@@ -2606,18 +2606,6 @@
 {
 "appid": 594650,
 "store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 8.99,
-"was": 8.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=HUSDPC&u=https%3A%2F%2Fwww.loaded.com%2Fhunt-showdown-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 594650,
-"store": "loaded",
 "platform": "xbox",
 "version": "Xbox Series X|S",
 "edition": "Premium Edition",
@@ -2938,18 +2926,6 @@
 "was": 21.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ATMICHRT&u=https%3A%2F%2Fwww.loaded.com%2Fatomic-heart-steam-pc%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 668580,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Ultimate Edition",
-"region": "Global",
-"price": 29.99,
-"was": 29.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ATMICHRTUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fatomic-heart-ultimate-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 668580,
@@ -3586,6 +3562,18 @@
 "was": 10.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 871980,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 6.79,
+"was": 6.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSVXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 881020,
@@ -4770,8 +4758,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
-"price": 21.59,
-"was": 21.59,
+"price": 23.99,
+"was": 23.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DNAKNGPC&u=https%3A%2F%2Fwww.loaded.com%2Fdune-awakening-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -4782,8 +4770,8 @@
 "version": "PC",
 "edition": "Ultimate Edition",
 "region": "Global",
-"price": 43.19,
-"was": 43.19,
+"price": 47.99,
+"was": 47.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DNAKNGUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fdune-awakening-ultimate-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -5050,18 +5038,6 @@
 "was": 10.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SNCFRNTSW_EU&u=https%3A%2F%2Fwww.loaded.com%2Fsonic-frontiers-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1237970,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox One",
-"edition": "Ultimate Edition",
-"region": "Europa",
-"price": 4.69,
-"was": 4.69,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TF2UEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Ftitanfall-2-ultimate-edition-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1237970,
@@ -5808,18 +5784,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=VWFDPC&u=https%3A%2F%2Fwww.loaded.com%2Fviewfinder-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 1384160,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 13.79,
-"was": 13.79,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=GUGESTRPC&u=https%3A%2F%2Fwww.loaded.com%2Fguilty-gear-strive-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 1385380,
 "store": "loaded",
 "platform": "pc",
@@ -6030,8 +5994,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
-"price": 9.59,
-"was": 9.59,
+"price": 8.19,
+"was": 8.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FLFYVIIRPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-vii-remake-intergrade-pc-steam-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -7180,18 +7144,6 @@
 "store": "loaded",
 "platform": "pc",
 "version": "PC",
-"edition": "Premium Edition",
-"region": "Global",
-"price": 41.99,
-"was": 41.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=STRFLDDPEPC&u=https%3A%2F%2Fwww.loaded.com%2Fstarfield-premium-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1716740,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
 "edition": "Standard",
 "region": "Global",
 "price": 25.19,
@@ -7728,6 +7680,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ADCIVFRPC&u=https%3A%2F%2Fwww.loaded.com%2Farmored-core-vi-fires-of-rubicon-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1888160,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 33.79,
+"was": 33.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AMCVFBDEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Farmored-core-vi-fires-of-rubicon-deluxe-edition-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1888930,
 "store": "loaded",
 "platform": "pc",
@@ -7858,18 +7822,6 @@
 "was": 12.49,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WNDBLNPC&u=https%3A%2F%2Fwww.loaded.com%2Fwindblown-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1912410,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox Play Anywhere",
-"edition": "Standard",
-"region": "Global",
-"price": 21.59,
-"was": 21.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MCD2XS_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-dungeons-ii-xbox-series-x-s-pc-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1931770,
@@ -8736,18 +8688,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SIFUSMPC_STM&u=https%3A%2F%2Fwww.loaded.com%2Fsifu-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 2138710,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox Play Anywhere",
-"edition": "Standard",
-"region": "Europa",
-"price": 8.99,
-"was": 8.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SFXOXSPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fsifu-xbox-one-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 2138720,
 "store": "loaded",
 "platform": "pc",
@@ -9282,8 +9222,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
-"price": 41.99,
-"was": 41.99,
+"price": 40.19,
+"was": 40.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WH40KDW4PC&u=https%3A%2F%2Fwww.loaded.com%2Fwarhammer-40-000-dawn-of-war-iv-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -9828,18 +9768,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AWDSEPC&u=https%3A%2F%2Fwww.loaded.com%2Favowed-standard-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 2475490,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 3.59,
-"was": 3.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MTWSGPC&u=https%3A%2F%2Fwww.loaded.com%2Fmouthwashing-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 2479810,
 "store": "loaded",
 "platform": "pc",
@@ -10158,8 +10086,8 @@
 "version": "PC",
 "edition": "Digital Deluxe",
 "region": "Europa",
-"price": 25.19,
-"was": 25.19,
+"price": 27.09,
+"was": 27.09,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DDRDRDDTPC&u=https%3A%2F%2Fwww.loaded.com%2Fdead-rising-deluxe-remaster-digital-deluxe-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -10170,8 +10098,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Europa",
-"price": 16.79,
-"was": 16.79,
+"price": 19.19,
+"was": 19.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DDRDRTPC&u=https%3A%2F%2Fwww.loaded.com%2Fdead-rising-deluxe-remaster-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -10294,18 +10222,6 @@
 "was": 55.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=THPSKTE34DDEXO_WW&u=https%3A%2F%2Fwww.loaded.com%2Ftony-hawk-s-pro-skater-3-4-digital-deluxe-edition-xbox-one-xbox-series-x-s-pc-ww%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 2552430,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 16.89,
-"was": 16.89,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=KMHHDRMXPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fkingdom-hearts-hd-1-5-2-5-remix-pc-ww-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2552430,
@@ -11532,6 +11448,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRTHNPC&u=https%3A%2F%2Fwww.loaded.com%2Fmarathon-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 3065800,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 20.49,
+"was": 20.49,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRTNXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmarathon-xbox-series-xs-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 3079210,
 "store": "loaded",
 "platform": "pc",
@@ -11746,18 +11674,6 @@
 "was": 4.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CLVRPTPC&u=https%3A%2F%2Fwww.loaded.com%2Fcloverpit-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 3321460,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Deluxe Edition",
-"region": "Global",
-"price": 55.19,
-"was": 55.19,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CRMSNDSRTDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fcrimson-desert-deluxe-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 3357650,
@@ -11994,8 +11910,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
-"price": 16.39,
-"was": 16.39,
+"price": 13.59,
+"was": 13.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FAREVRPC&u=https%3A%2F%2Fwww.loaded.com%2Ffarever-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -12546,8 +12462,8 @@
 "version": "Xbox Series X|S",
 "edition": "Vault Edition",
 "region": "Global",
-"price": 75.59,
-"was": 75.59,
+"price": 71.99,
+"was": 71.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CODMW4VEXS_WW&u=https%3A%2F%2Fwww.loaded.com%2Fcall-of-duty-modern-warfare-4-vault-edition-xbox-series-xs-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
