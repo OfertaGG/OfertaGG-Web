@@ -1740,6 +1740,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=UDRTLEPC&u=https%3A%2F%2Fwww.loaded.com%2Fundertale-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 392110,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Definitive Edition",
+"region": "Europa",
+"price": 9.79,
+"was": 9.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ENDSP2DEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fendless-space-2-definitive-edition-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 392160,
 "store": "loaded",
 "platform": "pc",
