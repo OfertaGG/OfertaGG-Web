@@ -60,6 +60,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ST18577WW&u=https%3A%2F%2Fwww.loaded.com%2Fsid-meier-s-civilization-v-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 19680,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 4.79,
+"was": 4.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AMRPC&u=https%3A%2F%2Fwww.loaded.com%2Falice-madness-returns-pc-origin-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 21690,
 "store": "loaded",
 "platform": "pc",
@@ -82,6 +94,54 @@
 "was": 7.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=RDNEVL5XOEU&u=https%3A%2F%2Fwww.loaded.com%2Fresident-evil-5-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 22370,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Game Of The Year Edition",
+"region": "Global",
+"price": 5.19,
+"was": 5.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=F3GOTYPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Ffallout-3-game-of-the-year-edition-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 22370,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Game Of The Year Edition",
+"region": "Global",
+"price": 3.59,
+"was": 3.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=F3GOTYPC&u=https%3A%2F%2Fwww.loaded.com%2Ffallout-3-game-of-the-year-edition-pc-cd-key-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 22370,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 3.49,
+"was": 3.49,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FLOUT3PC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffallout-3-pc-eu-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 22370,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 2.39,
+"was": 2.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=0093155125605&u=https%3A%2F%2Fwww.loaded.com%2Ffallout-3-pc-cd-key-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 22380,
@@ -118,6 +178,66 @@
 "was": 8.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=GDWRPC_STM&u=https%3A%2F%2Fwww.loaded.com%2Fguild-wars-reforged-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 33230,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 2.99,
+"was": 2.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 35140,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Game Of The Year Edition",
+"region": "Global",
+"price": 1.69,
+"was": 1.69,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=5021290040472&u=https%3A%2F%2Fwww.loaded.com%2Fbatman-arkham-asylum-game-of-the-year-pc-cd-key-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 47780,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Europa",
+"price": 2.89,
+"was": 2.89,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DEADS2PC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdead-space-2-pc-eu-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 47890,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 1.59,
+"was": 1.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=5030930060879&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-3-pc-mac-cd-key-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 48190,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 3.39,
+"was": 3.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 48700,
@@ -291,6 +411,18 @@
 "appid": 201810,
 "store": "loaded",
 "platform": "pc",
+"version": "GOG",
+"edition": "Standard",
+"region": "Global",
+"price": 4.19,
+"was": 4.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WLFNWORPC&u=https%3A%2F%2Fwww.loaded.com%2Fwolfenstein-the-new-order-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 201810,
+"store": "loaded",
+"platform": "pc",
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
@@ -310,6 +442,54 @@
 "was": 4.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WTNOOXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fwolfenstein-the-new-order-xbox-one-xbox-series-xs-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 201870,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 4.29,
+"was": 4.29,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 203160,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Anniversary",
+"region": "Global",
+"price": 1.79,
+"was": 1.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TOMRAIANNPC&u=https%3A%2F%2Fwww.loaded.com%2Ftomb-raider-anniversary-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 203160,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Game Of The Year",
+"region": "Global",
+"price": 3.39,
+"was": 3.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TRPCGOTY&u=https%3A%2F%2Fwww.loaded.com%2Ftomb-raider-game-of-the-year-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 205100,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Definitive Edition",
+"region": "Global",
+"price": 3.69,
+"was": 3.69,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DISHNDFEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fdishonored-definitive-edition-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 205100,
@@ -466,6 +646,18 @@
 "was": 6.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=KESPPRPC&u=https%3A%2F%2Fwww.loaded.com%2Fkerbal-space-program-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 220240,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 4.59,
+"was": 4.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3307215633441&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-3-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 221040,
@@ -670,6 +862,18 @@
 "was": 6.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=KNSHPC&u=https%3A%2F%2Fwww.loaded.com%2Fkenshi-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 234080,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Ultimate Edition",
+"region": "Global",
+"price": 3.59,
+"was": 3.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CASTLOSHUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fcastlevania-lords-of-shadow-ultimate-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 234140,
@@ -1068,6 +1272,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SMCVIPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fsid-meiers-civilization-vi-pc-eu-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 289650,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 5.89,
+"was": 5.89,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3307215786178&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-unity-pc-cd-key-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 292000,
 "store": "loaded",
 "platform": "pc",
@@ -1090,6 +1306,18 @@
 "was": 11.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=NMRH2PC&u=https%3A%2F%2Fwww.loaded.com%2Fno-more-room-in-hell-2-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 292030,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Standard",
+"region": "Global",
+"price": 14.39,
+"was": 14.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TW3WHGOTYPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-witcher-3-wild-hunt-complete-edition-pc-gog-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 292030,
@@ -1142,6 +1370,18 @@
 {
 "appid": 304390,
 "store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 3.59,
+"was": 3.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FHONPC&u=https%3A%2F%2Fwww.loaded.com%2Ffor-honor-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 304390,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Ultimate Edition",
@@ -1174,6 +1414,30 @@
 "was": 2.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ELSCRONPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fthe-elder-scrolls-online-pc-ww-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 311560,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Global",
+"price": 7.99,
+"was": 7.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCRROGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-rogue-deluxe-edition-pc-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 311560,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 5.39,
+"was": 5.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3307215801178&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-rogue-pc-cd-key-uplay%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 311690,
@@ -1500,6 +1764,42 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MARMSPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fmarvel-s-midnight-suns-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 368500,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 11.99,
+"was": 11.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASSCSGEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-syndicate-gold-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 368500,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 9.59,
+"was": 9.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCRESYPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-syndicate-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 371660,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 5.39,
+"was": 5.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CDK1039803530&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-primal-pc-cd-key-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 371660,
 "store": "loaded",
 "platform": "xbox",
@@ -1546,6 +1846,18 @@
 "was": 5.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PLKTXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fportal-knights-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 377160,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Game Of The Year Edition",
+"region": "Global",
+"price": 12.19,
+"was": 12.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=F4GOTYPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Ffallout-4-game-of-the-year-edition-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 377160,
@@ -2124,6 +2436,42 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CNEXCEPC&u=https%3A%2F%2Fwww.loaded.com%2Fconan-exiles-complete-edition-steam-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 447040,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 7.79,
+"was": 7.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WD2DEPC&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-2-deluxe-edition-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 447040,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 10.59,
+"was": 10.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WD2GEPC&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-2-gold-edition-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 447040,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 5.99,
+"was": 5.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3307215710814&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-2-pc-cd-key-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 448510,
 "store": "loaded",
 "platform": "pc",
@@ -2184,6 +2532,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DRBAXE2XO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdragon-ball-xenoverse-2-xbox-one-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 460930,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 8.29,
+"was": 8.29,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGRWPC&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancy-s-ghost-recon-wildlands-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 460950,
 "store": "loaded",
 "platform": "pc",
@@ -2230,6 +2590,30 @@
 "was": 1.09,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=HUFFPC&u=https%3A%2F%2Fwww.loaded.com%2Fhuman-fall-flat-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 488790,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 12.59,
+"was": 12.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SPTFBWGEPC&u=https%3A%2F%2Fwww.loaded.com%2Fsouth-park-the-fractured-but-whole-gold-edition-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 488790,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 7.79,
+"was": 7.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SPTFBWPC&u=https%3A%2F%2Fwww.loaded.com%2Fsouth-park-the-fractured-but-whole-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 489630,
@@ -2568,6 +2952,30 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WARHVER2&u=https%3A%2F%2Fwww.loaded.com%2Fwarhammer-vermintide-2%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 552520,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 11.39,
+"was": 11.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FARC5GEPC&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-5-gold-edition-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 552520,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 7.79,
+"was": 7.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FARC5PC&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-5-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 553850,
 "store": "loaded",
 "platform": "pc",
@@ -2674,6 +3082,42 @@
 "was": 7.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MHRWDXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmonster-hunter-world-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 582160,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 8.99,
+"was": 8.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCODEPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-origins-deluxe-edition-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 582160,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 11.19,
+"was": 11.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCOGEPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-origins-gold-edition-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 582160,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 7.59,
+"was": 7.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCOPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-origins-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 582160,
@@ -2878,6 +3322,30 @@
 "was": 20.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TESVSKVRPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-elder-scrolls-v-5-skyrim-vr-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 612880,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Digital Deluxe Edition",
+"region": "Global",
+"price": 6.69,
+"was": 6.69,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=W2TNCDDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fwolfenstein-ii-the-new-colossus-digital-deluxe-edition-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 612880,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Standard",
+"region": "Global",
+"price": 4.59,
+"was": 4.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WLFN2NCPC&u=https%3A%2F%2Fwww.loaded.com%2Fwolfenstein-ii-the-new-colossus-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 617290,
@@ -3262,6 +3730,30 @@
 "was": 14.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=HELELOUEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fhell-let-loose-ultimate-edition-xbox-series-xs-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 698670,
+"store": "loaded",
+"platform": "pc",
+"version": "Epic Games",
+"edition": "Deluxe Edition",
+"region": "Global",
+"price": 8.99,
+"was": 8.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SCRNDEPC_EG&u=https%3A%2F%2Fwww.loaded.com%2Fscorn-deluxe-edition-pc-epic-games%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 698670,
+"store": "loaded",
+"platform": "pc",
+"version": "Epic Games",
+"edition": "Standard",
+"region": "Global",
+"price": 5.99,
+"was": 5.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SCRNPC_EG&u=https%3A%2F%2Fwww.loaded.com%2Fscorn-pc-epic-games%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 698670,
@@ -3674,6 +4166,54 @@
 {
 "appid": 812140,
 "store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe",
+"region": "Europa",
+"price": 11.99,
+"was": 11.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASSCRODYDPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-odyssey-deluxe-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 812140,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold",
+"region": "Europa",
+"price": 15.99,
+"was": 15.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASSVRODYGPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-odyssey-gold-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 812140,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 9.99,
+"was": 9.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCRODYPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-odyssey-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 812140,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Ultimate Edition",
+"region": "Europa",
+"price": 17.99,
+"was": 17.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASSCRODYUPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-ultimate-edition-pc-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 812140,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One",
 "edition": "Ultimate Edition",
@@ -3694,6 +4234,18 @@
 "was": 8.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=OPOXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fone-piece-odyssey-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 814380,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "GOTY Edition",
+"region": "Global",
+"price": 17.99,
+"was": 17.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SKSDTXO_WW&u=https%3A%2F%2Fwww.loaded.com%2Fsekiro-shadows-die-twice-goty-edition-xbox-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 815370,
@@ -3914,6 +4466,30 @@
 {
 "appid": 911400,
 "store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 8.39,
+"was": 8.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AC3RPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-iii-remastered-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 911400,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 7.99,
+"was": 7.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AC3RPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-iii-remastered-pc-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 911400,
+"store": "loaded",
 "platform": "switch",
 "version": "Switch",
 "edition": "Standard",
@@ -3922,6 +4498,18 @@
 "was": 7.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCR3ASCLIRES_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-creed-iii-remastered-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 916440,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 11.19,
+"was": 11.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ANN1800PC&u=https%3A%2F%2Fwww.loaded.com%2Fanno-1800-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 920210,
@@ -4586,6 +5174,18 @@
 {
 "appid": 1086940,
 "store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Standard",
+"region": "Global",
+"price": 52.39,
+"was": 52.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BDRSG3PC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fbaldurs-gate-3-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1086940,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox Series X|S",
 "edition": "Digital Deluxe Edition",
@@ -4630,6 +5230,30 @@
 "was": 11.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=OPPW4S_EU&u=https%3A%2F%2Fwww.loaded.com%2Fone-piece-pirate-warriors-4-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1091500,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Standard",
+"region": "Global",
+"price": 34.79,
+"was": 34.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CYBPNK2077PC&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-gog-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1091500,
+"store": "loaded",
+"platform": "pc",
+"version": "GOG",
+"edition": "Ultimate Edition",
+"region": "Global",
+"price": 25.19,
+"was": 25.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1091500,
@@ -5232,6 +5856,42 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DETBECHUMPC&u=https%3A%2F%2Fwww.loaded.com%2Fdetroit-become-human-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1222680,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 24.19,
+"was": 24.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=NDFSPDHPC&u=https%3A%2F%2Fwww.loaded.com%2Fneed-for-speed-heat-origin-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1222700,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 14.79,
+"was": 14.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AWOPC&u=https%3A%2F%2Fwww.loaded.com%2Fa-way-out-pc-cd-key-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1225560,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 5.19,
+"was": 5.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CDK1416911932&u=https%3A%2F%2Fwww.loaded.com%2Funravel-pc-cd-key-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1225570,
 "store": "loaded",
 "platform": "xbox",
@@ -5318,6 +5978,18 @@
 {
 "appid": 1237970,
 "store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 3.99,
+"was": 3.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TF2PC&u=https%3A%2F%2Fwww.loaded.com%2Ftitanfall-2-pc-cd-key-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1237970,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One",
 "edition": "Ultimate Edition",
@@ -5330,6 +6002,18 @@
 {
 "appid": 1238810,
 "store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Definitive Edition",
+"region": "Global",
+"price": 10.39,
+"was": 10.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BATVDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-v-definitive-edition-pc-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1238810,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Standard",
@@ -5338,6 +6022,18 @@
 "was": 2.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BATVEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-v-standard-edition-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1238840,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 10.69,
+"was": 10.69,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BF1PC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-1-pc-origin%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1238840,
@@ -5374,6 +6070,18 @@
 "was": 1.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BTF1XO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-1-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1238860,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Premium Edition",
+"region": "Global",
+"price": 3.79,
+"was": 3.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BFLD4PREPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-4-premium-edition-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1238860,
@@ -5928,6 +6636,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=HLLNGBRPC&u=https%3A%2F%2Fwww.loaded.com%2Fhello-neighbor-2-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1328670,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Legendary Edition",
+"region": "Europa",
+"price": 9.59,
+"was": 9.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MAEFLEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmass-effect-legendary-edition-xbox-one-xbox-series-xs-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1332010,
 "store": "loaded",
 "platform": "pc",
@@ -6154,6 +6874,30 @@
 "was": 9.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ITTAKE2XOXS_WW&u=https%3A%2F%2Fwww.loaded.com%2Fit-takes-two-xbox-one-xbox-series-xs-ww%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1430190,
+"store": "loaded",
+"platform": "pc",
+"version": "Epic Games",
+"edition": "Deluxe Edition",
+"region": "Global",
+"price": 19.19,
+"was": 19.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=KLGF3DEPICPC&u=https%3A%2F%2Fwww.loaded.com%2Fkilling-floor-3-deluxe-edition-pc-epic-games%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1430190,
+"store": "loaded",
+"platform": "pc",
+"version": "Epic Games",
+"edition": "Standard",
+"region": "Global",
+"price": 14.39,
+"was": 14.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=KLGF3EPICPC&u=https%3A%2F%2Fwww.loaded.com%2Fkilling-floor-3-pc-epic-games%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1430190,
@@ -6514,6 +7258,18 @@
 "was": 8.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=LRDOTFNXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Flords-of-the-fallen-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1517290,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 5.39,
+"was": 5.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BF2042PC_EN&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-2042-pc-en-origin%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1517290,
@@ -6999,6 +7755,18 @@
 "appid": 1608230,
 "store": "loaded",
 "platform": "pc",
+"version": "GOG",
+"edition": "Standard",
+"region": "Global",
+"price": 3.59,
+"was": 3.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=POTLPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fplanet-of-lana-pc-gog%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1608230,
+"store": "loaded",
+"platform": "pc",
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
@@ -7414,6 +8182,18 @@
 "was": 15.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PRSN5RYXOPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fpersona-5-royal-xbox-one-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1693980,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Digital Deluxe Edition",
+"region": "Global",
+"price": 21.59,
+"was": 21.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DDSPDDPC_EA&u=https%3A%2F%2Fwww.loaded.com%2Fdead-space-digital-deluxe-edition-pc-ea-app%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1702010,
@@ -7908,6 +8688,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=NDFSDEBXS_WW&u=https%3A%2F%2Fwww.loaded.com%2Fneed-for-speed-unbound-xbox-series-x-s-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1849250,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 35.99,
+"was": 35.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ESWRC24PC_EAAPP&u=https%3A%2F%2Fwww.loaded.com%2Fea-sports-wrc-24-pc-eaapp%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1867240,
 "store": "loaded",
 "platform": "pc",
@@ -8206,6 +8998,30 @@
 "was": 21.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MCD2XS_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-dungeons-ii-xbox-series-xs-pc-ww%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1922560,
+"store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 11.19,
+"was": 11.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=5030930116330&u=https%3A%2F%2Fwww.loaded.com%2Fplants-vs-zombies-garden-warfare-2-pc-cd-key-origin%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1922560,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 5.79,
+"was": 5.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PLNTVSZMGWXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fplants-vs-zombies-garden-warfare-2-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1931770,
@@ -9063,6 +9879,18 @@
 "appid": 2138710,
 "store": "loaded",
 "platform": "pc",
+"version": "Epic Games",
+"edition": "Standard",
+"region": "Global",
+"price": 6.59,
+"was": 6.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SFPCEPIC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fsifu-pc-ww-epic-game%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2138710,
+"store": "loaded",
+"platform": "pc",
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
@@ -9302,6 +10130,42 @@
 {
 "appid": 2208920,
 "store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Complete Edition",
+"region": "Europa",
+"price": 19.19,
+"was": 19.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCVCEPC&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-valhalla-complete-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2208920,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 10.79,
+"was": 10.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCVDEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-valhalla-deluxe-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2208920,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 8.59,
+"was": 8.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCRVALPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-valhalla-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2208920,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Complete Edition",
@@ -9410,6 +10274,42 @@
 {
 "appid": 2221490,
 "store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 15.19,
+"was": 15.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCTD2GEPC&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-the-division-2-gold-edition-uplay-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2221490,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 5.19,
+"was": 5.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCTD2PC&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-the-division-2-pc-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2221490,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Ultimate Edition",
+"region": "Europa",
+"price": 23.99,
+"was": 23.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCTD2UEPC&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-the-division-2-ultimate-edition-uplay-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2221490,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One",
 "edition": "Standard",
@@ -9430,6 +10330,54 @@
 "was": 28.09,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCTD2XO&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-the-division-2-xbox-one-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2231380,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 8.39,
+"was": 8.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGRBDEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-ghost-recon-breakpoint-deluxe-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2231380,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 10.79,
+"was": 10.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGRBGEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-ghost-recon-breakpoint-gold-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2231380,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 7.19,
+"was": 7.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGSTRNBPPC&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-ghost-recon-breakpoint-uplay-pc%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2231380,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Ultimate Edition",
+"region": "Europa",
+"price": 15.59,
+"was": 15.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGRBUEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-ghost-recon-breakpoint-ultimate-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2231380,
@@ -9466,6 +10414,54 @@
 "was": 10.69,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCGRBUEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Ftom-clancys-ghost-recon-breakpoint-ultimate-edition-xbox-one-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2239550,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 9.49,
+"was": 9.49,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WDLDEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-legion-deluxe-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2239550,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 15.59,
+"was": 15.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WDLGEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-legion-gold-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2239550,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 5.39,
+"was": 5.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WTCHDGSLEGNPC&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-legion-uplay-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2239550,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Ultimate Edition",
+"region": "Europa",
+"price": 19.59,
+"was": 19.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WDLUEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fwatch-dogs-legion-ultimate-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2244210,
@@ -9658,6 +10654,18 @@
 "was": 55.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AC8WOTXS_WW&u=https%3A%2F%2Fwww.loaded.com%2Face-combat-8-wings-of-theve-xbox-series-xs-ww%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2290180,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 5.39,
+"was": 5.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=RIREPCEU_UPLAY&u=https%3A%2F%2Fwww.loaded.com%2Friders-republic-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2300320,
@@ -9926,6 +10934,54 @@
 {
 "appid": 2369390,
 "store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 13.19,
+"was": 13.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FC6DXENPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-6-deluxe-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2369390,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Game Of The Year Edition",
+"region": "Europa",
+"price": 17.99,
+"was": 17.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FC6GOTYPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-6-game-of-the-year-edition-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2369390,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 15.59,
+"was": 15.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FC6DXGENPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-6-gold-edition-pc-eu-uplayy%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2369390,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 8.99,
+"was": 8.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FARCRY6PC_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffar-cry-6-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2369390,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Standard",
@@ -10056,6 +11112,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BUSIM27Y1EPC&u=https%3A%2F%2Fwww.loaded.com%2Fbus-simulator-27-year-1-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 2399420,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Ultimate",
+"region": "Global",
+"price": 14.39,
+"was": 14.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=LEMNSULTPC&u=https%3A%2F%2Fwww.loaded.com%2Fle-mans-ultimate-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 2399830,
 "store": "loaded",
 "platform": "xbox",
@@ -10102,6 +11170,18 @@
 "was": 17.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MSEPIFHRPC&u=https%3A%2F%2Fwww.loaded.com%2Fmouse-p-i-for-hire-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2420110,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Complete Edition",
+"region": "Global",
+"price": 21.59,
+"was": 21.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=HZFNWCEPC&u=https%3A%2F%2Fwww.loaded.com%2Fhorizon-forbidden-west-complete-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2420660,
@@ -11052,6 +12132,66 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PT2CT2XS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fplanet-coaster-2-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 2698940,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 10.69,
+"was": 10.69,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCMDEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fthe-crew-motorfest-deluxe-edition-pc-ubisoft-connect-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2698940,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Global",
+"price": 10.29,
+"was": 10.29,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCMDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-crew-motorfest-deluxe-edition-pc-ubisoft-connect%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2698940,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Gold Edition",
+"region": "Europa",
+"price": 34.19,
+"was": 34.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCMGEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fthe-crew-motorfest-gold-edition-pc-ubisoft-connect-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2698940,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 9.59,
+"was": 9.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCWMFPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fthe-crew-motorfest-pc-eu-uplay%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2698940,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Global",
+"price": 7.19,
+"was": 7.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TCMFPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fthe-crew-motorfest-pc-ubisoft-connect-ww%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 2713000,
 "store": "loaded",
 "platform": "pc",
@@ -11074,6 +12214,18 @@
 "was": 4.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=POPTCPC_STM&u=https%3A%2F%2Fwww.loaded.com%2Fprince-of-persia-the-lost-crown-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2751000,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 7.09,
+"was": 7.09,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PROFPLOCPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fprince-of-persia-the-lost-crown-pc-uplay-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2751000,
@@ -11186,6 +12338,18 @@
 {
 "appid": 2807960,
 "store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 35.99,
+"was": 35.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BF6EAPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-6-pc-eaapp%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2807960,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox Series X|S",
 "edition": "Game Of The Year Edition",
@@ -11254,6 +12418,18 @@
 "was": 1.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BKTRLTPC&u=https%3A%2F%2Fwww.loaded.com%2Fbuckshot-roulette-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2840770,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 11.99,
+"was": 11.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ATFOPPCEU_UPLAY&u=https%3A%2F%2Fwww.loaded.com%2Favatar-frontiers-of-pandora-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2840770,
@@ -11604,6 +12780,54 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=JURWE3PC&u=https%3A%2F%2Fwww.loaded.com%2Fjurassic-world-evolution-3-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 2963950,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Digital Deluxe Edition",
+"region": "Global",
+"price": 71.99,
+"was": 71.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=PN4RDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fpersona-4-revival-digital-deluxe-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 2963950,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Digital Premium Edition",
+"region": "Global",
+"price": 83.99,
+"was": 83.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=PN4RPEPC&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fpersona-4-revival-digital-premium-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 2963950,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 53.99,
+"was": 53.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=P4RPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fpersona-4-revival-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 2963950,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 57.59,
+"was": 57.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=PRS4RPC&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fpersona-4-revival-pc-steam%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
 "appid": 2968420,
 "store": "loaded",
 "platform": "pc",
@@ -11758,6 +12982,18 @@
 "was": 21.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DMDASEXSPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-the-dark-ages-standard-edition-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3035570,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 15.79,
+"was": 15.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASNCDMPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-mirage-pc-eu-ubisoft-connect%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 3035570,
@@ -12266,6 +13502,18 @@
 {
 "appid": 3654560,
 "store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 16.79,
+"was": 16.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PVZRPEAPC&u=https%3A%2F%2Fwww.loaded.com%2Fplants-vs-zombies-replanted-pc-ea-app%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3654560,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Standard",
@@ -12454,6 +13702,30 @@
 "was": 35.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TBODPC_EMEA&u=https%3A%2F%2Fwww.loaded.com%2Fthe-blood-of-dawnwalker-pc-steam-emea%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3751950,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 51.59,
+"was": 51.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCBFRDEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-black-flag-resynced-deluxe-edition-pc-ubisoft-connect-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3751950,
+"store": "loaded",
+"platform": "pc",
+"version": "Ubisoft Connect",
+"edition": "Standard",
+"region": "Europa",
+"price": 35.99,
+"was": 35.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCBFRPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-black-flag-resynced-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 3764200,
@@ -12722,6 +13994,18 @@
 {
 "appid": 4080220,
 "store": "loaded",
+"platform": "pc",
+"version": "EA App",
+"edition": "Standard",
+"region": "Global",
+"price": 39.59,
+"was": 39.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=EAFC27PC_EA&u=https%3A%2F%2Fwww.loaded.com%2Fea-sports-fc-27-standard-edition-pc-ea-app%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 4080220,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Standard",
@@ -12814,6 +14098,78 @@
 "was": 25.69,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CVBCXSPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fcastlevania-belmont-s-curse-xbox-series-x-s-pc-ww%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 4260840,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Deluxe Edition",
+"region": "Europa",
+"price": 75.59,
+"was": 75.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=SRGTHDEPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fstranger-than-heaven-deluxe-edition-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 4260840,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Deluxe Edition",
+"region": "Global",
+"price": 77.99,
+"was": 77.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=SRGTHDEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fstranger-than-heaven-deluxe-edition-pc-steam-ww%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 4260840,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 47.99,
+"was": 47.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=SRGTHPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fstranger-than-heaven-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 4260840,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 59.99,
+"was": 59.99,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=SRGTHPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fstranger-than-heaven-pc-steam-ww%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 4266320,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Premium Edition",
+"region": "Global",
+"price": 73.19,
+"was": 73.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=INJTC3PEPC&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Finjustice-3-premium-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12163"
+},
+{
+"appid": 4266320,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 51.59,
+"was": 51.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=INJTC3PC&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Finjustice-3-pc-steam%3F__currency%3Deur&intsrc=APIG_12163"
 },
 {
 "appid": 4348910,

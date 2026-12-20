@@ -1,8 +1,8 @@
 # OfertaGG
 
-> Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
+> Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch), tarjetas regalo (PSN, Xbox, Nintendo eShop, Steam), pavos de Fortnite y otras monedas, y suscripciones (Game Pass, PS Plus). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 20 de diciembre de 2026. 1080 juegos.
+Precios comprobados el 20 de diciembre de 2026. 5080 juegos y 302 tarjetas regalo, monedas, suscripciones y mystery box.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -27,6 +27,29 @@ Precios comprobados el 20 de diciembre de 2026. 1080 juegos.
 - [Juegos de simulación baratos](https://ofertagg.com/juegos-de-simulacion/)
 - [Juegos soulslike baratos](https://ofertagg.com/juegos-soulslike/)
 - [Black Friday 2026 juegos: ofertas en claves de PC, Xbox, PS y Switch](https://ofertagg.com/black-friday/)
+- [Tarjetas PlayStation Store baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/playstation-store/)
+- [Tarjetas Xbox baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/xbox/)
+- [Tarjetas Nintendo eShop baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/nintendo-eshop/)
+- [Tarjetas Steam baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/steam/)
+- [Tarjetas Battle.net baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/battle-net/)
+- [Tarjetas Epic Games baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/epic-games/)
+- [Tarjetas Google Play baratas · precios de hoy](https://ofertagg.com/tarjetas-regalo/google-play/)
+- [Tarjetas regalo baratas: PSN, Xbox, eShop y Steam](https://ofertagg.com/tarjetas-regalo/)
+- [V-Bucks (pavos) baratos · precios de hoy](https://ofertagg.com/monedas/v-bucks-pavos/)
+- [Robux (Roblox) baratos · precios de hoy](https://ofertagg.com/monedas/robux-roblox/)
+- [FC Points baratos · precios de hoy](https://ofertagg.com/monedas/fc-points/)
+- [COD Points baratos · precios de hoy](https://ofertagg.com/monedas/cod-points/)
+- [Valorant Points baratos · precios de hoy](https://ofertagg.com/monedas/valorant-points/)
+- [League of Legends RP baratos · precios de hoy](https://ofertagg.com/monedas/league-of-legends-rp/)
+- [Apex Coins baratos · precios de hoy](https://ofertagg.com/monedas/apex-coins/)
+- [Pavos (V-Bucks), Robux y monedas de juegos baratas](https://ofertagg.com/monedas/)
+- [Xbox Game Pass baratos · precios de hoy](https://ofertagg.com/suscripciones/xbox-game-pass/)
+- [PlayStation Plus baratos · precios de hoy](https://ofertagg.com/suscripciones/playstation-plus/)
+- [Nintendo Switch Online baratos · precios de hoy](https://ofertagg.com/suscripciones/nintendo-switch-online/)
+- [EA Play baratos · precios de hoy](https://ofertagg.com/suscripciones/ea-play/)
+- [World of Warcraft · tiempo de juego baratos · precios de hoy](https://ofertagg.com/suscripciones/world-of-warcraft-tiempo-de-juego/)
+- [Game Pass, PS Plus y Switch Online baratos](https://ofertagg.com/suscripciones/)
+- [Mystery box: claves de Steam aleatorias](https://ofertagg.com/mystery-box/)
 
 ## Juegos populares (precio más barato de la clave de Steam)
 - [Terraria](https://ofertagg.com/juego/terraria/): desde 4,87 € en Steam
@@ -34,15 +57,15 @@ Precios comprobados el 20 de diciembre de 2026. 1080 juegos.
 - [Garry's Mod](https://ofertagg.com/juego/garry-s-mod/): desde 4,99 € en Steam
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
 - [Stardew Valley](https://ofertagg.com/juego/stardew-valley/): desde 8,39 € en Steam
-- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 14,99 € en Steam
+- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 12,20 € en Kinguin
 - [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 33,52 € en Kinguin
-- [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 19,99 € en Steam
+- [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 13,21 € en Kinguin
 - [HELLDIVERS™ 2](https://ofertagg.com/juego/helldiverstm-2/): desde 21,59 € en Loaded
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 29,99 € en Loaded
 - [Left 4 Dead 2](https://ofertagg.com/juego/left-4-dead-2/): desde 1,93 € en Steam
 - [Euro Truck Simulator 2](https://ofertagg.com/juego/euro-truck-simulator-2/): desde 4,99 € en Steam
 - [Baldur's Gate 3](https://ofertagg.com/juego/baldur-s-gate-3/): desde 38,99 € en Steam
-- [Dead by Daylight](https://ofertagg.com/juego/dead-by-daylight/): desde 6,99 € en Loaded
+- [Dead by Daylight](https://ofertagg.com/juego/dead-by-daylight/): desde 6,65 € en Kinguin
 - [Phasmophobia](https://ofertagg.com/juego/phasmophobia/): desde 13,29 € en Steam
 - [Among Us](https://ofertagg.com/juego/among-us/): desde 2,39 € en Loaded
 - [Geometry Dash](https://ofertagg.com/juego/geometry-dash/): desde 2,49 € en Steam

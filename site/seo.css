@@ -1,5 +1,5 @@
 /* Páginas SEO de OfertaGG (juegos y listas). Mismos colores que la web: azul marino + naranja. */
-:root{--bg:#0c0d1f;--bg2:#10122a;--sf:#161937;--sf2:#1e2146;--ln:#292c56;--fg:#f3f3fb;--mut:#a4a7cc;--or:#f26a28;--or2:#ff8b4f;--hot:#ff4d72;--ok:#4fd39b}
+:root{--bg:#07080f;--bg2:#0b0d18;--sf:#11142a;--sf2:#181c37;--ln:#ffffff1c;--fg:#f3f3fb;--mut:#a4a7cc;--or:#ff6b2c;--or2:#ff8f55;--hot:#ff3d6e;--ok:#4fd39b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 "Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:var(--or2)}img{max-width:100%;display:block;height:auto}
 .wrap{max-width:1180px;margin:0 auto;padding:0 16px}

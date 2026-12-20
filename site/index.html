@@ -4,301 +4,434 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>[hidden]{display:none!important}body{margin:0}img{max-width:100%}</style>
-<title>OfertaGG · Comparador de precios de juegos de PC, Xbox, PlayStation y Switch</title>
+<title>OfertaGG · Comparador de precios de juegos, tarjetas regalo, pavos y suscripciones</title>
 <meta name="application-name" content="OfertaGG">
+<meta name="theme-color" content="#07080f">
 <link rel="canonical" href="https://ofertagg.com/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OfertaGG">
 <meta property="og:title" content="OfertaGG · El mismo juego. Menos dinero.">
 <meta property="og:locale" content="es_ES">
-<meta property="og:description" content="Comparador de precios de juegos de PC, Xbox, PlayStation y Switch. Compara Steam, Kinguin y más tiendas y compra tu clave al mejor precio.">
+<meta property="og:description" content="Compara precios de claves de juegos de PC, PlayStation, Xbox y Switch, tarjetas regalo, pavos de Fortnite, Game Pass y PS Plus. Solo códigos que funcionan en España.">
 <meta property="og:url" content="https://ofertagg.com/">
 <meta property="og:image" content="https://ofertagg.com/img/logo.png">
 <meta name="twitter:card" content="summary">
 <meta name="google-site-verification" content="XuuWpAbyqw8ZCxHSCxWhF0-BwBpptKzzrBulyJPpEWo" />
 <meta name='impact-site-verification' value='2789870d-c90d-4314-a4cd-cc5135fb90e0'>
 <link rel="icon" type="image/png" href="img/favicon.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ofertagg.com/#website","name":"OfertaGG","alternateName":["Oferta GG","OfertaGG.com","Ofertagg"],"url":"https://ofertagg.com/","inLanguage":"es","publisher":{"@id":"https://ofertagg.com/#org"}},{"@type":"Organization","@id":"https://ofertagg.com/#org","name":"OfertaGG","url":"https://ofertagg.com/","logo":"https://ofertagg.com/img/logo.png","email":"ofertagg.oficial@gmail.com","slogan":"El mismo juego. Menos dinero.","sameAs":["https://x.com/OfertaGG","https://www.instagram.com/ofertagg.oficial/"]}]}</script>
-<meta name="description" content="OfertaGG compara precios de claves de juegos de PC, Xbox, PlayStation y Switch en varias tiendas. Precios por edición y región, solo claves que se activan en España.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://ofertagg.com/#website","name":"OfertaGG","alternateName":["Oferta GG","OfertaGG.com","Ofertagg"],"url":"https://ofertagg.com/","inLanguage":"es","publisher":{"@id":"https://ofertagg.com/#org"},"potentialAction":{"@type":"SearchAction","target":"https://ofertagg.com/#buscar-{search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","@id":"https://ofertagg.com/#org","name":"OfertaGG","url":"https://ofertagg.com/","logo":"https://ofertagg.com/img/logo.png","email":"ofertagg.oficial@gmail.com","slogan":"El mismo juego. Menos dinero.","sameAs":["https://x.com/OfertaGG","https://www.instagram.com/ofertagg.oficial/"]}]}</script>
+<meta name="description" content="OfertaGG compara precios de claves de juegos de PC, PlayStation, Xbox y Switch, tarjetas regalo (PSN, Xbox, eShop, Steam), pavos de Fortnite, Robux, Game Pass y PS Plus. Solo códigos que funcionan en España.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800&family=Figtree:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap">
-<style>/* Layout: sticky store header + search, full-bleed hero carousel, then shelves of game cards ordered by popularity; game page = gallery left, price-comparison panel right. Single dark look in the OfertaGG brand: deep navy ground from the logo, orange accent, pink-red for discounts. */
+<style>/* OfertaGG 2026 · tienda-comparador oscura y limpia.
+   Fondo casi negro con brillos suaves del naranja de la marca, tarjetas redondeadas, mucha jerarquía tipográfica,
+   cada plataforma con su color y cada sección (juegos, tarjetas, monedas, suscripciones, mystery box) con su sitio. */
 :root{
-  --bg:#0c0d1f; --bg-2:#10122a; --surface:#161937; --surface-2:#1e2146; --line:#292c56; --line-2:#373b6c;
-  --fg:#f3f3fb; --muted:#a4a7cc; --dim:#7b7fa8;
-  --gold:#f26a28; --gold-2:#ff8b4f; --gold-ink:#170903;
-  --hot:#ff4d72; --ok:#4fd39b; --warn:#ffb057; --info:#7fa8ff;
+  --bg:#07080f; --bg-2:#0b0d18; --surface:#11142a; --surface-2:#181c37; --surface-3:#20254a;
+  --line:#ffffff12; --line-2:#ffffff21; --line-3:#ffffff33;
+  --fg:#f5f5fc; --muted:#a8abcf; --dim:#7c80a8;
+  --gold:#ff6b2c; --gold-2:#ff8f55; --gold-ink:#1a0903; --grad:linear-gradient(135deg,#ff8f55 0%,#ff6b2c 45%,#ff3d6e 100%);
+  --hot:#ff3d6e; --ok:#3ddc97; --warn:#ffb547; --info:#7aa7ff; --violet:#a77bff;
+  --pc:#66c0f4; --ps:#3f8cff; --xbox:#35c85a; --switch:#ff4b55;
   --f-display:"Unbounded","Arial Black",system-ui,sans-serif;
   --f-body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
-  --r-s:6px; --r-m:10px; --r-l:16px;
-  --wrap:1280px; --gut:clamp(16px,3vw,32px);
+  --r-s:8px; --r-m:14px; --r-l:20px; --r-xl:28px;
+  --wrap:1320px; --gut:clamp(14px,3vw,32px);
+  --shadow:0 1px 0 #ffffff0d inset,0 20px 50px -20px #000c;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:140px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
-body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:radial-gradient(900px 500px at 85% -120px,#ff6b2c1f,transparent 70%),radial-gradient(700px 420px at -10% 10%,#5b4bff14,transparent 70%);background-repeat:no-repeat}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
 input,select{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}
+img{display:block}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-999px;top:8px;z-index:200;background:var(--gold);color:var(--gold-ink);padding:8px 14px;border-radius:8px;font-weight:700}
+.skip:focus{left:8px}
+main:focus{outline:none}
 .wrap{max-width:var(--wrap);margin:0 auto;padding-inline:var(--gut)}
-.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
-.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
-h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.01em}
-h2{font-size:clamp(18px,2.2vw,24px);font-weight:700}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;margin:0;letter-spacing:-.02em}
+h2{font-size:clamp(19px,2.2vw,26px);font-weight:700}
+.grad-t{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 
 /* demo strip */
 .demo{background:repeating-linear-gradient(135deg,#1d1430 0 14px,#19122a 14px 28px);color:#ffc7a8;font-size:12.5px;text-align:center;padding:7px var(--gut);border-bottom:1px solid #3a2340}
 .demo b{color:var(--gold)}
 
-/* header */
-.hdr{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(12,13,31,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.hdr-row{display:flex;align-items:center;gap:20px;height:68px}
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:50;background:#07080fd9;backdrop-filter:saturate(1.4) blur(18px);-webkit-backdrop-filter:saturate(1.4) blur(18px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.hdr-row{display:flex;align-items:center;gap:22px;height:70px}
 .logo{display:flex;align-items:center;gap:10px;flex:none}
-.logo-mark{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold-2),var(--gold) 55%,#b84a14);display:grid;place-items:center;box-shadow:0 0 0 2px #0c0d1f,0 0 0 3px #b84a1455,0 6px 18px #f26a2833;font-family:var(--f-display);font-weight:800;color:var(--gold-ink);font-size:17px}
-.logo-word{font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:-.03em}
-.logo-word small{display:block;font-family:var(--f-body);font-weight:500;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:-2px}
-.search{position:relative;flex:1;min-width:0;max-width:620px}
-.search-box{display:flex;align-items:center;gap:10px;height:44px;padding:0 14px;background:var(--surface);border:1px solid var(--line-2);border-radius:999px;transition:border-color .15s,background .15s}
-.search-box:focus-within{border-color:var(--gold);background:var(--surface-2)}
+.logo-img{height:34px;width:auto;flex:none}
+.logo-word{font-family:var(--f-display);font-weight:800;font-size:22px;letter-spacing:-.04em;line-height:1}
+.logo-word em{font-style:normal;color:var(--gold)}
+.logo-word small{display:block;font-family:var(--f-body);font-weight:600;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.search{position:relative;flex:1;min-width:0;max-width:680px}
+.search-box{display:flex;align-items:center;gap:10px;height:46px;padding:0 16px;background:var(--surface);border:1px solid var(--line-2);border-radius:14px;transition:border-color .15s,background .15s,box-shadow .15s}
+.search-box:focus-within{border-color:var(--gold);background:var(--surface-2);box-shadow:0 0 0 4px #ff6b2c22}
 .search-box svg{flex:none;color:var(--muted)}
 .search-box input{flex:1;min-width:0;background:none;border:0;outline:0;font-size:15px}
 .search-box input::placeholder{color:var(--dim)}
-.kbd{font-family:var(--f-mono);font-size:11px;color:var(--dim);border:1px solid var(--line-2);border-radius:5px;padding:1px 6px}
-.sugg{position:absolute;left:0;right:0;top:calc(100% + 8px);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-l);box-shadow:0 24px 60px #000a;overflow:hidden;max-height:min(70vh,560px);overflow-y:auto}
+.search-box input::-webkit-search-cancel-button{filter:invert(.6)}
+.kbd{font-family:var(--f-mono);font-size:11px;color:var(--dim);border:1px solid var(--line-2);border-radius:6px;padding:1px 7px}
+.sugg{position:absolute;left:0;right:0;top:calc(100% + 8px);background:var(--surface);border:1px solid var(--line-2);border-radius:var(--r-l);box-shadow:0 30px 70px #000c;overflow:hidden;max-height:min(72vh,600px);overflow-y:auto}
 .sugg-h{padding:12px 16px 6px;display:flex;justify-content:space-between;align-items:center}
 .sugg-item{display:grid;grid-template-columns:92px 1fr auto;gap:14px;align-items:center;padding:8px 16px;cursor:pointer}
-.sugg-item img{width:92px;aspect-ratio:460/215;object-fit:cover;border-radius:5px;background:var(--surface-2)}
+.sugg-item img,.sugg-item .mini-card{width:92px;aspect-ratio:460/215;object-fit:cover;border-radius:7px;background:var(--surface-2)}
 .sugg-item.on,.sugg-item:hover{background:var(--surface-2)}
-.sugg-name{font-weight:600;font-size:14.5px;line-height:1.25;min-width:0}
+.sugg-name{font-weight:650;font-size:14.5px;line-height:1.25;min-width:0}
 .sugg-name mark{background:none;color:var(--gold)}
 .sugg-meta{font-size:12px;color:var(--muted)}
-.sugg-price{text-align:right;font-size:15px;font-weight:700}
+.sugg-price{text-align:right;font-size:15px;font-weight:800}
 .sugg-price .st{margin-top:3px}
 .sugg-chips{display:flex;flex-wrap:wrap;gap:6px;padding:4px 16px 12px}
-.sugg-all{display:block;width:100%;text-align:left;padding:12px 16px;border-top:1px solid var(--line);color:var(--gold);font-weight:600}
+.sugg-all{display:block;width:100%;text-align:left;padding:13px 16px;border-top:1px solid var(--line);color:var(--gold);font-weight:700}
 .sugg-all:hover{background:var(--surface-2)}
 .sugg-empty{padding:18px 16px;color:var(--muted)}
 .hdr-actions{display:flex;align-items:center;gap:8px;flex:none}
-.icon-btn{position:relative;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:var(--fg);border:1px solid var(--line-2)}
+.icon-btn{position:relative;width:44px;height:44px;border-radius:12px;display:grid;place-items:center;color:var(--fg);border:1px solid var(--line-2);background:var(--surface)}
 .icon-btn:hover{border-color:var(--gold);color:var(--gold)}
 .icon-btn .count[hidden]{display:none}
-.icon-btn .count{position:absolute;top:-3px;right:-3px;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--hot);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:42px;padding:0 18px;border-radius:999px;font-weight:700;font-size:14px;white-space:nowrap;transition:transform .12s,background .15s,border-color .15s,color .15s}
+.icon-btn .count{position:absolute;top:-5px;right:-5px;min-width:19px;height:19px;padding:0 5px;border-radius:10px;background:var(--hot);color:#fff;font-size:11px;font-weight:800;display:grid;place-items:center;box-shadow:0 0 0 2px var(--bg)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:12px;font-weight:750;font-size:14px;white-space:nowrap;transition:transform .12s,background .15s,border-color .15s,color .15s,box-shadow .15s}
 .btn:active{transform:scale(.97)}
-.btn-gold{background:var(--gold);color:var(--gold-ink)}
-.btn-gold:hover{background:var(--gold-2)}
-.btn-line{border:1px solid var(--line-2)}
+.btn-gold{background:var(--grad);color:#fff;box-shadow:0 8px 24px -8px #ff6b2c99}
+.btn-gold:hover{box-shadow:0 10px 30px -6px #ff6b2ccc;filter:brightness(1.06)}
+.btn-line{border:1px solid var(--line-2);background:var(--surface)}
 .btn-line:hover{border-color:var(--gold);color:var(--gold)}
-.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none}
-.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#7a5cff,#ff5d6e);display:grid;place-items:center;font-weight:800;font-family:var(--f-display)}
+.btn[disabled]{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none;filter:none}
+.avatar{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,#7a5cff,#ff5d6e);display:grid;place-items:center;font-weight:800;font-family:var(--f-display)}
 
-.nav{display:flex;align-items:center;gap:4px;height:46px;overflow-x:auto;scrollbar-width:none}
+.nav{display:flex;align-items:center;gap:2px;height:48px;overflow-x:auto;scrollbar-width:none;mask-image:linear-gradient(90deg,#000 92%,transparent)}
 .nav::-webkit-scrollbar{display:none}
-.nav a,.nav button{flex:none;padding:7px 12px;border-radius:8px;color:var(--muted);font-weight:600;font-size:14px;white-space:nowrap}
-.nav a:hover,.nav button:hover,.nav .on{color:var(--fg);background:var(--surface)}
-.nav .sep{width:1px;height:20px;background:var(--line-2);margin:0 6px;flex:none}
-.nav .hotlink{color:var(--gold)}
-.upd{margin-left:auto;flex:none;font-size:12px;color:var(--dim);display:flex;align-items:center;gap:6px;padding-left:12px}
-.upd i{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 3px #4fd39b22}
+.nav a,.nav button{flex:none;display:inline-flex;align-items:center;gap:7px;padding:7px 12px;border-radius:10px;color:var(--muted);font-weight:650;font-size:14px;white-space:nowrap;transition:color .15s,background .15s}
+.nav a:hover,.nav button:hover{color:var(--fg);background:var(--surface)}
+.nav .on{color:var(--fg);background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line-2)}
+.nav .sep{width:1px;height:18px;background:var(--line-2);margin:0 6px;flex:none}
+.nav .hotlink{color:var(--gold-2)}
+.nav .mysterylink{color:#c9a7ff}
+.dot-hot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 #ff6b2c88;animation:pulse 1.6s infinite}
+.pfdot{width:8px;height:8px;border-radius:3px;flex:none}
+.pfdot.pf-pc{background:var(--pc)}.pfdot.pf-ps{background:var(--ps)}.pfdot.pf-xbox{background:var(--xbox)}.pfdot.pf-switch{background:var(--switch)}
 
-.mega{position:absolute;left:0;right:0;top:100%;background:var(--bg-2);border-bottom:1px solid var(--line);box-shadow:0 30px 60px #0009}
+.mega{position:absolute;left:0;right:0;top:100%;background:var(--bg-2);border-bottom:1px solid var(--line);box-shadow:0 30px 60px #000a}
 .mega-in{display:grid;grid-template-columns:220px 1fr;gap:32px;padding-block:24px}
 .mega-side{display:flex;flex-direction:column;gap:2px;border-right:1px solid var(--line);padding-right:20px}
-.mega-side a{padding:8px 10px;border-radius:7px;color:var(--muted);font-weight:600}
+.mega-side a{padding:8px 10px;border-radius:8px;color:var(--muted);font-weight:650}
 .mega-side a:hover{background:var(--surface);color:var(--fg)}
 .mega-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
-.gtile{position:relative;height:64px;border-radius:var(--r-m);overflow:hidden;display:flex;align-items:flex-end;padding:8px 10px;font-weight:700;font-size:14px;border:1px solid var(--line)}
-.gtile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4;transition:opacity .2s,transform .3s}
-.gtile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0c0d1fee,#0c0d1f00 80%)}
+.gtile{position:relative;height:64px;border-radius:var(--r-m);overflow:hidden;display:flex;align-items:flex-end;padding:8px 12px;font-weight:750;font-size:14px;border:1px solid var(--line);background:var(--surface)}
+.gtile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42;transition:opacity .2s,transform .35s}
+.gtile::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#07080ff0,#07080f00 85%)}
 .gtile span{position:relative;z-index:1}
 .gtile small{position:relative;z-index:1;margin-left:auto;color:var(--muted);font-weight:500;font-family:var(--f-mono);font-size:11px}
-.gtile:hover img{opacity:.7;transform:scale(1.05)}
-.gtile:hover{border-color:var(--gold)}
+.gtile:hover img{opacity:.75;transform:scale(1.06)}
+.gtile:hover{border-color:var(--line-3)}
 
-/* hero */
-.hero{position:relative;margin-top:20px;border-radius:var(--r-l);overflow:hidden;background:var(--surface);border:1px solid var(--line);min-height:380px;display:grid}
-.hero-slide{grid-area:1/1;position:relative;display:flex;align-items:flex-end;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+/* ---------- mobile tab bar ---------- */
+.tabbar{display:none}
+@media (max-width:820px){
+  .tabbar{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:60;background:#0b0d18f2;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line-2);padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px))}
+  .tabbar a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:700;color:var(--dim);padding:5px 0;border-radius:10px}
+  .tabbar svg{width:22px;height:22px}
+  .tabbar a.on{color:var(--gold)}
+  body{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))}
+  .toast{bottom:calc(86px + env(safe-area-inset-bottom,0px))!important}
+}
+
+/* ---------- home: bento hero ---------- */
+.bento{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:16px;margin-top:20px}
+.bento-side{display:grid;grid-template-rows:1fr 1fr;gap:16px;min-width:0}
+.hero{position:relative;border-radius:var(--r-xl);overflow:hidden;background:var(--surface);border:1px solid var(--line);min-height:420px;display:grid;box-shadow:var(--shadow)}
+.hero-slide{grid-area:1/1;position:relative;display:flex;align-items:flex-end;opacity:0;visibility:hidden;transition:opacity .7s,visibility .7s}
 .hero-slide.on{opacity:1;visibility:visible}
-.hero-slide>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c0d1ff2 0%,#0c0d1fb0 38%,#0c0d1f00 70%),linear-gradient(0deg,#0c0d1fcc,#0c0d1f00 45%)}
-.hero-copy{position:relative;z-index:1;padding:clamp(20px,4vw,44px);max-width:560px;display:flex;flex-direction:column;gap:14px}
-.hero-copy h1{font-size:clamp(26px,4.4vw,46px);font-weight:800;line-height:1.02}
-.hero-copy p{color:#d7d9ee;margin:0;max-width:46ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.hero-price{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.hero-price .big{font-size:30px;font-weight:800}
+.hero-slide>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform 7s ease-out}
+.hero-slide.on>img{transform:scale(1)}
+.hero-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#07080ff5 0%,#07080fb8 38%,#07080f10 72%),linear-gradient(0deg,#07080fe0,#07080f00 50%)}
+.hero-copy{position:relative;z-index:1;padding:clamp(22px,4vw,44px);max-width:580px;display:flex;flex-direction:column;gap:14px}
+.hero-copy h1{font-size:clamp(28px,4.2vw,50px);font-weight:800;line-height:1}
+.hero-copy p{color:#d9dbf0;margin:0;max-width:46ch;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.hero-price{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.hero-price .big{font-size:34px;font-weight:800}
 .hero-dots{position:absolute;z-index:2;right:20px;bottom:20px;display:flex;gap:8px}
-.hero-dots button{width:54px;height:30px;border-radius:5px;overflow:hidden;border:2px solid transparent;opacity:.55;transition:opacity .2s,border-color .2s}
+.hero-dots button{width:56px;height:32px;border-radius:7px;overflow:hidden;border:2px solid transparent;opacity:.5;transition:opacity .2s,border-color .2s,transform .2s}
 .hero-dots button img{width:100%;height:100%;object-fit:cover}
-.hero-dots button.on{opacity:1;border-color:var(--gold)}
+.hero-dots button.on{opacity:1;border-color:var(--gold);transform:translateY(-2px)}
+.promo{position:relative;border-radius:var(--r-xl);overflow:hidden;padding:22px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;border:1px solid var(--line-2);min-height:200px;isolation:isolate;transition:transform .2s,box-shadow .2s}
+.promo:hover{transform:translateY(-3px);box-shadow:0 24px 50px -20px #000}
+.promo::before{content:"";position:absolute;inset:0;z-index:-2;background:var(--pg,linear-gradient(135deg,#1e3a8a,#0b0d18))}
+.promo::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(400px 200px at 100% 0%,#ffffff22,transparent 60%)}
+.promo .eyebrow{color:#ffffffb3}
+.promo h3{font-size:22px;line-height:1.1}
+.promo p{margin:0;color:#ffffffc7;font-size:14px}
+.promo .go-arrow{position:absolute;right:18px;top:18px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#ffffff1f;backdrop-filter:blur(6px)}
+.promo-cards{position:absolute;right:-16px;top:14px;display:flex;gap:0;z-index:-1;transform:rotate(-8deg)}
+.promo-cards .gc{width:120px;margin-left:-60px;box-shadow:0 12px 30px #0008}
+.promo-cards .gc:nth-child(2){transform:translateY(16px) rotate(6deg)}
+.promo-cards .gc:nth-child(3){transform:translateY(32px) rotate(12deg)}
+.promo .mbox{position:absolute;right:12px;top:10px;font-size:84px;line-height:1;z-index:-1;filter:drop-shadow(0 14px 24px #0009);transform:rotate(10deg)}
 
-/* store badge ("logo" slot) */
-.st{display:inline-flex;align-items:center;gap:6px;height:22px;padding:0 8px 0 4px;border-radius:5px;font-size:11.5px;font-weight:700;letter-spacing:.01em;white-space:nowrap;background:var(--surface-2);color:var(--fg);border:1px solid var(--line-2)}
-.st i{width:15px;height:15px;border-radius:4px;display:grid;place-items:center;font-style:normal;font-size:9px;font-weight:900;font-family:var(--f-display);color:#fff}
-.st-lg{height:30px;font-size:13.5px;padding:0 10px 0 5px;gap:8px}
-.st-lg i{width:21px;height:21px;font-size:11px;border-radius:5px}
+/* trust strip */
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:16px;border:1px solid var(--line);border-radius:var(--r-l);background:var(--bg-2);overflow:hidden}
+.trust>div{display:flex;align-items:center;gap:12px;padding:14px 18px;border-right:1px solid var(--line);min-width:0}
+.trust>div:last-child{border-right:0}
+.trust .ti{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#ff6b2c1a;color:var(--gold-2)}
+.trust b{display:block;font-size:14px;line-height:1.2}
+.trust span{font-size:12.5px;color:var(--muted)}
+.stores-row{display:flex;align-items:center;gap:10px 14px;flex-wrap:wrap;margin-top:14px;font-size:12.5px;color:var(--muted)}
 
-/* strip */
-.strip{display:flex;align-items:center;gap:12px 18px;flex-wrap:wrap;margin-top:18px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--bg-2)}
-.strip .eyebrow{margin-right:4px}
+/* platform tiles */
+.pftiles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pftile{position:relative;overflow:hidden;border-radius:var(--r-l);padding:18px 18px 16px;min-height:132px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line-2);isolation:isolate;transition:transform .2s,border-color .2s}
+.pftile::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(260px 160px at 100% 0%,var(--pfc),transparent 70%),var(--surface);opacity:.95}
+.pftile:hover{transform:translateY(-3px);border-color:var(--pfc)}
+.pftile b{font-family:var(--f-display);font-size:20px;letter-spacing:-.02em}
+.pftile small{color:var(--muted);font-size:13px}
+.pftile .imgs{position:absolute;right:-10px;bottom:-14px;display:flex;z-index:-1;opacity:.55;transform:rotate(-6deg)}
+.pftile .imgs img{width:92px;aspect-ratio:460/215;object-fit:cover;border-radius:6px;margin-left:-34px;box-shadow:0 8px 20px #000a}
+.pftile.pf-pc{--pfc:#66c0f455}.pftile.pf-ps{--pfc:#3f8cff66}.pftile.pf-xbox{--pfc:#35c85a55}.pftile.pf-switch{--pfc:#ff4b5566}
 
-/* shelves */
-.shelf{margin-top:44px}
-.shelf-h{display:flex;align-items:flex-end;gap:16px;margin-bottom:16px}
-.shelf-h p{margin:4px 0 0;color:var(--muted);font-size:14px}
-.shelf-h .more{margin-left:auto;flex:none;color:var(--gold);font-weight:700;font-size:14px;white-space:nowrap}
-.shelf-h .more:hover{text-decoration:underline}
-.tier{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+/* ---------- shelves ---------- */
+.shelf{margin-top:52px}
+.shelf-h{display:flex;align-items:flex-end;gap:16px;margin-bottom:18px}
+.shelf-h p{margin:5px 0 0;color:var(--muted);font-size:14px}
+.shelf-h .more{margin-left:auto;flex:none;color:var(--gold-2);font-weight:750;font-size:14px;white-space:nowrap;padding:7px 12px;border-radius:10px;border:1px solid var(--line-2)}
+.shelf-h .more:hover{border-color:var(--gold);background:#ff6b2c14}
+.tier{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-2);margin-bottom:7px}
 .tier b{display:inline-flex;gap:2px}
 .tier b i{width:5px;height:12px;border-radius:2px;background:var(--gold)}
-.tier b i.off{background:var(--line-2)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(228px,1fr));gap:18px}
-.grid.big{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
-.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(228px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
+.tier b i.off{background:var(--line-3)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:18px}
+.grid.big{grid-template-columns:repeat(auto-fill,minmax(290px,1fr))}
+.row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(232px,1fr);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin;scrollbar-color:var(--line-2) transparent}
 .row>*{scroll-snap-align:start}
 @media (min-width:1100px){.row{grid-auto-columns:calc((100% - 72px)/5)}}
 
-.card{position:relative;display:flex;flex-direction:column;border-radius:var(--r-m);background:var(--surface);border:1px solid var(--line);overflow:hidden;transition:transform .18s,border-color .18s,box-shadow .18s;min-width:0}
-.card:hover{transform:translateY(-3px);border-color:var(--line-2);box-shadow:0 18px 40px #0008}
+.card{position:relative;display:flex;flex-direction:column;border-radius:var(--r-m);background:var(--surface);border:1px solid var(--line);overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s;min-width:0}
+.card:hover{transform:translateY(-4px);border-color:var(--line-3);box-shadow:0 22px 44px -18px #000}
 .card-img{position:relative;aspect-ratio:460/215;background:var(--surface-2);overflow:hidden}
-.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
-.card:hover .card-img img{transform:scale(1.04)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .card-img img{transform:scale(1.05)}
 .flag{position:absolute;left:8px;top:8px;display:flex;gap:6px;flex-wrap:wrap}
-.pill{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:5px;font-size:11px;font-weight:800;letter-spacing:.04em;text-transform:uppercase}
+.pill{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;font-size:10.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
 .pill-new{background:var(--info);color:#0b1330}
-.pill-soon{background:var(--gold);color:var(--gold-ink)}
+.pill-soon{background:#ffffffe6;color:#111}
 .pill-free{background:var(--ok);color:#06251a}
-.pill-ghost{background:#0c0d1fcc;color:var(--fg);backdrop-filter:blur(4px)}
-.heart{position:absolute;right:8px;top:8px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#0c0d1fb3;backdrop-filter:blur(4px);color:var(--fg);opacity:0;transition:opacity .15s,color .15s}
+.pill-hot{background:var(--grad);color:#fff}
+.pill-ghost{background:#07080fcc;color:var(--fg);backdrop-filter:blur(4px)}
+.pill-violet{background:#a77bff;color:#160832}
+.heart{position:absolute;right:8px;top:8px;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#07080fb3;backdrop-filter:blur(6px);color:var(--fg);opacity:0;transition:opacity .15s,color .15s}
 .card:hover .heart,.heart.on,.heart:focus-visible{opacity:1}
+@media (hover:none){.heart{opacity:1}}
 .heart.on{color:var(--hot)}
 .card-b{display:flex;flex-direction:column;gap:10px;padding:12px 14px 14px;flex:1}
 .card-t{font-weight:700;font-size:15px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
 .card-p{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:6px 8px;flex-wrap:wrap}
 .card-p>div:first-child{min-width:0}
-.price .now,.price .was{white-space:nowrap}
-.offer-m .st,.deal-m .st{align-self:flex-start}
 .card-p .lbl{font-size:11px;color:var(--dim);margin-bottom:4px}
 .price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;justify-content:flex-end}
-.price .now{font-size:19px;font-weight:800}
+.price .now,.price .was{white-space:nowrap}
+.price .now{font-size:20px;font-weight:800}
 .price .was{font-size:12.5px;color:var(--dim);text-decoration:line-through}
-.off{display:inline-grid;place-items:center;height:22px;padding:0 6px;border-radius:5px;background:var(--hot);color:#fff;font-weight:800;font-size:12px;font-family:var(--f-mono)}
-.base-tag{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px dashed var(--line-2);border-radius:4px;padding:1px 6px}
+.off{display:inline-grid;place-items:center;height:23px;padding:0 7px;border-radius:7px;background:var(--hot);color:#fff;font-weight:800;font-size:12px;font-family:var(--f-mono)}
+.base-tag{font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);border:1px dashed var(--line-3);border-radius:5px;padding:1px 6px}
+.offer-m .st,.deal-m .st{align-self:flex-start}
 
-/* deals list (ending soon) */
-.deals{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:12px}
-.deal{display:grid;grid-template-columns:120px 1fr auto;gap:14px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);min-width:0}
-.deal:hover{border-color:var(--line-2);background:var(--surface-2)}
-.deal img{width:120px;aspect-ratio:460/215;object-fit:cover;border-radius:6px}
+/* store badge */
+.st{display:inline-flex;align-items:center;gap:6px;height:23px;padding:0 8px 0 4px;border-radius:7px;font-size:11.5px;font-weight:750;letter-spacing:.01em;white-space:nowrap;background:var(--surface-2);color:var(--fg);border:1px solid var(--line-2)}
+.st i{width:15px;height:15px;border-radius:4px;display:grid;place-items:center;font-style:normal;font-size:9px;font-weight:900;font-family:var(--f-display);color:#fff}
+.st-lg{height:31px;font-size:13.5px;padding:0 10px 0 5px;gap:8px}
+.st-lg i{width:21px;height:21px;font-size:11px;border-radius:6px}
+.soon-l{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-left:6px}
+.st-soon{opacity:.45;filter:grayscale(.6)}
+
+/* deals list */
+.deals{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:12px}
+.deal{display:grid;grid-template-columns:120px 1fr auto;gap:14px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);min-width:0;transition:border-color .15s,background .15s}
+.deal:hover{border-color:var(--line-3);background:var(--surface-2)}
+.deal img{width:120px;aspect-ratio:460/215;object-fit:cover;border-radius:8px}
 .deal-n{font-weight:700;line-height:1.25;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .deal-m{display:flex;gap:8px;align-items:center;margin-top:6px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
-.clock{display:inline-flex;align-items:center;gap:4px;color:var(--warn);font-weight:600}
+.clock{display:inline-flex;align-items:center;gap:4px;color:var(--warn);font-weight:650}
 .deal .price{flex-direction:column;align-items:flex-end;gap:2px}
+
+/* hot deals */
+.live{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 #ff6b2c88;animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px #ff6b2c00}100%{box-shadow:0 0 0 0 #ff6b2c00}}
+.hotgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.hotc{position:relative;display:grid;border-radius:var(--r-l);overflow:hidden;border:1px solid #ff6b2c55;background:linear-gradient(180deg,#ff6b2c14,transparent 60%),var(--surface);transition:transform .2s,box-shadow .2s}
+.hotc:hover{transform:translateY(-4px);box-shadow:0 20px 44px -16px #ff6b2c55}
+.hotc img{width:100%;aspect-ratio:460/215;object-fit:cover}
+.hotc-b{display:flex;flex-direction:column;gap:8px;padding:14px 16px 16px;min-width:0}
+.hotc-b b{font-size:16px;line-height:1.25}
+.hotc-b .pill{align-self:flex-start}
+.hotc-p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hotc-p .now{font-size:25px;font-weight:800}
+.hotc-p .was{color:var(--dim);text-decoration:line-through;font-size:13px}
+.hotc-p .st{align-self:center}
+.hotnote{background:#ff6b2c14;color:#ffc7a8;border:1px solid #ff6b2c55}
+.hotnote svg{flex:none;margin-top:2px}
 
 /* genres */
 .genres{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
-.genres .gtile{height:96px;font-size:16px}
+.genres .gtile{height:100px;font-size:16px}
 
-/* how it works */
-.how{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;background:var(--bg-2)}
-.how>div{padding:24px;border-right:1px solid var(--line);display:flex;flex-direction:column;gap:8px}
-.how>div:last-child{border-right:0}
-.how .n{font-family:var(--f-display);font-weight:800;font-size:28px;color:var(--gold)}
+/* ---------- gift cards / product cards ---------- */
+.gc{container-type:inline-size;position:relative;aspect-ratio:1.586;border-radius:12px;overflow:hidden;isolation:isolate;color:#fff;padding:9% 9%;display:flex;flex-direction:column;justify-content:space-between;
+  background:linear-gradient(135deg,var(--c2),var(--c1));box-shadow:inset 0 0 0 1px #ffffff26}
+.gc::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 100% 0%,#ffffff40,transparent 55%),repeating-linear-gradient(115deg,#ffffff08 0 2px,transparent 2px 12px)}
+.gc::after{content:"";position:absolute;right:-18%;bottom:-38%;width:70%;aspect-ratio:1;border-radius:50%;background:#ffffff14;z-index:-1}
+.gc-brand{font-family:var(--f-display);font-weight:800;font-size:clamp(9px,7.6cqw,20px);letter-spacing:-.01em;line-height:1.1;text-shadow:0 1px 8px #0005;max-width:80%}
+.gc-val{font-family:var(--f-display);font-weight:800;font-size:clamp(16px,17cqw,64px);white-space:nowrap;line-height:1;letter-spacing:-.03em;text-shadow:0 2px 14px #0006}
+.gc-val small{font-size:.48em;font-weight:700;letter-spacing:0;opacity:.9;margin-left:3px}
+.gc-val.stack small{display:block;margin:4px 0 0;font-size:.42em}
+.gc-chip{position:absolute;right:9%;top:9%;width:15%;aspect-ratio:1.3;border-radius:4px;background:linear-gradient(135deg,#ffe7a8,#c99a3a);opacity:.85}
+
+.gc.mystery{background:radial-gradient(120% 90% at 0% 100%,#ff6b2c,transparent 60%),linear-gradient(135deg,#5b2bd6,#170a33)}
+.gc.mystery .q{position:absolute;right:8%;bottom:4%;font-family:var(--f-display);font-weight:800;font-size:40cqw;opacity:.25;line-height:1}
+.mini-card{display:grid;place-items:center}
+
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.pcard{display:flex;flex-direction:column;gap:12px;padding:12px;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line);transition:transform .2s,border-color .2s,box-shadow .2s;min-width:0}
+.pcard:hover{transform:translateY(-4px);border-color:var(--line-3);box-shadow:0 22px 44px -18px #000}
+.pcard-t{font-weight:700;font-size:14.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.5em}
+.pcard-m{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;margin-top:auto}
+.pcard-m .lbl{font-size:11px;color:var(--dim)}
+.save{font-size:11.5px;font-weight:800;color:var(--ok)}
+.flagc{font-size:11px;color:var(--muted);display:inline-flex;gap:4px;align-items:center}
+
+.brandgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.btile{position:relative;display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:var(--r-l);border:1px solid var(--line-2);background:var(--surface);overflow:hidden;transition:transform .2s,border-color .2s}
+.btile:hover{transform:translateY(-3px);border-color:var(--line-3)}
+.btile .gc{width:100%}
+.btile b{font-size:14.5px;line-height:1.2}
+.btile small{color:var(--muted);font-size:12.5px}
+.btile small b{color:var(--fg);font-family:var(--f-mono);font-size:13px}
+
+.cathero{position:relative;overflow:hidden;border-radius:var(--r-xl);padding:clamp(22px,4vw,40px);margin-top:18px;border:1px solid var(--line-2);display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:center;isolation:isolate}
+.cathero::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--chg,radial-gradient(600px 300px at 100% 0%,#ff6b2c33,transparent 70%)),var(--surface)}
+.cathero h1{font-size:clamp(26px,3.6vw,42px);font-weight:800;line-height:1.05}
+.cathero p{color:#d5d7ee;margin:12px 0 0;max-width:60ch}
+.cathero .art{display:flex;justify-content:flex-end}
+.cathero .art .gc{width:min(280px,100%);transform:rotate(-6deg);box-shadow:0 24px 60px #000b}
+.chiprow{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 16px}
+.chip{height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--line-2);font-size:13px;font-weight:700;color:var(--muted);display:inline-flex;align-items:center;gap:6px;background:var(--surface);white-space:nowrap}
+.chip:hover{color:var(--fg);border-color:var(--line-3)}
+.chip.on{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.chip small{font-family:var(--f-mono);font-size:11px;opacity:.7}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.note{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border-radius:12px;font-size:13.5px;background:#7aa7ff12;border:1px solid #7aa7ff33;color:#cfdcff}
+.note svg{flex:none;margin-top:2px}
+.note.warn{background:#ffb54712;border-color:#ffb54740;color:#ffe2b3}
+
+/* ---------- how / alerts / faq ---------- */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.how>div{padding:22px;border:1px solid var(--line);border-radius:var(--r-l);background:var(--bg-2);display:flex;flex-direction:column;gap:8px}
+.how .n{font-family:var(--f-display);font-weight:800;font-size:15px;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--grad);color:#fff}
 .how h3{font-size:16px}
 .how p{margin:0;color:var(--muted);font-size:14px}
-.disclose{margin-top:12px;font-size:13px;color:var(--dim)}
-
-.alerts{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding:clamp(20px,4vw,36px);border-radius:var(--r-l);background:radial-gradient(ellipse at 100% 0%,#f26a2826,transparent 60%),var(--surface);border:1px solid var(--line-2)}
-.alerts h2{font-size:clamp(20px,2.6vw,30px)}
+.disclose{margin-top:14px;font-size:13px;color:var(--dim)}
+.alerts{display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center;padding:clamp(22px,4vw,40px);border-radius:var(--r-xl);background:radial-gradient(ellipse at 100% 0%,#ff6b2c30,transparent 60%),radial-gradient(ellipse at 0% 100%,#5b4bff22,transparent 60%),var(--surface);border:1px solid var(--line-2)}
+.alerts h2{font-size:clamp(21px,2.6vw,32px)}
 .alerts p{color:var(--muted);margin:10px 0 0}
 .alerts ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .alerts li{display:flex;gap:10px;align-items:flex-start;font-size:14px}
 .alerts li svg{flex:none;color:var(--ok);margin-top:2px}
-
-.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq{max-width:900px}
+.faq details{border:1px solid var(--line);border-radius:var(--r-m);padding:14px 18px;background:var(--bg-2);margin-bottom:10px}
+.faq details[open]{border-color:var(--line-2);background:var(--surface)}
 .faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";color:var(--gold);font-weight:800;font-size:18px;line-height:1}
 .faq details[open] summary::after{content:"–"}
 .faq p{color:var(--muted);margin:10px 0 0;max-width:75ch}
 
-footer{margin-top:64px;border-top:1px solid var(--line);background:var(--bg-2)}
-.foot{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:28px;padding-block:36px}
-.foot h4{margin:0 0 10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+footer{margin-top:72px;border-top:1px solid var(--line);background:var(--bg-2)}
+.foot{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:28px;padding-block:40px}
+.foot h4{margin:0 0 12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .foot a{display:block;color:var(--dim);font-size:14px;padding:3px 0}
 .foot a:hover{color:var(--fg)}
-.foot p{color:var(--dim);font-size:13px;max-width:40ch}
+.foot p{color:var(--dim);font-size:13px;max-width:44ch}
+.foot .logo{display:flex}
+.foot-badges{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.foot-badges span{font-size:12px;color:var(--muted);border:1px solid var(--line-2);border-radius:999px;padding:4px 10px}
 .legal{border-top:1px solid var(--line);padding-block:16px;font-size:12px;color:var(--dim)}
 
-/* catalog */
+/* ---------- catalog ---------- */
 .crumbs{display:flex;gap:8px;align-items:center;font-size:13px;color:var(--dim);margin-top:22px;flex-wrap:wrap}
 .crumbs a:hover{color:var(--fg)}
-.cat{display:grid;grid-template-columns:250px 1fr;gap:28px;margin-top:18px}
+.cat{display:grid;grid-template-columns:260px 1fr;gap:28px;margin-top:18px}
 .cat-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px}
-.cat-head h1{font-size:clamp(22px,3vw,32px);font-weight:800;margin-right:auto}
-.sel{height:40px;padding:0 12px;border-radius:9px;background:var(--surface);border:1px solid var(--line-2)}
-.filters{display:flex;flex-direction:column;gap:6px;align-self:start;position:sticky;top:130px;max-height:calc(100vh - 150px);overflow-y:auto;padding-right:6px;scrollbar-width:thin}
+.cat-head h1{font-size:clamp(23px,3vw,34px);font-weight:800;margin-right:auto}
+.sel{height:42px;padding:0 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line-2)}
+.filters{display:flex;flex-direction:column;gap:6px;align-self:start;position:sticky;top:136px;max-height:calc(100vh - 156px);overflow-y:auto;padding:4px 8px 4px 0;scrollbar-width:thin}
 .fgrp{border-bottom:1px solid var(--line);padding:12px 0}
-.fgrp>summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;font-size:14px}
+.fgrp>summary{cursor:pointer;font-weight:750;list-style:none;display:flex;justify-content:space-between;font-size:14px}
+.fgrp>summary::-webkit-details-marker{display:none}
 .fgrp>summary::after{content:"+";color:var(--muted)}
 .fgrp[open]>summary::after{content:"–"}
 .fopts{display:flex;flex-direction:column;gap:2px;margin-top:10px}
-.chk{display:flex;align-items:center;gap:10px;padding:5px 6px;border-radius:6px;cursor:pointer;font-size:14px;color:var(--muted)}
+.chk{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:8px;cursor:pointer;font-size:14px;color:var(--muted)}
 .chk:hover{background:var(--surface);color:var(--fg)}
 .chk input{accent-color:var(--gold);width:16px;height:16px}
 .chk small{margin-left:auto;font-family:var(--f-mono);color:var(--dim);font-size:11px}
 .range{width:100%;accent-color:var(--gold)}
-.chips{display:flex;gap:8px;flex-wrap:wrap}
-.chip{height:30px;padding:0 12px;border-radius:999px;border:1px solid var(--line-2);font-size:13px;font-weight:600;color:var(--muted);display:inline-flex;align-items:center;gap:6px}
-.chip:hover{color:var(--fg);border-color:var(--muted)}
-.chip.on{background:var(--gold);color:var(--gold-ink);border-color:var(--gold)}
-.empty{padding:48px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line-2);border-radius:var(--r-l)}
+.lbl-row{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted)}
+.empty{padding:48px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line-3);border-radius:var(--r-l)}
+.fbtn{display:none}
+.morebtn{display:flex;margin:22px auto 0}
 
-/* game page */
-.gp-bg{position:absolute;inset:0 0 auto 0;height:520px;overflow:hidden;z-index:-1}
-.gp-bg img{width:100%;height:100%;object-fit:cover;filter:blur(40px) saturate(1.2);opacity:.35;transform:scale(1.2)}
-.gp-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),#0c0d1f00)}
+/* ---------- game page ---------- */
+.gp-bg{position:absolute;inset:0 0 auto 0;height:560px;overflow:hidden;z-index:-1}
+.gp-bg img{width:100%;height:100%;object-fit:cover;filter:blur(48px) saturate(1.3);opacity:.38;transform:scale(1.2)}
+.gp-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--bg),#07080f00)}
 .gp{position:relative;isolation:isolate}
 .gp-top{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px;margin-top:14px}
-.gp-title{font-size:clamp(24px,3.6vw,40px);font-weight:800;line-height:1.05;margin-top:6px}
+.gp-title{font-size:clamp(26px,3.6vw,42px);font-weight:800;line-height:1.04;margin-top:6px}
 .gp-sub{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;color:var(--muted);font-size:14px;margin-top:10px}
-.gp-sub b{color:var(--fg);font-weight:600}
+.gp-sub b{color:var(--fg);font-weight:650}
 .gal-main{position:relative;aspect-ratio:16/9;border-radius:var(--r-l);overflow:hidden;background:var(--surface);border:1px solid var(--line);cursor:zoom-in}
 .gal-main img{width:100%;height:100%;object-fit:cover}
-.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:42px;height:42px;border-radius:50%;background:#0c0d1fb3;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.gal-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:12px;background:#07080fb3;display:grid;place-items:center;backdrop-filter:blur(6px)}
 .gal-nav:hover{background:var(--gold);color:var(--gold-ink)}
 .gal-nav.l{left:12px}.gal-nav.r{right:12px}
-.gal-count{position:absolute;right:12px;bottom:12px;background:#0c0d1fb3;padding:3px 9px;border-radius:6px;font-size:12px}
+.gal-count{position:absolute;right:12px;bottom:12px;background:#07080fb3;padding:3px 9px;border-radius:7px;font-size:12px}
 .thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px}
-.thumbs button{aspect-ratio:16/9;border-radius:8px;overflow:hidden;border:2px solid transparent;opacity:.6;transition:opacity .15s,border-color .15s;position:relative}
+.thumbs button{aspect-ratio:16/9;border-radius:10px;overflow:hidden;border:2px solid transparent;opacity:.6;transition:opacity .15s,border-color .15s;position:relative}
 .thumbs button img{width:100%;height:100%;object-fit:cover}
 .thumbs button.on{border-color:var(--gold);opacity:1}
-.thumbs .vid{display:grid;place-items:center;background:var(--surface-2);opacity:1;border:1px solid var(--line-2);font-size:12px;font-weight:700;gap:2px;align-content:center;color:var(--fg)}
+.thumbs .vid{display:grid;place-items:center;background:var(--surface-2);opacity:1;border:1px solid var(--line-2);font-size:12px;font-weight:700;gap:2px;align-content:center;color:var(--fg);border-radius:10px}
 .thumbs .vid:hover{border-color:var(--gold);color:var(--gold)}
 .tags{display:flex;gap:6px;flex-wrap:wrap}
-.tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:5px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+.tag{font-size:12px;font-weight:650;padding:4px 10px;border-radius:7px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
 .tag:hover{color:var(--fg);border-color:var(--line-2)}
 
-.buy{position:sticky;top:130px;align-self:start;display:flex;flex-direction:column;gap:14px;padding:18px;border-radius:var(--r-l);background:var(--surface);border:1px solid var(--line-2);box-shadow:0 24px 60px #0007}
+.buy{position:sticky;top:136px;align-self:start;display:flex;flex-direction:column;gap:14px;padding:20px;border-radius:var(--r-xl);background:linear-gradient(180deg,#ffffff07,transparent 30%),var(--surface);border:1px solid var(--line-2);box-shadow:0 30px 70px -20px #000d}
 .buy-best{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.buy-best .now{font-size:32px;font-weight:800;line-height:1}
-.seg{display:flex;padding:3px;border-radius:10px;background:var(--bg-2);border:1px solid var(--line);gap:3px}
-.seg button{flex:1;padding:7px 8px;border-radius:7px;font-size:13px;font-weight:700;color:var(--muted);display:flex;flex-direction:column;align-items:center;line-height:1.2}
+.buy-best .now{font-size:34px;font-weight:800;line-height:1}
+.seg{display:flex;padding:3px;border-radius:12px;background:var(--bg-2);border:1px solid var(--line);gap:3px;flex-wrap:wrap}
+.seg button{flex:1;min-width:72px;padding:7px 8px;border-radius:9px;font-size:13px;font-weight:750;color:var(--muted);display:flex;flex-direction:column;align-items:center;line-height:1.2}
 .seg button small{font-weight:500;font-size:11px;color:var(--dim);font-family:var(--f-mono)}
-.seg button.on{background:var(--surface-2);color:var(--fg);box-shadow:inset 0 0 0 1px var(--line-2)}
-.seg button.on small{color:var(--gold)}
-.lbl-row{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--muted)}
-.reg-note{font-size:12.5px;padding:8px 10px;border-radius:8px;display:flex;gap:8px;align-items:flex-start}
-.reg-note.ok{background:#4fd39b14;color:#9ee8c6;border:1px solid #4fd39b33}
-.reg-note.bad{background:#ff5d6e14;color:#ffb3bb;border:1px solid #ff5d6e40}
-.offers{display:flex;flex-direction:column;gap:8px;max-height:420px;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
-.offer{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg-2);cursor:pointer;transition:border-color .15s,background .15s}
-.offer:hover{border-color:var(--line-2)}
-.offer.on{border-color:var(--gold);background:#f26a280f}
+.seg button.on{background:var(--surface-3);color:var(--fg);box-shadow:inset 0 0 0 1px var(--line-2)}
+.seg button.on small{color:var(--gold-2)}
+.reg-note{font-size:12.5px;padding:9px 11px;border-radius:10px;display:flex;gap:8px;align-items:flex-start}
+.reg-note svg{flex:none;margin-top:1px}
+.reg-note.ok{background:#3ddc9714;color:#a6eccd;border:1px solid #3ddc9733}
+.reg-note.bad{background:#ff3d6e14;color:#ffb3c4;border:1px solid #ff3d6e40}
+.offers{display:flex;flex-direction:column;gap:8px;max-height:430px;overflow-y:auto;padding-right:4px;scrollbar-width:thin}
+.offer{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--bg-2);cursor:pointer;transition:border-color .15s,background .15s}
+.offer:hover{border-color:var(--line-3)}
+.offer.on{border-color:var(--gold);background:#ff6b2c10}
 .offer input{position:absolute;opacity:0;pointer-events:none}
-.radio{width:18px;height:18px;border-radius:50%;border:2px solid var(--line-2);display:grid;place-items:center}
+.radio{width:18px;height:18px;border-radius:50%;border:2px solid var(--line-3);display:grid;place-items:center}
 .offer.on .radio{border-color:var(--gold)}
 .offer.on .radio::after{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold)}
 .offer-m{display:flex;flex-direction:column;gap:5px;min-width:0}
@@ -306,36 +439,54 @@ footer{margin-top:64px;border-top:1px solid var(--line);background:var(--bg-2)}
 .offer .price{flex-direction:column;align-items:flex-end;gap:2px}
 .offer .now{font-size:17px}
 .best-badge{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ok)}
-.go{height:50px;font-size:15px;width:100%;border-radius:12px}
+.go{height:52px;font-size:15px;width:100%;border-radius:14px}
 .buy-foot{font-size:11.5px;color:var(--dim);line-height:1.45}
 .buy-actions{display:flex;gap:8px}
-.buy-actions .btn{flex:1;height:38px;font-size:13px}
+.buy-actions .btn{flex:1;height:40px;font-size:13px}
 .btn.on{color:var(--hot);border-color:var(--hot)}
+.soon-box{display:flex;flex-direction:column;gap:8px;padding:10px 12px;border:1px dashed var(--line-3);border-radius:12px;font-size:12.5px;color:var(--muted)}
+.soon-box div{display:flex;flex-wrap:wrap;gap:6px}
+.mbuy{display:none}
 
-.gp-sec{margin-top:40px}
+.gp-sec{margin-top:44px}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto;scrollbar-width:none}
-.tabs button{padding:10px 14px;font-weight:700;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.tabs button{padding:11px 14px;font-weight:750;color:var(--muted);border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
 .tabs button.on{color:var(--fg);border-color:var(--gold)}
 .about{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:28px}
-.prose{white-space:pre-line;color:#d7d9ee;max-width:72ch;line-height:1.65}
+.prose{white-space:pre-line;color:#d9dbf0;max-width:72ch;line-height:1.7}
 .facts{display:grid;grid-template-columns:auto 1fr;gap:10px 16px;font-size:14px;align-self:start;padding:18px;border:1px solid var(--line);border-radius:var(--r-l);background:var(--bg-2)}
 .facts dt{color:var(--dim)}
-.facts dd{margin:0;font-weight:600;min-width:0}
-.facts dd a{color:var(--gold)}
-.score{display:inline-grid;place-items:center;width:34px;height:28px;border-radius:6px;font-weight:800;font-family:var(--f-mono);color:#06251a;background:var(--ok)}
+.facts dd{margin:0;font-weight:650;min-width:0}
+.facts dd a{color:var(--gold-2)}
+.score{display:inline-grid;place-items:center;width:34px;height:28px;border-radius:7px;font-weight:800;font-family:var(--f-mono);color:#06251a;background:var(--ok)}
 .score.mid{background:var(--warn);color:#2a1700}
 .reqs{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .reqs>div{padding:18px;border:1px solid var(--line);border-radius:var(--r-l);background:var(--bg-2);min-width:0}
-.reqs pre{white-space:pre-wrap;font-family:var(--f-body);color:#d7d9ee;margin:10px 0 0;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.reqs pre{white-space:pre-wrap;font-family:var(--f-body);color:#d9dbf0;margin:10px 0 0;font-size:14px;line-height:1.6;overflow-wrap:anywhere}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:14px;border:1px solid var(--line);border-radius:var(--r-l);overflow:hidden;background:var(--bg-2)}
+.cmp th,.cmp td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.cmp th{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);font-weight:700;background:var(--surface)}
+.cmp tr:last-child td{border-bottom:0}
+.cmp td.r{text-align:right;font-family:var(--f-mono);font-weight:700}
+.cmp .best{color:var(--ok)}
+
+/* product page */
+.pp-top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;margin-top:18px;align-items:start}
+.pp-art{padding:clamp(20px,5vw,56px);border-radius:var(--r-xl);border:1px solid var(--line);background:radial-gradient(500px 300px at 50% 0%,#ffffff0c,transparent 70%),var(--bg-2);display:grid;place-items:center}
+.pp-art .gc{width:min(420px,100%);box-shadow:0 40px 80px -20px #000}
+.pp-art img.mimg{width:min(460px,100%);border-radius:var(--r-l);box-shadow:0 40px 80px -20px #000}
+.steps{counter-reset:s;display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start;font-size:14.5px;color:#d9dbf0}
+.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;background:var(--surface-3);font-weight:800;font-size:13px;color:var(--gold-2)}
 
 /* lightbox & modal */
-.lb{position:fixed;inset:0;z-index:100;background:#07060cf2;display:grid;place-items:center;padding:20px}
-.lb img{max-width:min(1200px,100%);max-height:82vh;border-radius:10px}
+.lb{position:fixed;inset:0;z-index:100;background:#05050af2;display:grid;place-items:center;padding:20px}
+.lb img{max-width:min(1200px,100%);max-height:82vh;border-radius:12px}
 .lb .x{position:absolute;top:calc(14px + env(safe-area-inset-top,0px));right:14px}
 .lb .gal-nav{position:fixed}
 .lb-c{position:absolute;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:var(--muted);font-size:13px}
-.modal-bg{position:fixed;inset:0;z-index:90;background:#07060ccc;display:grid;place-items:center;padding:16px;backdrop-filter:blur(4px)}
-.modal{width:min(440px,100%);background:var(--surface);border:1px solid var(--line-2);border-radius:20px;padding:28px;position:relative;display:flex;flex-direction:column;gap:16px;max-height:90vh;overflow-y:auto}
+.modal-bg{position:fixed;inset:0;z-index:90;background:#05050acc;display:grid;place-items:center;padding:16px;backdrop-filter:blur(6px)}
+.modal{width:min(440px,100%);background:var(--surface);border:1px solid var(--line-2);border-radius:24px;padding:28px;position:relative;display:flex;flex-direction:column;gap:16px;max-height:90vh;overflow-y:auto;box-shadow:0 40px 80px #000c}
 .modal h2{font-size:22px}
 .modal p{margin:0;color:var(--muted);font-size:14px}
 .modal .x{position:absolute;right:14px;top:14px}
@@ -347,98 +498,118 @@ footer{margin-top:64px;border-top:1px solid var(--line);background:var(--bg-2)}
 .toggle small{display:block;color:var(--dim);font-size:12px}
 .sw{position:relative;width:40px;height:24px;flex:none}
 .sw input{opacity:0;position:absolute;inset:0;margin:0;cursor:pointer}
-.sw i{position:absolute;inset:0;border-radius:12px;background:var(--line-2);transition:background .15s;pointer-events:none}
+.sw i{position:absolute;inset:0;border-radius:12px;background:var(--line-3);transition:background .15s;pointer-events:none}
 .sw i::after{content:"";position:absolute;width:18px;height:18px;left:3px;top:3px;border-radius:50%;background:#fff;transition:transform .15s}
 .sw input:checked+i{background:var(--gold)}
 .sw input:checked+i::after{transform:translateX(16px)}
-.toast{position:fixed;z-index:120;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:700;font-size:14px;box-shadow:0 20px 40px #0008;max-width:calc(100% - 32px)}
-.field{display:flex;align-items:center;gap:8px;height:42px;padding:0 12px;border-radius:10px;border:1px solid var(--line-2);background:var(--bg-2)}
+.toast{position:fixed;z-index:120;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:750;font-size:14px;box-shadow:0 20px 40px #0008;max-width:calc(100% - 32px);animation:tin .25s ease-out}
+@keyframes tin{from{opacity:0;transform:translate(-50%,10px)}}
+.field{display:flex;align-items:center;gap:8px;height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line-2);background:var(--bg-2)}
 .field input{flex:1;min-width:0;background:none;border:0;outline:0}
 
-/* responsive */
+/* legal */
+.legal-page{max-width:72ch;margin:24px 0 0;display:flex;flex-direction:column;gap:14px;line-height:1.7;color:#d9dbf0}
+.legal-page h1{font-size:clamp(25px,3.4vw,38px);font-weight:800;color:var(--fg);margin-bottom:6px}
+.legal-page h2{font-size:19px;margin-top:12px;color:var(--fg)}
+.legal-page p{margin:0}
+.legal-page .sel{user-select:all;color:var(--gold-2);font-weight:700}
+.legal-page .big{font-size:18px}
+.legal-upd{font-size:12.5px;color:var(--dim)}
+
+/* platforms */
+.pfs{display:flex;flex-wrap:wrap;gap:4px;margin:2px 0}
+.pfb{font-size:10.5px;font-weight:750;letter-spacing:.02em;padding:2px 7px;border-radius:6px;background:color-mix(in srgb,currentColor 14%,transparent);line-height:1.35}
+.pf-pc{color:var(--pc)}.pf-xbox{color:var(--xbox)}.pf-ps{color:var(--ps)}.pf-switch{color:var(--switch)}
+
+/* skeleton */
+.skel{background:linear-gradient(90deg,var(--surface) 0%,var(--surface-2) 50%,var(--surface) 100%);background-size:200% 100%;animation:sk 1.2s infinite;border-radius:var(--r-m)}
+@keyframes sk{to{background-position:-200% 0}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1080px){
+  .bento{grid-template-columns:1fr}
+  .bento-side{grid-template-rows:none;grid-template-columns:1fr 1fr}
+  .pftiles{grid-template-columns:repeat(2,1fr)}
+  .trust{grid-template-columns:1fr 1fr}
+  .trust>div:nth-child(2){border-right:0}
+  .trust>div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
 @media (max-width:980px){
-  .gp-top,.about{grid-template-columns:1fr}
+  .gp-top,.about,.pp-top{grid-template-columns:1fr}
   .buy{position:static}
   .cat{grid-template-columns:1fr}
-  .filters{position:static;max-height:none}
+  .filters{position:fixed;inset:0;z-index:95;max-height:none;background:var(--bg);padding:20px;overflow-y:auto;display:none}
+  .filters.open{display:flex}
+  .filters .fclose{display:flex!important}
+  .fbtn{display:inline-flex}
   .alerts{grid-template-columns:1fr}
   .foot{grid-template-columns:1fr 1fr}
   .mega-in{grid-template-columns:1fr}
   .mega-side{flex-direction:row;flex-wrap:wrap;border-right:0;padding-right:0}
+  .cathero{grid-template-columns:1fr}
+  .cathero .art{display:none}
 }
-@media (max-width:720px){
+@media (max-width:820px){
   .hdr-row{flex-wrap:wrap;height:auto;padding-block:10px;gap:10px 12px}
   .search{order:3;flex-basis:100%;max-width:none}
   .hdr-actions{margin-left:auto}
   .logo-word small{display:none}
   .hdr-login-t{display:none}
-  .hero{min-height:420px}
-  .hero-slide::after{background:linear-gradient(0deg,#0c0d1ff5 10%,#0c0d1f88 55%,#0c0d1f22)}
+  .nav{height:44px}
+  .hero{min-height:440px}
+  .hero-slide::after{background:linear-gradient(0deg,#07080ff7 12%,#07080f8c 58%,#07080f22)}
   .hero-dots{left:20px;right:auto;top:16px;bottom:auto}
-  .hero-dots button{width:40px;height:24px}
+  .hero-dots button{width:42px;height:26px}
   .how{grid-template-columns:1fr}
-  .how>div{border-right:0;border-bottom:1px solid var(--line)}
   .deals{grid-template-columns:1fr}
   .deal{grid-template-columns:90px 1fr auto}
   .deal img{width:90px}
   .reqs{grid-template-columns:1fr}
   .thumbs{grid-template-columns:repeat(4,1fr)}
   .thumbs button:nth-child(n+4):not(.vid){display:none}
-  .upd{display:none}
   .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+  .pgrid{grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:12px}
+  .brandgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
   .row{grid-auto-columns:minmax(200px,72%)}
   .card-t{font-size:14px}
   .price .now{font-size:17px}
   .sugg-item{grid-template-columns:70px 1fr auto;gap:10px}
-  .sugg-item img{width:70px}
+  .sugg-item img,.sugg-item .mini-card{width:70px}
   .foot{grid-template-columns:1fr}
+  .shelf{margin-top:40px}
+  .mbuy{display:flex;position:fixed;left:0;right:0;bottom:calc(64px + env(safe-area-inset-bottom,0px));z-index:55;padding:10px var(--gut);background:#0b0d18f2;backdrop-filter:blur(14px);border-top:1px solid var(--line-2);align-items:center;gap:12px}
+  .mbuy .now{font-size:20px;font-weight:800}
+  .mbuy .btn{margin-left:auto;height:44px}
+}
+@media (max-width:560px){
+  .bento-side{grid-template-columns:1fr}
+  .pftiles{gap:10px}
+  .pftile{min-height:108px;padding:14px}
+  .pftile b{font-size:17px}
+  .trust{grid-template-columns:1fr}
+  .trust>div{border-right:0!important;border-bottom:1px solid var(--line)}
+  .trust>div:last-child{border-bottom:0}
+  .promo{min-height:160px}
+  .shelf-h{flex-wrap:wrap}
+  .shelf-h .more{margin-left:0}
 }
 
-/* OfertaGG brand */
-.logo-img{height:34px;width:auto;flex:none}
-.logo-word em{font-style:normal;color:var(--gold)}
-.pill-hot{background:var(--gold);color:var(--gold-ink)}
-.live{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 #f26a2888;animation:pulse 1.6s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px #f26a2800}100%{box-shadow:0 0 0 0 #f26a2800}}
-.hotgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
-.hotc{position:relative;display:grid;grid-template-columns:1fr;border-radius:var(--r-l);overflow:hidden;border:1px solid #f26a2866;background:linear-gradient(180deg,#f26a2814,transparent 60%),var(--surface);transition:transform .18s,box-shadow .18s}
-.hotc:hover{transform:translateY(-3px);box-shadow:0 18px 40px #f26a2826}
-.hotc img{width:100%;aspect-ratio:460/215;object-fit:cover}
-.hotc-b{display:flex;flex-direction:column;gap:8px;padding:14px 16px 16px;min-width:0}
-.hotc-b b{font-size:16px;line-height:1.25}
-.hotc-b .pill{align-self:flex-start}
-.hotc-p{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
-.hotc-p .now{font-size:24px;font-weight:800}
-.hotc-p .was{color:var(--dim);text-decoration:line-through;font-size:13px}
-.hotc-p .st{align-self:center}
-.hotnote{background:#f26a2814;color:#ffc7a8;border:1px solid #f26a2855}
-.hotnote svg{flex:none;margin-top:2px}
-
-/* upcoming stores + legal pages */
-.soon-l{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim);margin-left:6px}
-.st-soon{opacity:.45;filter:grayscale(.6)}
-.soon-box{display:flex;flex-direction:column;gap:8px;padding:10px 12px;border:1px dashed var(--line-2);border-radius:10px;font-size:12.5px;color:var(--muted)}
-.soon-box div{display:flex;flex-wrap:wrap;gap:6px}
-.legal-page{max-width:72ch;margin:24px 0 0;display:flex;flex-direction:column;gap:14px;line-height:1.7;color:#d7d9ee}
-.legal-page h1{font-size:clamp(24px,3.4vw,36px);font-weight:800;color:var(--fg);margin-bottom:6px}
-.legal-page p{margin:0}
-.legal-page .sel{user-select:all;color:var(--gold);font-weight:700}
-.legal-page .big{font-size:18px}
-.legal-upd{font-size:12.5px;color:var(--dim)}
-/* plataformas */
-.pfs{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0 2px}
-.pfb{font-size:10.5px;font-weight:700;letter-spacing:.02em;padding:2px 6px;border-radius:5px;border:1px solid currentColor;line-height:1.3}
-.pf-pc{color:#66c0f4}.pf-xbox{color:#6fcf4f}.pf-ps{color:#5b9bff}.pf-switch{color:#ff6b6b}
+/* foto real del producto (tarjeta, pavos, mystery box): centrada sobre su propio fondo difuminado */
+.gc.photo{padding:0;background:#0b0d18}
+.gc.photo::before{content:"";position:absolute;inset:-20px;background:var(--bgi) center/cover;filter:blur(22px) brightness(.55) saturate(1.3);z-index:-1}
+.gc.photo::after{display:none}
+.gc.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 18px #0009)}
 </style>
 </head>
 <body>
 <div class="demo" id="demoBar" hidden></div>
-<header class="hdr"><div class="wrap">
+<a class="skip" href="#app">Saltar al contenido</a>
+<header class="hdr" id="hdr"><div class="wrap">
   <div class="hdr-row">
-    <a class="logo" href="#" aria-label="OfertaGG, inicio"><img class="logo-img" src="img/logo_dark.png" alt=""><span class="logo-word">Oferta<em>GG</em><small>Comparador de juegos</small></span></a>
+    <a class="logo" href="#" aria-label="OfertaGG, inicio"><img class="logo-img" src="img/logo_dark.png" alt="" width="34" height="34"><span class="logo-word">Oferta<em>GG</em><small>Comparador de juegos</small></span></a>
     <div class="search" role="search">
       <label class="search-box"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="q" type="search" placeholder="Busca entre juegos, géneros o compañías" autocomplete="off" aria-label="Buscar juegos" aria-controls="sugg"><span class="kbd">/</span></label>
+        <input id="q" type="search" placeholder="Busca juegos, tarjetas, pavos, Game Pass…" autocomplete="off" aria-label="Buscar" aria-controls="sugg"><span class="kbd">/</span></label>
       <div class="sugg" id="sugg" role="listbox" hidden></div>
     </div>
     <div class="hdr-actions">
@@ -447,36 +618,58 @@ footer{margin-top:64px;border-top:1px solid var(--line);background:var(--bg-2)}
     </div>
   </div>
   <nav class="nav" aria-label="Secciones">
-    <button id="megaBtn" aria-expanded="false" aria-controls="mega">Géneros ▾</button>
     <a href="#" data-nav="">Inicio</a>
-    <a href="#juegos" data-nav="juegos">Todos los juegos</a>
-    <a href="#ofertas" data-nav="ofertas" class="hotlink">Ofertas</a>
+    <a href="#ofertas" data-nav="ofertas" class="hotlink"><i class="dot-hot"></i>Ofertas</a>
+    <span class="sep"></span>
+    <a href="#pc" data-nav="pc"><i class="pfdot pf-pc"></i>PC</a>
+    <a href="#playstation" data-nav="playstation"><i class="pfdot pf-ps"></i>PlayStation</a>
+    <a href="#xbox" data-nav="xbox"><i class="pfdot pf-xbox"></i>Xbox</a>
+    <a href="#switch" data-nav="switch"><i class="pfdot pf-switch"></i>Switch</a>
+    <span class="sep"></span>
+    <a href="#tarjetas" data-nav="tarjetas">Tarjetas regalo</a>
+    <a href="#monedas" data-nav="monedas">Pavos y monedas</a>
+    <a href="#suscripciones" data-nav="suscripciones">Suscripciones</a>
+    <a href="#mystery" data-nav="mystery" class="mysterylink">Mystery box</a>
+    <span class="sep"></span>
     <a href="#novedades" data-nav="novedades">Novedades</a>
     <a href="#proximamente" data-nav="proximamente">Próximamente</a>
-    <a href="#gratis" data-nav="gratis">Gratis</a>
-    <span class="sep"></span>
-    <a href="#pc" data-nav="pc">PC</a>
-    <a href="#xbox" data-nav="xbox">Xbox</a>
-    <a href="#playstation" data-nav="playstation">PlayStation</a>
-    <a href="#switch" data-nav="switch">Switch</a>
-    <span class="upd"><i></i><span id="updTxt"></span></span>
+    <button id="megaBtn" aria-expanded="false" aria-controls="mega">Géneros ▾</button>
   </nav>
 </div>
 <div class="mega" id="mega" hidden><div class="wrap mega-in">
   <div class="mega-side"><a href="#ofertas">Ofertas de la semana</a><a href="#novedades">Nuevos lanzamientos</a><a href="#proximamente">Próximamente</a><a href="#gratis">Gratis para jugar</a><a href="#juegos">Todo el catálogo</a></div>
   <div class="mega-grid" id="megaGrid"></div></div></div>
 </header>
-<main id="app"><div class="wrap" style="padding:40px 0"><h1>OfertaGG</h1><p>Comparador de precios de juegos de PC, Xbox, PlayStation y Switch. Comparamos Steam, Kinguin y otras tiendas para que compres tu clave al mejor precio, solo en regiones que se activan en España. El mismo juego. Menos dinero.</p><p><a href="/juegos/">Ver todos los juegos y sus precios</a> · <a href="/black-friday/">Ofertas de Black Friday</a></p></div></main>
+<main id="app" tabindex="-1"><div class="wrap" style="padding:40px 0"><h1>OfertaGG</h1><p>Comparador de precios de juegos de PC, Xbox, PlayStation y Switch, tarjetas regalo, pavos de Fortnite y suscripciones. Comparamos Steam, Kinguin, Loaded y otras tiendas para que compres tu clave al mejor precio, solo en regiones que se activan en España. El mismo juego. Menos dinero.</p><p><a href="/juegos/">Ver todos los juegos y sus precios</a> · <a href="/tarjetas-regalo/">Tarjetas regalo</a> · <a href="/monedas/">Pavos y monedas</a> · <a href="/suscripciones/">Suscripciones</a> · <a href="/mystery-box/">Mystery box</a></p></div></main>
+<nav class="tabbar" aria-label="Accesos rápidos">
+  <a href="#" data-tab-nav=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Inicio</a>
+  <a href="#juegos" data-tab-nav="juegos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="7" width="20" height="11" rx="5"/><path d="M7 11v3M5.5 12.5h3M15 12h.01M18 13h.01"/></svg>Juegos</a>
+  <a href="#ofertas" data-tab-nav="ofertas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>Ofertas</a>
+  <a href="#tarjetas" data-tab-nav="tarjetas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M6 15h4"/></svg>Tarjetas</a>
+  <a href="#deseos" data-tab-nav="deseos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z"/></svg>Mi lista</a>
+</nav>
 <footer><div class="wrap foot">
-  <div><a class="logo" href="#"><img class="logo-img" src="img/logo_dark.png" alt=""><span class="logo-word">Oferta<em>GG</em></span></a><p style="margin-top:12px">Comparamos los precios de las tiendas de juegos para PC y te llevamos a la oferta que elijas. No vendemos juegos.</p></div>
-  <div><h4>Explorar</h4><a href="#ofertas">Ofertas</a><a href="#novedades">Novedades</a><a href="#proximamente">Próximamente</a><a href="#gratis">Gratis</a></div>
-  <div><h4>Géneros</h4><a href="#juegos-accion">Acción</a><a href="#juegos-rpg">RPG</a><a href="#juegos-futbol">Fútbol</a><a href="#juegos-estrategia">Estrategia</a></div>
-  <div><h4>OfertaGG</h4><a href="#deseos">Lista de deseos</a><a href="#aviso-afiliados">Aviso de afiliación</a><a href="#privacidad">Privacidad</a><a href="#cookies">Cookies</a><a href="#contacto">Contacto</a></div>
-</div><div class="wrap legal">© 2026 OfertaGG · Imágenes y descripciones de los juegos © de sus respectivos propietarios, obtenidas de Steam. Algunos enlaces son de afiliado.</div></footer>
+  <div><a class="logo" href="#"><img class="logo-img" src="img/logo_dark.png" alt="" width="34" height="34"><span class="logo-word">Oferta<em>GG</em></span></a><p style="margin-top:12px">Comparamos los precios de las tiendas de juegos y códigos y te llevamos a la oferta que elijas. No vendemos nada: la compra se hace en la tienda.</p>
+    <div class="foot-badges"><span>✓ Solo claves y códigos</span><span>✓ Válidos en España</span><span>✓ Precios actualizados cada día</span></div></div>
+  <div><h4>Juegos</h4><a href="#pc">PC</a><a href="#playstation">PlayStation</a><a href="#xbox">Xbox</a><a href="#switch">Nintendo Switch</a><a href="#ofertas">Ofertas</a><a href="#novedades">Novedades</a><a href="#proximamente">Próximamente</a></div>
+  <div><h4>Códigos</h4><a href="#tarjetas">Tarjetas regalo</a><a href="#marca-psn">Tarjetas PlayStation</a><a href="#marca-eshop">Tarjetas Nintendo eShop</a><a href="#marca-vbucks">Pavos (V-Bucks)</a><a href="#suscripciones">Game Pass y PS Plus</a><a href="#mystery">Mystery box</a></div>
+  <div><h4>OfertaGG</h4><a href="#deseos">Lista de deseos</a><a href="#como-funciona">Cómo funciona</a><a href="#aviso-afiliados">Aviso de afiliación</a><a href="#privacidad">Privacidad</a><a href="#cookies">Cookies</a><a href="#contacto">Contacto</a></div>
+</div><div class="wrap legal">© 2026 OfertaGG · Imágenes y descripciones de los juegos © de sus respectivos propietarios. Las marcas PlayStation, Xbox, Nintendo, Steam y demás pertenecen a sus dueños; OfertaGG no está afiliado a ellas. Algunos enlaces son de afiliado.</div></footer>
 <script>(async function(){
 "use strict";
-let D;try{D=await (await fetch("data.json",{cache:"no-cache"})).json()}catch(e){document.getElementById("app").innerHTML='<div class="wrap"><div class="empty" style="margin-top:40px"><b>No se pudieron cargar los precios.</b><br>Recarga la página en unos segundos.</div></div>';return}
+document.getElementById("app").innerHTML='<div class="wrap"><div class="skel" style="height:420px;margin-top:20px;border-radius:28px"></div><div class="grid" style="margin-top:40px">'+'<div class="skel" style="height:220px"></div>'.repeat(8)+'</div></div>';
+const getJ=u=>fetch(u,{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+let D,PD,TD,PROMO;
+try{[D,PD,TD,PROMO]=await Promise.all([getJ("data.json"),getJ("productos.json").catch(()=>null),getJ("tienda.json").catch(()=>null),getJ("promo.json").catch(()=>null)])}catch(e){document.getElementById("app").innerHTML='<div class="wrap"><div class="empty" style="margin-top:40px"><b>No se pudieron cargar los precios.</b><br>Recarga la página en unos segundos.</div></div>';return}
+/* catálogo de tiendas (site/tienda.json): todos los juegos de Kinguin y Loaded que no están en la lista principal */
+const CV={};
+if(TD&&TD.games)TD.games.forEach(g=>{CV[g.id]=g.cv;g.o.forEach(o=>{o.was=o.p;o.exp=null;o.since=null});D.games.push(Object.assign({ab:g.sd||"",feats:[],langs:[],req:"",reqr:"",vid:0,hero:false,mc:null,ach:0,dlc:0,base:0,g:[],sd:"",dev:[],pub:[],ns:true,sh:1,rec:0,free:false,soon:false,rel:null,age:0},g))});
 const GAMES=D.games;
+const NG_TOTAL=GAMES.length+(TD&&TD.total?TD.total-TD.games.length:0);   // incluye los de tienda2.json
+/* tarjetas regalo, monedas, suscripciones y mystery box (site/productos.json) */
+PD=PD||{cats:{},brands:{},countries:{},items:[]};
+const PRODS=PD.items, PBYID=Object.fromEntries(PRODS.map(p=>[p.id,p]));
+const PCATS=[["tarjetas","Tarjetas regalo"],["monedas","Pavos y monedas"],["suscripciones","Suscripciones"],["mystery","Mystery box"]];
 /* ---------- config ---------- */
 const STORES={
   steam:{n:"Steam",c:"#1b2838",t:"#66c0f4",m:"S"},
@@ -509,7 +702,7 @@ const $=(s,r=document)=>r.querySelector(s);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const eur=n=>n.toLocaleString("es-ES",{minimumFractionDigits:2,maximumFractionDigits:2})+" €";
 const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[™®©:’'\-]/g," ").replace(/\s+/g," ").toLowerCase().trim();
-const img=(id,k)=>`img/${id}_${k}.webp`;
+const img=(id,k)=>CV[id]||`img/${id}_${k}.webp`;
 const fmtD=d=>d.toLocaleDateString("es-ES",{day:"numeric",month:"short"});
 const fmtDL=d=>d.toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"});
 const STEAM=id=>`https://store.steampowered.com/app/${id}/`;
@@ -547,7 +740,7 @@ function bestFor(g,pf){
 }
 /* Juegos que no están en Steam (consola): su mejor precio es el de la plataforma más barata. */
 const best=g=>bestFor(g,"pc")||(g.ns?PF_ORDER.map(k=>bestFor(g,k)).filter(Boolean).sort((a,b)=>a.p-b.p)[0]||null:null);
-GAMES.forEach(g=>{g.b=best(g);g.pfs=PF_ORDER.filter(k=>liveOffers(g).some(o=>o.pf===k))});
+GAMES.forEach(g=>{g.b=best(g);g.pfs=PF_ORDER.filter(k=>liveOffers(g).some(o=>o.pf===k));g.af=liveOffers(g).some(o=>o.s!=="steam"&&REGION_OK[o.rg])});
 const pfCount=k=>GAMES.filter(g=>g.pfs.includes(k)).length;
 const CONTACT_EMAIL="ofertagg.oficial@gmail.com";
 const LIVE_STORES=Object.keys(STORES).filter(k=>GAMES.some(g=>g.o.some(o=>o.s===k)));
@@ -559,12 +752,12 @@ const NUEVA=(D.nueva_dias||7)*DAY;
 const isNew=o=>o.end&&alive(o)&&o.p<=o.was*0.95&&o.sinceD&&(now-o.sinceD)<NUEVA&&o.sinceD.getFullYear()>2001;
 GAMES.forEach(g=>{const n=liveOffers(g).filter(o=>o.pf==="pc"&&isNew(o)&&o.ed==="Standard"&&REGION_OK[o.rg]).sort((a,b)=>a.p-b.p);g.nw=n[0]||null;g.hot=!!(g.pop&&g.nw)});
 const POP_HI=250000, POP_MID=60000;
-const RK=g=>g.rec||g.rk||0;   // popularidad: reseñas de Steam, o una estimación para juegos que no están en Steam
+const RK=g=>(g.rec||g.rk||0)*(g.af||g.free||g.soon?1:0.35);   // los que solo están en Steam (sin comisión) bajan en el orden   // popularidad: reseñas de Steam, o una estimación para juegos que no están en Steam
 const tierOf=g=>RK(g)>=POP_HI?3:(RK(g)>=POP_MID||g.pop)?2:1;
 
 /* ---------- state ---------- */
 const LS={get(k,d){try{const v=localStorage.getItem("ofertagg_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("ofertagg_"+k,JSON.stringify(v))}catch(e){}}};
-const S={user:LS.get("user",null),wish:new Set(LS.get("wish",[])),prefs:LS.get("prefs",{weekly:true,drops:true,launch:false}),alerts:LS.get("alerts",{})};
+const S={token:LS.get("token",null),user:LS.get("token",null)?LS.get("user",null):null,wish:new Set(LS.get("wish",[])),prefs:LS.get("prefs",{weekly:true,drops:true,launch:false}),alerts:LS.get("alerts",{})};
 function saveWish(){LS.set("wish",[...S.wish]);updWish()}
 function updWish(){const c=$("#wishCount");c.textContent=S.wish.size;c.hidden=!S.wish.size}
 function toast(t){const el=document.createElement("div");el.className="toast";el.setAttribute("role","status");el.textContent=t;document.body.append(el);setTimeout(()=>el.remove(),2600)}
@@ -614,74 +807,246 @@ const UPD=D.demo?today:DATA_DAY; const NEXT=new Date(lastMonday(UPD).getTime()+7
 
 /* ---------- views ---------- */
 const app=$("#app");
+/* ---------- productos: tarjetas regalo, monedas, suscripciones, mystery box ---------- */
+const BR=k=>PD.brands[k]||{n:k,c1:"#2a2d55",c2:"#4a4f8a",how:""};
+const fmtN=v=>Number(v).toLocaleString("es-ES",{maximumFractionDigits:2});
+const UNIT_S={"V-Bucks":"V-Bucks","Robux":"Robux","FC Points":"FC Points","COD Points":"COD Points","VP":"VP","RP":"RP","Apex Coins":"Coins","Minecoins":"Minecoins"};
+const PF_N={pc:"PC",ps:"PlayStation",xbox:"Xbox",switch:"Switch",movil:"Móvil",multi:"Varias"};
+const GIFT='<svg viewBox="0 0 64 64" width="100%" height="100%" fill="none"><rect x="8" y="26" width="48" height="32" rx="5" fill="#ff6b2c"/><rect x="5" y="17" width="54" height="13" rx="4" fill="#ff8f55"/><rect x="28" y="17" width="8" height="41" fill="#ffd36b"/><path d="M32 17c-6-11-17-9-15-2 1 4 9 3 15 2zm0 0c6-11 17-9 15-2-1 4-9 3-15 2z" fill="#ffd36b"/><text x="32" y="50" text-anchor="middle" font-family="Unbounded,Arial Black" font-weight="800" font-size="16" fill="#1a0903">?</text></svg>';
+function valTxt(p){
+  if(p.cat==="mystery") return p.val>1?`${p.val}<small>claves</small>`:`?`;
+  if(p.unit==="€") return `${fmtN(p.val)}<small>€</small>`;
+  if(p.unit==="meses") return p.brand==="wow"?`${p.val>=12?365:p.val*30}<small>días</small>`:`${p.val}<small>${p.val==1?"mes":"meses"}</small>`;
+  return `${fmtN(p.val)}<small>${UNIT_S[p.unit]||p.unit}</small>`;
+}
+function gcard(p,lg){
+  if(p.im) return `<div class="gc photo${lg?" lg":""}" style="--bgi:url('${p.im}')"><img src="${p.im}" alt="${esc(p.n)}" loading="lazy" decoding="async"></div>`;
+  if(p.cat==="mystery") return `<div class="gc mystery${lg?" lg":""}"><span class="gc-brand">Mystery box${p.pf==="xbox"?" · Xbox":" · Steam"}</span><span class="gc-val">${valTxt(p)}</span><span class="q">?</span></div>`;
+  const b=BR(p.brand);
+  return `<div class="gc${lg?" lg":""}" style="--c1:${b.c1};--c2:${b.c2}"><span class="gc-chip"></span><span class="gc-brand">${esc(b.n)}${p.plan?" "+esc(p.plan):""}${PD.brands[p.brand]&&PD.brands[p.brand].pf==="multi"&&p.pf?` · ${PF_N[p.pf]||""}`:""}</span><span class="gc-val${p.unit!=="€"&&p.unit!=="meses"?" stack":""}">${valTxt(p)}</span></div>`;
+}
+function saveTxt(p){return p.unit==="€"&&p.p<p.val-0.05?`<span class="save">Pagas ${Math.round((1-p.p/p.val)*100)}% menos que su valor</span>`:""}
+function pcard(p){
+  const o=p.o[0];
+  return `<a class="pcard" href="#producto-${p.id}">${gcard(p)}<div class="pcard-t">${esc(p.n)}</div>
+    <div class="pcard-m"><div><div class="lbl">${p.o.length>1?`${p.o.length} ofertas · desde`:"Precio"}</div>${store(o.s)}</div><div class="price"><span class="now num">${eur(p.p)}</span></div></div>${saveTxt(p)}</a>`;
+}
+const pOf=(cat,brand)=>PRODS.filter(p=>p.cat===cat&&(!brand||p.brand===brand));
+const minP=list=>list.length?Math.min(...list.map(p=>p.p)):null;
+function brandsOf(cat){const seen=[];PRODS.forEach(p=>{if(p.cat===cat&&!seen.includes(p.brand))seen.push(p.brand)});return seen}
+function btile(brand,cat){
+  const list=pOf(cat,brand); if(!list.length) return "";
+  const rep=list.find(p=>p.unit==="€"&&p.val>=20)||[...list].sort((a,b)=>a.val-b.val)[Math.floor(list.length/3)];
+  return `<a class="btile" href="#marca-${brand}">${gcard(rep)}<b>${esc(BR(brand).n)}</b><small>${list.length} ${list.length===1?"opción":"opciones"} · desde <b>${eur(minP(list))}</b></small></a>`;
+}
+const CAT_INFO={
+  tarjetas:{t:"Tarjetas regalo",d:"Saldo para PlayStation Store, Xbox, Nintendo eShop, Steam, Battle.net y más, a menos de su valor. Solo mostramos tarjetas que se canjean en cuentas de España o en euros.",g:"radial-gradient(600px 300px at 100% 0%,#0070d155,transparent 70%),radial-gradient(500px 260px at 0% 100%,#e6001233,transparent 70%)"},
+  monedas:{t:"Pavos y monedas de juegos",d:"V-Bucks (pavos) de Fortnite, Robux, FC Points, COD Points, Valorant Points y más. Códigos para canjear en tu cuenta: nunca te pedimos tu contraseña.",g:"radial-gradient(600px 300px at 100% 0%,#7b3fe455,transparent 70%),radial-gradient(500px 260px at 0% 100%,#00b2a933,transparent 70%)"},
+  suscripciones:{t:"Suscripciones",d:"Xbox Game Pass, PlayStation Plus, Nintendo Switch Online, EA Play y más, con el precio de cada tienda. Códigos válidos para cuentas de España o Europa.",g:"radial-gradient(600px 300px at 100% 0%,#2ecc4055,transparent 70%),radial-gradient(500px 260px at 0% 100%,#f5a70033,transparent 70%)"},
+  mystery:{t:"Mystery box · claves sorpresa",d:"Claves de Steam aleatorias desde menos de 1 €. Es una lotería: casi siempre toca un juego indie o antiguo, y muy rara vez el juego grande del título.",g:"radial-gradient(600px 300px at 100% 0%,#a77bff55,transparent 70%),radial-gradient(500px 260px at 0% 100%,#ff6b2c33,transparent 70%)"}
+};
+const MYSTERY_NOTE=`<div class="note warn">${ICON.warn}<span><b>Qué es una mystery box:</b> pagas poco y recibes una clave de Steam <b>al azar</b>. No eliges el juego. Si el título dice "puede tocar GTA VI" (u otro juego), la probabilidad de que toque es muy pequeña: lo normal es recibir un juego indie o antiguo. Cómprala solo si te gusta la sorpresa.</span></div>`;
+
+let PF_SEL="all", P_SORT="val";
+function viewProducts(cat,brand){
+  const info=CAT_INFO[cat]; const all=pOf(cat);
+  const brands=brandsOf(cat);
+  if(brand&&!brands.includes(brand)) brand=null;
+  const title=brand?(cat==="tarjetas"?`Tarjetas ${BR(brand).n}`:BR(brand).n):info.t;
+  const rep=(brand?pOf(cat,brand):all).find(p=>p.unit==="€"&&p.val>=20)||(brand?pOf(cat,brand):all)[0];
+  app.innerHTML=`<div class="wrap"><nav class="crumbs"><a href="#">Inicio</a><span>/</span>${brand?`<a href="#${cat}">${info.t}</a><span>/</span>`:""}<span>${esc(title)}</span></nav>
+    <section class="cathero" style="--chg:${info.g}"><div><span class="eyebrow">${all.length} productos · ${brands.length} marcas</span><h1 style="margin-top:8px">${esc(title)}</h1>
+      <p>${brand&&BR(brand).how?esc(BR(brand).how):info.d}</p></div><div class="art">${rep?gcard(rep,1):""}</div></section>
+    ${cat==="mystery"?`<div style="margin-top:14px">${MYSTERY_NOTE}</div>`:""}
+    <div class="chiprow">${cat!=="mystery"?`<a class="chip${brand?"":" on"}" href="#${cat}">Todas<small>${all.length}</small></a>${brands.map(b=>`<a class="chip${b===brand?" on":""}" href="#marca-${b}">${esc(BR(b).n)}<small>${pOf(cat,b).length}</small></a>`).join("")}`:""}
+      <span style="flex:1"></span><select class="sel" id="psort" aria-label="Ordenar"><option value="val">Ordenar por valor</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option>${cat==="tarjetas"?'<option value="save">Más ahorro</option>':""}</select></div>
+    <div id="plist"></div>
+    ${PRODS.length?"":`<div class="empty"><b>Estamos cargando los productos.</b><br>El robot los añade en la próxima actualización (cada día).</div>`}
+    <section class="shelf faq"><div class="shelf-h"><h2>Preguntas frecuentes</h2></div>${prodFaq(cat)}</section></div>`;
+  $("#psort").value=P_SORT;
+  $("#psort").onchange=e=>{P_SORT=e.target.value;draw()};
+  function sorted(list){const f={val:(a,b)=>a.brand===b.brand?((a.plan||"").localeCompare(b.plan||"")||a.val-b.val):0,asc:(a,b)=>a.p-b.p,desc:(a,b)=>b.p-a.p,save:(a,b)=>(b.val-b.p)/b.val-(a.val-a.p)/a.val}[P_SORT];return [...list].sort(f)}
+  function draw(){
+    const el=$("#plist");
+    if(cat==="mystery"||brand||P_SORT!=="val"){el.innerHTML=`<div class="pgrid">${sorted(brand?pOf(cat,brand):all).map(pcard).join("")}</div>`;return}
+    el.innerHTML=brands.map(b=>{const list=sorted(pOf(cat,b));return `<section class="shelf" style="margin-top:30px"><div class="shelf-h"><div><h2>${esc(BR(b).n)}</h2><p>${list.length} opciones · desde ${eur(minP(list))}</p></div><a class="more" href="#marca-${b}">Ver todas →</a></div><div class="row">${list.map(pcard).join("")}</div></section>`}).join("");
+  }
+  draw();
+}
+function prodFaq(cat){
+  const q={
+    tarjetas:[["¿Puedo usar una tarjeta de otro país?","PlayStation, Xbox y Google Play solo aceptan tarjetas del mismo país que tu cuenta: por eso solo te enseñamos tarjetas de España (o de la UE cuando la tienda lo indica). Steam, Nintendo eShop y Battle.net aceptan tarjetas en euros de cualquier país de la zona euro, y te decimos de qué país es cada una."],
+      ["¿Por qué cuesta menos que su valor?","Las tiendas de claves compran tarjetas al por mayor y las revenden más baratas. El saldo que recibes es el mismo que el de la tarjeta oficial."],
+      ["¿Cómo recibo el código?","La tienda te lo envía por correo o lo ves en tu cuenta de la tienda justo después de pagar. Luego lo canjeas en tu consola, PC o móvil."]],
+    monedas:[["¿Me pedirán mi contraseña?","No. Solo mostramos códigos que canjeas tú en tu cuenta. Las recargas que piden tus datos de acceso las quitamos de la web."],
+      ["¿Sirve en cualquier plataforma?","Depende del código. Lo indicamos en el nombre: V-Bucks para PC, PlayStation, Xbox... Mira siempre la plataforma antes de comprar."]],
+    suscripciones:[["¿Se suman al tiempo que ya tengo?","Normalmente sí: el tiempo se añade a tu suscripción actual. Algunas tiendas marcan códigos que no se acumulan; míralo en la tienda antes de pagar."],
+      ["¿Qué diferencia hay entre Essential, Extra y Premium?","Son niveles de la misma suscripción: cuanto más alto, más juegos incluidos y más ventajas. Compara el precio de cada nivel aquí mismo."]],
+    mystery:[["¿Qué juego me va a tocar?","No se sabe: es una clave aleatoria de Steam. Lo más habitual es un juego indie o antiguo. El juego del título es solo una posibilidad, normalmente muy pequeña."],
+      ["¿Es legal?","Sí. Son claves de Steam normales que la tienda reparte al azar. Las mostramos con su aviso para que sepas exactamente qué compras."]]
+  }[cat]||[];
+  return q.map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join("");
+}
+let PSEL=null;
+function countryTxt(p,c){
+  const cn=PD.countries[c]||c, pol=(PD.brands[p.brand]||{}).pf;
+  if(p.cat==="mystery") return c==="EU"?"Europa":"Global";
+  if(c==="GL") return "Global";
+  if(c==="EU") return "Europa (UE)";
+  return `Tarjeta de ${cn}`;
+}
+function regionNote(p){
+  const b=PD.brands[p.brand]||{}; const cs=new Set(p.o.map(o=>o.c));
+  if(p.cat==="mystery") return MYSTERY_NOTE;
+  if(["psn","xbox","googleplay","gamepass","psplus"].includes(p.brand)) return `<div class="reg-note ok">${ICON.check}<span>Solo te mostramos códigos de <b>España</b>${cs.has("EU")?" o de la <b>UE</b>":""}: son los que funcionan en una cuenta española.</span></div>`;
+  if(p.unit==="€") return `<div class="reg-note ok">${ICON.check}<span>Tarjeta en <b>euros</b>: funciona en cuentas europeas en euros. Te indicamos el país de cada tarjeta.</span></div>`;
+  return `<div class="reg-note ok">${ICON.check}<span>Códigos para <b>Europa o Global</b>: funcionan en cuentas de España.</span></div>`;
+}
+function viewProduct(id){
+  const p=PBYID[id]; if(!p){location.hash="#tarjetas";return}
+  PSEL=0;
+  const b=BR(p.brand), info=CAT_INFO[p.cat];
+  const sib=PRODS.filter(x=>x.brand===p.brand&&x.id!==p.id&&(x.plan||"")===(p.plan||"")).slice(0,12);
+  app.innerHTML=`<div class="wrap"><nav class="crumbs"><a href="#">Inicio</a><span>/</span><a href="#${p.cat}">${info.t}</a><span>/</span>${p.cat!=="mystery"?`<a href="#marca-${p.brand}">${esc(b.n)}</a><span>/</span>`:""}<span>${esc(p.n)}</span></nav>
+    <div class="pp-top"><div style="min-width:0;display:flex;flex-direction:column;gap:18px">
+      <div class="pp-art">${gcard(p,1)}</div>
+      <div><span class="eyebrow">${info.t}${p.pf&&PF_N[p.pf]?" · "+PF_N[p.pf]:""}</span><h1 class="gp-title">${esc(p.n)}</h1>
+      ${p.chance?`<p style="color:var(--muted);margin:10px 0 0">Clave aleatoria de ${p.pf==="xbox"?"Xbox":"Steam"}. Puede tocar <b style="color:var(--fg)">${esc(p.chance)}</b>, pero lo normal es que toque otro juego.</p>`:""}</div>
+      <dl class="facts" style="grid-template-columns:auto 1fr"><dt>Qué compras</dt><dd>${p.cat==="mystery"?"Una clave de juego aleatoria":p.cat==="suscripciones"?"Un código de suscripción":p.cat==="monedas"?"Un código de monedas para el juego":"Un código de saldo (tarjeta digital)"}</dd>
+        <dt>Entrega</dt><dd>Digital, por correo o en tu cuenta de la tienda</dd>
+        ${p.unit==="€"?`<dt>Valor</dt><dd class="num">${eur(p.val)}</dd>`:""}
+        <dt>Plataforma</dt><dd>${PF_N[p.pf]||"Varias"}</dd></dl>
+      <div><h2 style="font-size:18px;margin-bottom:12px">Cómo se canjea</h2><ol class="steps">${(p.cat==="mystery"?["Compra la clave en la tienda.","Copia el código que te envían.",`Ábrelo en ${p.pf==="xbox"?"tu Xbox o microsoft.com/redeem":"Steam: Juegos → Activar un producto en Steam"}.`,"Descubre qué juego te ha tocado."]:["Compra el código en la tienda que elijas aquí.","Te llega al momento por correo o en tu cuenta de la tienda.",b.how||"Canjéalo en tu cuenta."]).map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div>
+    </div><aside class="buy" id="pbuy" aria-label="Comparar precios"></aside></div>
+    ${sib.length?`<section class="shelf"><div class="shelf-h"><div><h2>Otros valores de ${esc(b.n)}</h2></div><a class="more" href="#marca-${p.brand}">Ver todos →</a></div><div class="row">${sib.map(pcard).join("")}</div></section>`:""}
+  </div>
+  <div class="mbuy"><div><div class="lbl" style="font-size:11px;color:var(--dim)">Mejor precio</div><span class="now num">${eur(p.p)}</span></div><a class="btn btn-gold" href="#pbuy" onclick="document.getElementById('pbuy').scrollIntoView({behavior:'smooth'});return false">Comparar tiendas</a></div>`;
+  renderPBuy(p);
+}
+function renderPBuy(p){
+  const el=$("#pbuy"); const best=p.o[0];
+  el.innerHTML=`<div><span class="eyebrow">Mejor precio ahora</span><div class="buy-best" style="margin-top:6px"><span class="now num">${eur(p.p)}</span>${store(best.s,1)}</div>
+    ${p.unit==="€"?`<div style="font-size:12.5px;color:var(--dim);margin-top:6px">Valor de la tarjeta: ${eur(p.val)}${p.p<p.val?` · <b style="color:var(--ok)">ahorras ${eur(p.val-p.p)}</b>`:""}</div>`:""}</div>
+    ${regionNote(p)}
+    <div class="offers" role="radiogroup" aria-label="Elige tienda">${p.o.map((o,i)=>`<label class="offer${PSEL===i?" on":""}"><input type="radio" name="ppick" value="${i}" ${PSEL===i?"checked":""}><span class="radio"></span>
+      <span class="offer-m">${store(o.s)}<span class="offer-sub"><span>${esc(countryTxt(p,o.c))}</span></span></span>
+      <span class="price">${i===0?`<span class="best-badge">Más barato</span>`:""}<span class="now num">${eur(o.p)}</span></span></label>`).join("")}</div>
+    ${(()=>{const o=PSEL!=null?p.o[PSEL]:null;return o?`<a class="btn btn-gold go" href="${esc(o.url)}" target="_blank" rel="sponsored noopener">Ir a comprar en ${STORES[o.s].n} · ${eur(o.p)} ${ICON.ext}</a>`:`<button class="btn btn-gold go" disabled>Elige una tienda para continuar</button>`})()}
+    <p class="buy-foot" style="margin:0">Te llevamos a la tienda que elijas; la compra se hace allí. Precios comprobados el ${fmtDL(UPD)}. Pueden cambiar en la tienda.</p>`;
+  el.querySelectorAll("[name=ppick]").forEach(r=>r.onchange=()=>{PSEL=+r.value;renderPBuy(p);const go=$("#pbuy .go");go&&go.focus({preventScroll:true})});
+}
+
+/* ---------- home ---------- */
 function viewHome(){
-  const pop=[...GAMES].filter(g=>!g.soon);
+  const pop=GAMES.filter(g=>!g.soon);
   const hotG=GAMES.filter(g=>g.hot).sort((a,b)=>RK(b)-RK(a));
-  const feat=[...hotG,...GAMES.filter(g=>g.hero&&!g.hot)].slice(0,8);
+  // juego del mes y destacado de hoy (site/promo.json, lo elige el robot: lo más jugado en Steam con oferta de nuestras tiendas)
+  const PM=PROMO&&PROMO.juego_del_mes&&BYID[PROMO.juego_del_mes.id], PH=PROMO&&PROMO.destacado_hoy&&BYID[PROMO.destacado_hoy.id];
+  const promoTag=g=>g===PM?`<span style="color:var(--gold-2)">★ Juego del mes${PROMO.juego_del_mes.top?` · nº ${PROMO.juego_del_mes.top} en jugadores de Steam`:""}</span>`:g===PH?`<span style="color:var(--gold-2)">Destacado de hoy</span>`:"";
+  const feat=[...new Set([PM,PH,...hotG,...GAMES.filter(g=>g.hero&&!g.hot)].filter(Boolean))].slice(0,7);
+  const masJugados=PROMO&&PROMO.mas_jugados?PROMO.mas_jugados.map(x=>BYID[x.id]).filter(Boolean):[];
   const deals=GAMES.filter(g=>!g.soon&&g.b&&!g.b.free).map(g=>{
       const ds=liveOffers(g).filter(o=>o.end&&o.ed==="Standard"&&REGION_OK[o.rg]).sort((a,b)=>a.p-b.p);
       return ds.length?{g,o:ds[0],off:Math.round((1-ds[0].p/ds[0].was)*100)}:null}).filter(Boolean)
     .sort((a,b)=>b.off-a.off).slice(0,8);
+  const steamDeals=GAMES.filter(g=>!g.soon&&g.b&&g.b.deal&&g.b.off>=20).sort((a,b)=>RK(b)-RK(a));
   const newRel=GAMES.filter(g=>!g.soon&&g.relD&&(now-g.relD)/DAY<420).sort((a,b)=>b.relD-a.relD);
   const soon=GAMES.filter(g=>g.soon).sort((a,b)=>a.relD-b.relD);
   const t3=pop.filter(g=>tierOf(g)===3&&!g.free), t2=pop.filter(g=>tierOf(g)===2&&!g.free), t1=pop.filter(g=>tierOf(g)===1&&!g.free);
-  const under10=pop.filter(g=>g.b&&!g.b.free&&g.b.p<10).sort((a,b)=>RK(b)-RK(a));
+  const under5=pop.filter(g=>g.b&&!g.b.free&&g.b.p<5).sort((a,b)=>RK(b)-RK(a));
+  const under10=pop.filter(g=>g.b&&!g.b.free&&g.b.p>=5&&g.b.p<10).sort((a,b)=>RK(b)-RK(a));
   const foot=GAMES.filter(g=>g.g.includes("Fútbol")||g.g.includes("Deportes")).sort((a,b)=>RK(b)-RK(a));
   const free=GAMES.filter(g=>g.free);
+  const consoleOnly=GAMES.filter(g=>g.pfs.some(k=>k!=="pc")).sort((a,b)=>RK(b)-RK(a));
+  const cards=pOf("tarjetas"), myst=pOf("mystery").sort((a,b)=>a.p-b.p);
+  const cardPick=["psn","xbox","eshop"].map(b=>cards.find(p=>p.brand===b&&p.val>=20)).filter(Boolean);
+  const nProd=PRODS.length;
+  const NG=Math.max(GAMES.length,NG_TOTAL);
+  const pfTile=k=>{const list=GAMES.filter(g=>g.pfs.includes(k)).sort((a,b)=>RK(b)-RK(a));
+    return `<a class="pftile pf-${k}" href="#${PLATS[k].slug}"><div><b>${PLATS[k].n}</b><br><small>${list.length} juegos · ${PLATS[k].key.toLowerCase()}</small></div><small style="color:var(--fg);font-weight:700">Ver juegos →</small>
+      <div class="imgs">${list.slice(0,3).map(g=>`<img loading="lazy" src="${img(g.id,"h")}" alt="">`).join("")}</div></a>`};
+  const showcase=[["psn","tarjetas"],["eshop","tarjetas"],["xbox","tarjetas"],["steam","tarjetas"],["vbucks","monedas"],["robux","monedas"],["gamepass","suscripciones"],["nso","suscripciones"],["fcpoints","monedas"],["valorant","monedas"],["psplus","suscripciones"],["battlenet","tarjetas"]].map(([b,c])=>btile(b,c)).filter(Boolean);
   app.innerHTML=`<div class="wrap">
+  <div class="bento">
   <section class="hero" aria-label="Destacados">${feat.map((g,i)=>`<div class="hero-slide${i?"":" on"}" data-i="${i}">
-      <img src="${img(g.id,g.hero?"hero":"s0")}" alt="" ${i?'loading="lazy"':""}>
-      <div class="hero-copy"><span class="eyebrow">${g.hot?`<span style="color:var(--gold)">Nueva oferta · ${leftTxt(g.nw.end).toLowerCase()}</span>`:g.soon?"Próximamente":g.relD&&(now-g.relD)/DAY<300?"Lanzamiento reciente":"Destacado de la semana"} · ${esc(g.g.slice(0,2).join(" · "))}</span>
+      <img src="${img(g.id,g.hero?"hero":"s0")}" alt="" ${i?'loading="lazy"':'fetchpriority="high"'}>
+      <div class="hero-copy"><span class="eyebrow">${promoTag(g)?promoTag(g):g.hot?`<span style="color:var(--gold-2)">Nueva oferta · ${leftTxt(g.nw.end).toLowerCase()}</span>`:g.soon?"Próximamente":g.relD&&(now-g.relD)/DAY<300?"Lanzamiento reciente":"Destacado"} · ${esc(g.g.slice(0,2).join(" · "))}</span>
         <h1>${esc(g.n)}</h1><p>${esc(g.sd)}</p>
-        <div class="hero-price">${g.b&&!g.b.free?`<span class="big num">${eur(g.b.p)}</span>${g.b.off?`<span class="off">-${g.b.off}%</span>`:""}<span style="color:var(--muted);font-size:13px">en</span>${store(g.b.o.s,1)}`:""}</div>
+        <div class="hero-price">${g.b&&!g.b.free?`<span class="big num">${eur(g.b.p)}</span>${g.b.off&&g.b.deal?`<span class="off">-${g.b.off}%</span>`:""}<span style="color:var(--muted);font-size:13px">en</span>${store(g.b.o.s,1)}`:""}</div>
         <div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn btn-gold" href="#juego-${g.id}">${g.b&&g.b.count>1?`Comparar ${g.b.count} tiendas`:"Ver el juego"}</a><button class="btn btn-line" data-wish="${g.id}">${S.wish.has(g.id)?"En tu lista":"Añadir a mi lista"}</button></div></div></div>`).join("")}
     <div class="hero-dots">${feat.map((g,i)=>`<button class="${i?"":"on"}" data-dot="${i}" aria-label="${esc(g.n)}"><img src="${img(g.id,"h")}" alt=""></button>`).join("")}</div>
   </section>
-  <div class="strip"><span class="eyebrow">Comparamos precios en</span>${LIVE_STORES.map(k=>store(k,1)).join("")}${soonRow()}
-    <span style="margin-left:auto;font-size:12.5px;color:var(--muted)">Ofertas comprobadas el ${fmtDL(UPD)} · Revisión completa cada lunes (próxima: ${fmtD(NEXT)})</span></div>
+  <div class="bento-side">
+    <a class="promo" href="#tarjetas" style="--pg:linear-gradient(135deg,#0b3a8f 0%,#141a44 60%,#0b0d18)"><div class="promo-cards">${cardPick.map(p=>gcard(p)).join("")}</div><span class="go-arrow">${ICON.r}</span>
+      <span class="eyebrow">Tarjetas regalo</span><h3>PlayStation, Xbox, eShop y Steam</h3><p>${cards.length?`Desde ${eur(minP(cards))} · válidas en España`:"Muy pronto"}</p></a>
+    <a class="promo" href="#mystery" style="--pg:linear-gradient(135deg,#4a1fb0 0%,#24104f 55%,#0b0d18)"><span class="mbox" style="width:96px;height:96px">${GIFT}</span><span class="go-arrow">${ICON.r}</span>
+      <span class="eyebrow">Mystery box</span><h3>Claves sorpresa de Steam</h3><p>${myst.length?`Desde ${eur(myst[0].p)} · juego aleatorio`:"Muy pronto"}</p></a>
+  </div></div>
 
-  ${hotG.length?`<section class="shelf"><div class="shelf-h"><div><div class="tier"><span class="live"></span>Recién rebajados</div><h2>Nuevas ofertas en juegos populares</h2><p>Bajadas de precio que acaban de aparecer. Las publicamos en cuanto las detectamos.</p></div><a class="more" href="#ofertas">Todas las ofertas →</a></div>
-    <div class="hotgrid">${hotG.map(g=>{const o=g.nw,off=Math.round((1-o.p/o.was)*100);return `<a class="hotc" href="#juego-${g.id}"><img loading="lazy" src="${img(g.id,"h")}" alt=""><div class="hotc-b"><span class="pill pill-hot">Nueva · -${off}%</span><b>${esc(g.n)}</b>
+  <div class="trust">
+    <div><span class="ti">${ICON.check}</span><div><b>Solo claves y códigos</b><span>Nada de cuentas compartidas</span></div></div>
+    <div><span class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div><b>Válidos en España</b><span>Región revisada en cada oferta</span></div></div>
+    <div><span class="ti">${ICON.clock}</span><div><b>Precios de hoy</b><span>Comprobados el ${fmtD(UPD)}</span></div></div>
+    <div><span class="ti"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span><div><b class="num">${(NG+nProd).toLocaleString("es-ES")} productos</b><span>${NG.toLocaleString("es-ES")} juegos${nProd?` · ${nProd} códigos`:""}</span></div></div>
+  </div>
+  <div class="stores-row"><span class="eyebrow">Comparamos precios en</span>${LIVE_STORES.map(k=>store(k,1)).join("")}${soonRow()}</div>
+
+  <section class="shelf"><div class="shelf-h"><div><h2>Elige tu plataforma</h2><p>Cada clave es para una plataforma. Te decimos siempre cuál es.</p></div></div>
+    <div class="pftiles">${PF_ORDER.map(pfTile).join("")}</div></section>
+
+  ${hotG.length?`<section class="shelf"><div class="shelf-h"><div><div class="tier"><span class="live"></span>Recién rebajados</div><h2>Nuevas ofertas en juegos populares</h2><p>Bajadas de precio que acaban de aparecer.</p></div><a class="more" href="#ofertas">Todas las ofertas →</a></div>
+    <div class="hotgrid">${hotG.slice(0,6).map(g=>{const o=g.nw,off=Math.round((1-o.p/o.was)*100);return `<a class="hotc" href="#juego-${g.id}"><img loading="lazy" src="${img(g.id,"h")}" alt=""><div class="hotc-b"><span class="pill pill-hot">Nueva · -${off}%</span><b>${esc(g.n)}</b>
       <div class="hotc-p"><span class="now num">${eur(o.p)}</span><span class="was num">${eur(o.was)}</span>${store(o.s)}</div><span class="clock">${ICON.clock}${leftTxt(o.end)}</span></div></a>`}).join("")}</div></section>`:""}
-  ${shelf({title:"Los más populares",sub:hotG.length?"Lo que más se juega ahora mismo, con el precio más bajo entre nuestras tiendas.":"Ahora mismo no hay ofertas nuevas en estos juegos. Te mostramos el precio más bajo que tiene cada uno entre nuestras tiendas.",items:t3.slice(0,10),more:"#juegos",tier:3})}
+  ${masJugados.length?shelf({title:"Lo más jugado ahora",sub:"Los juegos con más jugadores en Steam esta semana que puedes comprar más baratos con clave.",items:masJugados.slice(0,12),more:"#juegos",tier:3}):""}
+  ${shelf({title:"Los más populares",sub:"Lo que más se juega ahora mismo, con el precio más bajo entre nuestras tiendas.",items:t3.slice(0,10),more:"#juegos",tier:3})}
 
-  ${deals.length?`<section class="shelf"><div class="shelf-h"><div><h2>Ofertas que terminan pronto</h2><p>Descuentos con fecha de fin. Cuando una oferta caduca, desaparece sola de la web.</p></div><a class="more" href="#ofertas">Ver todas →</a></div>
+  ${showcase.length?`<section class="shelf"><div class="shelf-h"><div><h2>Tarjetas, pavos y suscripciones</h2><p>Recarga tu cuenta por menos. Solo códigos que funcionan en España.</p></div><a class="more" href="#tarjetas">Ver todo →</a></div>
+    <div class="brandgrid">${showcase.join("")}</div></section>`:""}
+
+  ${deals.length?`<section class="shelf"><div class="shelf-h"><div><h2>Ofertas que terminan pronto</h2><p>Descuentos con fecha de fin. Cuando una oferta caduca, desaparece sola.</p></div><a class="more" href="#ofertas">Ver todas →</a></div>
     <div class="deals">${deals.map(({g,o,off})=>`<a class="deal" href="#juego-${g.id}"><img loading="lazy" src="${img(g.id,"h")}" alt=""><div style="min-width:0"><div class="deal-n">${esc(g.n)}</div>
       <div class="deal-m">${store(o.s)}<span>${o.rg}</span><span class="clock">${ICON.clock}${leftTxt(o.end)}</span></div></div>
       <div class="price"><span class="off">-${off}%</span><span class="now num">${eur(o.p)}</span><span class="was num">${eur(o.was)}</span></div></a>`).join("")}</div></section>`:""}
+  ${shelf({title:"Rebajados en Steam",sub:"Descuentos oficiales de Steam de al menos un 20 %.",items:steamDeals.slice(0,12),more:"#ofertas",row:1})}
+  ${shelf({title:"Nuevos lanzamientos",sub:"Los juegos que han salido en los últimos meses.",items:newRel.slice(0,12),more:"#novedades",row:1})}
+  ${shelf({title:"Próximamente · reservas",sub:"Reserva al mejor precio antes del lanzamiento.",items:soon.slice(0,10),more:"#proximamente",row:1})}
+  ${shelf({title:"PlayStation, Xbox y Switch",sub:"Códigos para consola al mejor precio.",items:consoleOnly.slice(0,12),more:"#playstation",row:1})}
 
-  ${shelf({title:"Nuevos lanzamientos",sub:"Los juegos que han salido en los últimos meses.",items:newRel.slice(0,10),more:"#novedades",row:1})}
-  ${shelf({title:"Próximamente · reservas",sub:"Reserva al mejor precio antes del lanzamiento.",items:soon,more:"#proximamente"})}
+  ${myst.length?`<section class="shelf"><div class="shelf-h"><div><h2>Mystery box</h2><p>Claves aleatorias de Steam. No eliges el juego: es una sorpresa.</p></div><a class="more" href="#mystery">Ver todas →</a></div>
+    <div class="row">${myst.slice(0,10).map(pcard).join("")}</div></section>`:""}
 
   <section class="shelf"><div class="shelf-h"><div><h2>Explora por género</h2></div><a class="more" href="#juegos">Todo el catálogo →</a></div>
     <div class="genres">${GENRE_ORDER.map(gtile).join("")}</div></section>
 
-  ${shelf({title:"Fútbol y deportes",items:foot,more:"#juegos-futbol",row:1})}
-  ${shelf({title:"Muy recomendados",sub:"Juegos con muchísimas reseñas positivas que quizá aún no tienes.",items:t2,more:"#juegos",tier:2})}
-  ${shelf({title:"Por menos de 10 €",items:under10,more:"#juegos",row:1})}
-  ${shelf({title:"Joyas por descubrir",sub:"Menos conocidos, igual de buenos.",items:t1,tier:1})}
-  ${shelf({title:"Gratis para jugar",items:free})}
+  ${shelf({title:"Por menos de 5 €",items:under5.slice(0,12),more:"#juegos",row:1})}
+  ${shelf({title:"Entre 5 y 10 €",items:under10.slice(0,12),more:"#juegos",row:1})}
+  ${shelf({title:"Fútbol y deportes",items:foot.slice(0,12),more:"#juegos-futbol",row:1})}
+  ${shelf({title:"Muy recomendados",sub:"Juegos con muchísimas reseñas positivas.",items:t2.slice(0,15),more:"#juegos",tier:2})}
+  ${shelf({title:"Joyas por descubrir",sub:"Menos conocidos, igual de buenos.",items:t1.slice(0,10),tier:1})}
+  ${shelf({title:"Gratis para jugar",items:free.slice(0,12),row:1})}
 
-  <section class="shelf"><div class="shelf-h"><div><h2>Cómo funciona</h2></div></div>
-    <div class="how"><div><span class="n">1</span><h3>Busca tu juego</h3><p>Escribe el nombre arriba o explora por género, novedades y ofertas.</p></div>
-    <div><span class="n">2</span><h3>Compara tiendas</h3><p>Ves el precio de cada tienda separado por edición y región, para que sepas exactamente qué compras.</p></div>
-    <div><span class="n">3</span><h3>Compra en la tienda</h3><p>Eliges la oferta y te llevamos a la tienda. El pago y la clave los gestiona la tienda.</p></div></div>
-    <p class="disclose">OfertaGG no vende juegos. Algunos enlaces son de afiliado: si compras a través de ellos, la tienda puede pagarnos una comisión sin coste extra para ti.</p></section>
+  <section class="shelf" id="como"><div class="shelf-h"><div><h2>Cómo funciona OfertaGG</h2></div></div>
+    <div class="how"><div><span class="n">1</span><h3>Busca lo que quieres</h3><p>Un juego, una tarjeta regalo, pavos o una suscripción. Por nombre, plataforma o sección.</p></div>
+    <div><span class="n">2</span><h3>Compara tiendas</h3><p>Precio de cada tienda separado por plataforma, edición y región, para que sepas exactamente qué compras.</p></div>
+    <div><span class="n">3</span><h3>Compra en la tienda</h3><p>Eliges la oferta y te llevamos a la tienda. El pago y el código los gestiona la tienda.</p></div></div>
+    <p class="disclose">OfertaGG no vende nada. Algunos enlaces son de afiliado: si compras a través de ellos, la tienda puede pagarnos una comisión sin coste extra para ti. Siempre mostramos primero la oferta más barata.</p></section>
 
-  <section class="shelf"><div class="alerts"><div><h2>Que las ofertas te encuentren a ti</h2><p>${D.demo?"Entra con tu cuenta de Google y te avisamos":"Muy pronto podrás entrar con tu cuenta de Google y te avisaremos"} por correo cada semana con las nuevas ofertas, o cuando un juego de tu lista baje de precio.</p>
+  <section class="shelf"><div class="alerts"><div><h2>Que las ofertas te encuentren a ti</h2><p>${D.demo?"Entra con tu cuenta de Google y te avisamos":"Muy pronto podrás entrar con tu cuenta de Google y te avisaremos"} por correo con las nuevas ofertas, o cuando un juego de tu lista baje de precio.</p>
     <div style="margin-top:18px">${S.user?`<button class="btn btn-gold" data-act="account">Gestionar mis avisos</button>`:`<button class="btn btn-gold" data-act="login"><span class="g-ico">G</span>Entrar con Google</button>`}</div></div>
     <ul><li>${ICON.check}Resumen semanal de ofertas nuevas</li><li>${ICON.check}Aviso cuando un juego de tu lista baja de precio</li><li>${ICON.check}Avisos de lanzamientos y reservas</li><li>${ICON.check}Puedes darte de baja cuando quieras</li></ul></div></section>
 
   <section class="shelf faq"><div class="shelf-h"><h2>Preguntas frecuentes</h2></div>
-    <details><summary>¿Vendéis juegos?</summary><p>No. Somos un comparador: buscamos el precio en varias tiendas y te enviamos a la que elijas. La compra, el pago y la entrega de la clave se hacen en esa tienda.</p></details>
+    <details><summary>¿Vendéis juegos o tarjetas?</summary><p>No. Somos un comparador: buscamos el precio en varias tiendas y te enviamos a la que elijas. La compra, el pago y la entrega del código se hacen en esa tienda.</p></details>
     <details><summary>¿Qué significa Global, Europa o Resto del mundo?</summary><p>Es la región en la que se puede activar la clave. Las claves Global y Europa se activan en España. Las de "Resto del mundo" no se activan en Europa, por eso las mostramos aparte y con aviso.</p></details>
-    <details><summary>¿Cada cuánto se actualizan los precios?</summary><p>Cada día comprobamos las ofertas de los juegos más populares, para publicar las rebajas nuevas en cuanto salen. Cada lunes revisamos el catálogo entero: añadimos ofertas nuevas, cambiamos los precios que hayan variado y quitamos las que ya no existen. Las ofertas con fecha de fin desaparecen solas en cuanto caducan.</p></details>
-    <details><summary>¿Por qué un juego sale sin descuento?</summary><p>Los juegos nunca se quitan de la web. Si ahora no hay ninguna oferta, ves el precio normal de cada tienda para que elijas la que más te convenga.</p></details>
-    <details><summary>¿Qué es la edición Standard o Deluxe?</summary><p>Muchos juegos tienen varias ediciones con contenido extra. Cada edición tiene su propia lista de precios para que no compares cosas distintas.</p></details>
-    <details><summary>¿Qué pasa si no hay ninguna oferta?</summary><p>Te mostramos el precio normal más bajo entre las tiendas, marcado como "Precio base".</p></details></section>
+    <details><summary>¿Cada cuánto se actualizan los precios?</summary><p>Todos los días. Dos veces al día comprobamos los precios de las tiendas, añadimos ofertas y productos nuevos y quitamos los que ya no existen. Las ofertas con fecha de fin desaparecen solas en cuanto caducan.</p></details>
+    <details><summary>¿Las tarjetas regalo sirven en España?</summary><p>Solo te enseñamos las que sí: tarjetas de PlayStation, Xbox y Google Play de España, y tarjetas en euros para Steam, Nintendo eShop o Battle.net. En cada tarjeta indicamos su país.</p></details>
+    <details><summary>¿Qué es una mystery box?</summary><p>Una clave de Steam aleatoria muy barata. No eliges el juego y casi siempre toca uno indie o antiguo. La mostramos siempre con su aviso.</p></details>
+    <details><summary>¿Por qué un juego sale sin descuento?</summary><p>Los juegos nunca se quitan de la web. Si ahora no hay ninguna oferta, ves el precio normal de cada tienda, marcado como "Precio base". Solo tachamos un precio cuando el descuento es real.</p></details>
+    <details><summary>¿Qué es la edición Standard o Deluxe?</summary><p>Muchos juegos tienen varias ediciones con contenido extra. Cada edición tiene su propia lista de precios para que no compares cosas distintas.</p></details></section>
   </div>`;
   startHero(feat.length);
 }
+
 let heroT=null;
 function startHero(n){
   clearInterval(heroT); let i=0;
@@ -699,7 +1064,8 @@ function viewCatalog(mode,genreSlug,q,pf){
   const title={all:F.genres.size?[...F.genres][0]:F.pf!=="all"?`Juegos de ${PLATS[F.pf].n}`:"Todos los juegos",ofertas:"Ofertas de la semana",novedades:"Nuevos lanzamientos",proximamente:"Próximamente",gratis:"Juegos gratis",search:`Resultados para "${F.q}"`}[mode];
   const feats=["Un jugador","Multijugador en línea","Cooperativo en línea","JcJ en línea"];
   app.innerHTML=`<div class="wrap"><nav class="crumbs"><a href="#">Inicio</a><span>/</span><span>${esc(title)}</span></nav>
-  <div class="cat"><aside class="filters" aria-label="Filtros">
+  <div class="cat"><aside class="filters" id="filters" aria-label="Filtros">
+    <div class="fclose" style="display:none;justify-content:space-between;align-items:center;margin-bottom:8px"><b style="font-family:var(--f-display);font-size:20px">Filtros</b><button class="btn btn-gold" id="fdone">Ver resultados</button></div>
     <details class="fgrp" open><summary>Plataforma</summary><div class="fopts">
       <label class="chk"><input type="radio" name="fpf" value="all" ${F.pf==="all"?"checked":""}>Todas</label>
       ${PF_ORDER.map(k=>`<label class="chk"><input type="radio" name="fpf" value="${k}" ${F.pf===k?"checked":""}>${PLATS[k].n}<small>${pfCount(k)}</small></label>`).join("")}</div></details>
@@ -713,9 +1079,13 @@ function viewCatalog(mode,genreSlug,q,pf){
     <label class="chk" style="margin-top:8px"><input type="checkbox" id="fdeals" ${F.deals?"checked":""}>Solo juegos con oferta activa</label>
   </aside>
   <div style="min-width:0"><div class="cat-head"><h1>${esc(title)}</h1><span id="ccount" class="num" style="color:var(--muted);font-size:13px"></span>
+    <button class="btn btn-line fbtn" id="fopen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Filtros</button>
     <select class="sel" id="fsort" aria-label="Ordenar"><option value="pop">Más populares</option><option value="off">Mayor descuento</option><option value="asc">Precio: menor a mayor</option><option value="desc">Precio: mayor a menor</option><option value="new">Más recientes</option><option value="soon">Próximos lanzamientos</option><option value="mc">Mejor valorados</option></select></div>
     <div class="chips" id="activeChips" style="margin-bottom:14px"></div>
-    <div class="grid" id="cgrid"></div></div></div></div>`;
+    <div class="grid" id="cgrid"></div><button class="btn btn-line morebtn" id="cmore" hidden>Cargar más juegos</button></div></div></div>`;
+  $("#fopen").onclick=()=>$("#filters").classList.add("open");
+  $("#fdone").onclick=()=>{$("#filters").classList.remove("open");window.scrollTo(0,0)};
+  $("#cmore").onclick=()=>{CAT_N+=48;drawCat()};
   $("#fsort").value=F.sort;
   app.querySelectorAll("[data-f]").forEach(i=>i.onchange=()=>{F[i.dataset.f][i.checked?"add":"delete"](i.value);renderCat()});
   $("#fmax").oninput=e=>{F.max=+e.target.value;$("#fmaxv").textContent=F.max>=80?"Sin límite":"Hasta "+F.max+" €";renderCat()};
@@ -735,8 +1105,14 @@ function catPrice(g){
   c.sort((a,b)=>a.p-b.p);
   return {p:c[0].p,off:Math.round((1-c[0].p/c[0].was)*100),deal:c.some(isDeal)};
 }
+let CAT_N=48, CAT_LIST=[];
+function drawCat(){
+  const list=CAT_LIST;
+  $("#cgrid").innerHTML=list.length?list.slice(0,CAT_N).map(g=>cardB(g,F.pf==="all"?g.b:bestFor(g,F.pf))).join(""):`<div class="empty" style="grid-column:1/-1"><b>No hay juegos con estos filtros.</b><br>Prueba a quitar algún filtro o a subir el precio máximo.</div>`;
+  const m=$("#cmore"); m.hidden=list.length<=CAT_N; m.textContent=`Cargar más juegos (${list.length-CAT_N>0?list.length-CAT_N:0} más)`;
+}
 function renderCat(){
-  const qn=norm(F.q);
+  const qn=expand(norm(F.q));
   let list=GAMES.filter(g=>{
     if(F.mode==="novedades"&&(g.soon||!g.relD||(now-g.relD)/DAY>420)) return false;
     if(F.mode==="proximamente"&&!g.soon) return false;
@@ -754,7 +1130,7 @@ function renderCat(){
   const chips=[...F.genres].map(gn=>`<button class="chip on" data-rm="genres|${gn}">${gn} ✕</button>`).concat([...F.stores].map(k=>`<button class="chip on" data-rm="stores|${k}">${STORES[k].n} ✕</button>`));
   $("#activeChips").innerHTML=chips.join("");
   $("#activeChips").querySelectorAll("[data-rm]").forEach(b=>b.onclick=()=>{const[k,v]=b.dataset.rm.split("|");F[k].delete(v);const i=app.querySelector(`[data-f="${k}"][value="${CSS.escape(v)}"]`);if(i)i.checked=false;renderCat()});
-  $("#cgrid").innerHTML=list.length?list.map(g=>cardB(g,F.pf==="all"?g.b:bestFor(g,F.pf))).join(""):`<div class="empty" style="grid-column:1/-1"><b>No hay juegos con estos filtros.</b><br>Prueba a quitar algún filtro o a subir el precio máximo.</div>`;
+  CAT_LIST=list; CAT_N=48; drawCat();
 }
 
 /* game page */
@@ -769,7 +1145,7 @@ function viewGame(id){
   app.innerHTML=`<div class="gp"><div class="gp-bg"><img src="${img(g.id,"h")}" alt=""></div><div class="wrap">
     <nav class="crumbs"><a href="#">Inicio</a><span>/</span><a href="#juegos-${slug(g.g[0]||"accion")}">${esc(g.g[0]||"Juegos")}</a><span>/</span><span>${esc(g.n)}</span></nav>
     <div class="gp-top"><div style="min-width:0">
-      <div class="tier">${tierMark(tierOf(g))}${g.soon?"Próximo lanzamiento":["","Joya por descubrir","Muy recomendado","Muy popular"][tierOf(g)]}</div>
+      <div class="tier">${tierMark(tierOf(g))}${g.soon?"Próximo lanzamiento":g.st?"Claves de "+[...new Set(g.o.map(o=>STORES[o.s]?STORES[o.s].n:o.s))].join(" y "):["","Joya por descubrir","Muy recomendado","Muy popular"][tierOf(g)]}</div>
       <h1 class="gp-title">${esc(g.n)}</h1>
       <div class="gp-sub"><span>${esc(g.dev.join(", "))}</span>${g.relD?`<span>· ${g.soon?"Sale el":"Lanzado el"} <b>${fmtDL(g.relD)}</b></span>`:""}${g.mc?`<span>· <span class="score ${mcCls}">${g.mc}</span> Metacritic</span>`:""}${g.rec?`<span>· <b class="num">${g.rec.toLocaleString("es-ES")}</b> reseñas en Steam</span>`:""}</div>
       <div class="tags" style="margin:14px 0 16px">${g.g.map(t=>`<a class="tag" href="#juegos-${slug(t)}">${esc(t)}</a>`).join("")}</div>
@@ -782,11 +1158,13 @@ function viewGame(id){
     <aside class="buy" id="buy" aria-label="Comparar precios"></aside></div>
 
     <section class="gp-sec"><div class="tabs" role="tablist">
-      <button class="on" data-tab="about">Acerca del juego</button>${g.ns?"":`<button data-tab="req">Requisitos</button><button data-tab="lang">Idiomas</button>`}</div>
+      <button class="on" data-tab="about">Acerca del juego</button>${cmpRows(g).length>1?`<button data-tab="cmp">Comparar ediciones y plataformas</button>`:""}${g.ns?"":`<button data-tab="req">Requisitos</button><button data-tab="lang">Idiomas</button>`}</div>
       <div id="tabBody"></div></section>
     ${sameCo.length?`<section class="shelf"><div class="shelf-h"><div><h2>Más de ${esc(g.pub[0]||g.dev[0])}</h2><p>Otros juegos de la misma compañía.</p></div></div><div class="row">${sameCo.sort((a,b)=>RK(b)-RK(a)).map(card).join("")}</div></section>`:""}
     ${shelf({title:"Juegos parecidos",items:similar,row:1})}
-  </div></div>`;
+  </div></div>
+  ${g.b?`<div class="mbuy"><div><div style="font-size:11px;color:var(--dim)">${g.b.free?"Precio":"Desde"}</div><span class="now num">${g.b.free?"Gratis":eur(g.b.p)}</span></div><a class="btn btn-gold" href="#" data-goto-buy>Comparar ${g.b.count>1?g.b.count+" tiendas":"precios"}</a></div>`:""}`;
+  const gb=app.querySelector("[data-goto-buy]");if(gb)gb.onclick=e=>{e.preventDefault();$("#buy").scrollIntoView({behavior:"smooth",block:"start"})};
   renderBuy(); renderTab("about");
   app.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{app.querySelectorAll("[data-tab]").forEach(x=>x.classList.toggle("on",x===b));renderTab(b.dataset.tab)});
   app.querySelectorAll("[data-shot]").forEach(b=>b.onclick=()=>setShot(+b.dataset.shot));
@@ -794,8 +1172,16 @@ function viewGame(id){
   $("#galMain").onclick=()=>openLB(sel.shot);
 }
 function setShot(i){const n=G.sh;sel.shot=(i+n)%n;$("#galImg").src=img(G.id,"s"+sel.shot);$("#galCount").textContent=`${sel.shot+1} / ${n}`;app.querySelectorAll("[data-shot]").forEach(b=>b.classList.toggle("on",+b.dataset.shot===sel.shot))}
+function cmpRows(g){
+  const rows=[];
+  PF_ORDER.forEach(pf=>{const eds=[...new Set(liveOffers(g).filter(o=>o.pf===pf).map(o=>o.ed))].sort((a,b)=>a==="Standard"?-1:b==="Standard"?1:a.localeCompare(b));
+    eds.forEach(ed=>{const c=liveOffers(g).filter(o=>o.pf===pf&&o.ed===ed&&REGION_OK[o.rg]).sort((a,b)=>a.p-b.p);if(c.length)rows.push({pf,ed,o:c[0],n:new Set(c.map(o=>o.s)).size})})});
+  return rows;
+}
 function renderTab(t){
   const g=G,b=$("#tabBody");
+  if(t==="cmp"){const rows=cmpRows(g);const min=Math.min(...rows.map(r=>r.o.p));
+    b.innerHTML=`<p style="color:var(--muted);margin:0 0 14px">Precio más bajo de cada edición y plataforma, solo en regiones que se activan en España.</p><div style="overflow-x:auto"><table class="cmp"><thead><tr><th>Plataforma</th><th>Edición</th><th>Mejor tienda</th><th>Tiendas</th><th style="text-align:right">Precio</th></tr></thead><tbody>${rows.map(r=>`<tr><td><span class="pfb pf-${r.pf}">${PLATS[r.pf].n}</span></td><td>${esc(r.ed)}</td><td>${store(r.o.s)}</td><td class="num">${r.n}</td><td class="r${r.o.p===min?" best":""}">${eur(r.o.p)}</td></tr>`).join("")}</tbody></table></div>`;return}
   if(t==="about") b.innerHTML=`<div class="about"><div class="prose">${esc(g.ab)}</div>
     <dl class="facts"><dt>Desarrollador</dt><dd>${g.dev.map(d=>`<a href="#buscar-${encodeURIComponent(d)}">${esc(d)}</a>`).join(", ")}</dd>
     <dt>Editor</dt><dd>${g.pub.map(d=>`<a href="#buscar-${encodeURIComponent(d)}">${esc(d)}</a>`).join(", ")}</dd>
@@ -823,6 +1209,7 @@ function renderBuy(){
   const regs=REGIONS.filter(r=>forEd.some(o=>o.rg===r));
   if(!regs.includes(sel.rg)){const ok=forEd.filter(o=>REGION_OK[o.rg]).sort((x,y)=>x.p-y.p);sel.rg=ok.length?ok[0].rg:regs[0]}
   const list=forEd.filter(o=>o.rg===sel.rg).sort((a,b)=>a.p-b.p);
+  if(sel.pick==null&&list.length) sel.pick=g.o.indexOf(list[0]);     // la más barata ya elegida: un clic y a la tienda
   const b=g.b;
   const minOf=f=>{const c=live.filter(f).map(o=>o.p);return c.length?Math.min(...c):null};
   el.innerHTML=`${g.nw?`<div class="reg-note hotnote">${ICON.clock}<span><b>Nueva oferta</b> en ${STORES[g.nw.s].n}: ${eur(g.nw.p)} · ${leftTxt(g.nw.end).toLowerCase()}</span></div>`:""}<div><span class="eyebrow">${b&&b.deal?"Mejor oferta ahora":"Precio base · sin ofertas activas"}</span>
@@ -867,39 +1254,74 @@ function modal(html,onBind){
   const close=()=>{bg.remove();document.removeEventListener("keydown",k)};const k=e=>{if(e.key==="Escape")close()};
   bg.onclick=e=>{if(e.target===bg)close()};bg.querySelector(".x").onclick=close;document.addEventListener("keydown",k);document.body.append(bg);onBind&&onBind(bg,close);
 }
-function login(after){
-  if(!D.demo){soonLogin();return}
+/* ---------- cuenta con Google (API en /api: worker/api.js) ---------- */
+const AUTH={id:null,ready:null};
+const API="https://api.ofertagg.com";
+async function api(path,body){
+  const r=await fetch(API+path,{method:body?"POST":"GET",headers:Object.assign({"content-type":"application/json"},S.token?{authorization:"Bearer "+S.token}:{}),body:body?JSON.stringify(body):undefined});
+  const d=await r.json().catch(()=>({}));
+  if(r.status===401&&S.token){S.token=null;S.user=null;LS.set("token",null);LS.set("user",null);renderUser()}
+  if(!r.ok) throw new Error(d.error||"Error");
+  return d;
+}
+function applyMe(d){
+  S.user=d.user;LS.set("user",S.user);
+  const local=[...S.wish];
+  S.wish=new Set(d.favs.map(f=>isNaN(+f.game)?f.game:+f.game));S.alerts={};
+  d.favs.forEach(f=>{if(f.target)S.alerts[f.game]=f.target});
+  LS.set("alerts",S.alerts);
+  // lo que guardó antes de entrar también va a su cuenta
+  local.filter(id=>!S.wish.has(id)).forEach(id=>{S.wish.add(id);syncFav(id,true)});
+  saveWish();renderUser();
+}
+function favInfo(id){const g=BYID[id];return g?{name:g.n,price:g.b&&!g.b.free?g.b.p:0,soon:!!g.soon}:{}}
+function syncFav(id,on,target){if(!S.token)return;api("/fav",Object.assign({game:String(id),on,target:target||S.alerts[id]||null},favInfo(id))).catch(e=>toast(e.message))}
+AUTH.ready=fetch(API+"/config").then(r=>r.ok?r.json():{}).then(d=>{AUTH.id=d.google||null}).catch(()=>{});
+if(S.token)api("/me").then(applyMe).catch(()=>{});
+function gsi(){return new Promise((ok,ko)=>{if(window.google&&google.accounts)return ok();const sc=document.createElement("script");sc.src="https://accounts.google.com/gsi/client";sc.async=true;sc.onload=ok;sc.onerror=ko;document.head.append(sc)})}
+async function login(after){
+  await AUTH.ready;
+  if(!AUTH.id){soonLogin();return}
   modal(`<div class="logo"><img class="logo-img" src="img/logo_dark.png" alt=""><span class="logo-word">Oferta<em>GG</em></span></div>
-    <h2>Entra para recibir avisos</h2><p>Guarda tu lista de deseos y recibe por correo las nuevas ofertas cada semana.</p>
-    <button class="gbtn" id="gLogin"><span class="g-ico">G</span>Continuar con Google</button>
-    <p style="font-size:12px;color:var(--dim)">Demo: el botón simula el inicio de sesión. En la web real se conecta con Google y solo usamos tu nombre y tu correo.</p>`,
-  (m,close)=>{m.querySelector("#gLogin").onclick=()=>{S.user={name:"Jugador",email:"tucorreo@gmail.com"};LS.set("user",S.user);close();renderUser();toast("Sesión iniciada con Google");after&&after();if(location.hash===""||location.hash==="#")viewHome()}});
+    <h2>Entra con tu cuenta de Google</h2><p>Guarda tus juegos con el corazón y te escribimos cuando <b>bajen de precio</b> o cuando <b>salga</b> un juego que esperas.</p>
+    <div id="gBtn" style="display:flex;justify-content:center;min-height:44px;margin:14px 0"></div>
+    <p style="font-size:12px;color:var(--dim)">Solo usamos tu nombre y tu correo para estos avisos. Nunca vemos tu contraseña. Puedes darte de baja o borrar tu cuenta cuando quieras. <a href="#privacidad">Privacidad</a></p>`,
+  async (m,close)=>{
+    try{await gsi()}catch(e){toast("No se pudo cargar Google. Revisa tu conexión.");return}
+    google.accounts.id.initialize({client_id:AUTH.id,ux_mode:"popup",callback:async r=>{
+      try{const d=await api("/login",{credential:r.credential});S.token=d.token;LS.set("token",d.token);applyMe(d);close();toast("¡Hola "+d.user.name+"! Ya tienes tu cuenta");after&&after();route()}
+      catch(e){toast(e.message)}}});
+    google.accounts.id.renderButton(m.querySelector("#gBtn"),{theme:"filled_black",size:"large",shape:"pill",text:"continue_with",locale:"es"});
+  });
 }
 function soonLogin(){
   modal(`<div class="logo"><img class="logo-img" src="img/logo_dark.png" alt=""><span class="logo-word">Oferta<em>GG</em></span></div>
-    <h2>Avisos por correo: muy pronto</h2><p>Estamos preparando el acceso con tu cuenta de Google para enviarte las nuevas ofertas y avisarte cuando bajen de precio los juegos de tu lista.</p>
+    <h2>Avisos por correo: muy pronto</h2><p>Estamos preparando el acceso con tu cuenta de Google para avisarte cuando bajen de precio los juegos de tu lista.</p>
     <p>Mientras tanto, tu lista de deseos se guarda en este navegador. Pulsa el corazón de cualquier juego para guardarlo.</p>
     <a class="btn btn-line" href="#deseos" data-close>Ver mi lista de deseos (${S.wish.size})</a>`,(m,close)=>{m.querySelector("[data-close]").onclick=close});
 }
 function account(){
-  modal(`<div style="display:flex;gap:12px;align-items:center"><span class="avatar">${S.user.name[0]}</span><div><b>${esc(S.user.name)}</b><div style="color:var(--muted);font-size:13px">${esc(S.user.email)}</div></div></div>
+  modal(`<div style="display:flex;gap:12px;align-items:center"><span class="avatar">${esc(S.user.name[0])}</span><div><b>${esc(S.user.name)}</b><div style="color:var(--muted);font-size:13px">${esc(S.user.email)}</div></div></div>
     <h2 style="font-size:18px">Avisos por correo</h2>
-    ${[["weekly","Resumen semanal de ofertas","Cada lunes, con las ofertas nuevas"],["drops","Bajadas de precio","De los juegos de tu lista de deseos"],["launch","Lanzamientos y reservas","Cuando salga un juego de tus géneros"]].map(([k,t,s])=>`<label class="toggle"><span>${t}<small>${s}</small></span><span class="sw"><input type="checkbox" id="p-${k}" data-p="${k}" ${S.prefs[k]?"checked":""}><i></i></span></label>`).join("")}
+    <label class="toggle"><span>Bajadas de precio y lanzamientos<small>De los juegos de tu lista (como mucho un correo al día)</small></span><span class="sw"><input type="checkbox" id="p-alerts" ${S.user.alerts!==false?"checked":""}><i></i></span></label>
     <a class="btn btn-line" href="#deseos" data-close>Ver mi lista de deseos (${S.wish.size})</a>
-    <button class="btn btn-line" id="logout">Cerrar sesión</button>`,
-  (m,close)=>{m.querySelectorAll("[data-p]").forEach(i=>i.onchange=()=>{S.prefs[i.dataset.p]=i.checked;LS.set("prefs",S.prefs);toast(i.checked?"Aviso activado":"Aviso desactivado")});
+    <button class="btn btn-line" id="logout">Cerrar sesión</button>
+    <button class="btn btn-line" id="delacc" style="color:var(--hot)">Borrar mi cuenta y mis datos</button>`,
+  (m,close)=>{const t=m.querySelector("#p-alerts");t.onchange=()=>api("/prefs",{alerts:t.checked}).then(d=>{applyMe(d);toast(t.checked?"Avisos activados":"Avisos desactivados")}).catch(e=>toast(e.message));
     m.querySelector("[data-close]").onclick=close;
-    m.querySelector("#logout").onclick=()=>{S.user=null;LS.set("user",null);close();renderUser();toast("Has cerrado sesión")}});
+    const out=()=>{S.user=null;S.token=null;LS.set("user",null);LS.set("token",null);close();renderUser()};
+    m.querySelector("#logout").onclick=()=>{api("/logout",{}).catch(()=>{});out();toast("Has cerrado sesión")};
+    m.querySelector("#delacc").onclick=()=>{if(confirm("¿Borrar tu cuenta? Se borran tu correo y tu lista de nuestra base de datos. No se puede deshacer."))api("/borrar",{}).then(()=>{out();toast("Cuenta borrada")}).catch(e=>toast(e.message))}});
 }
 function alertModal(){
   if(!S.user){login(alertModal);return}
   const g=G,cur=g.b?g.b.p:0,sug=Math.max(1,Math.floor(cur*0.8));
   modal(`<h2>Avísame si baja de precio</h2><p>${esc(g.n)} · ahora desde <b class="num">${eur(cur)}</b></p>
     <label class="field"><input id="alertP" type="number" min="1" step="0.5" value="${S.alerts[g.id]||sug}" aria-label="Precio objetivo"><span>€</span></label>
-    <p style="font-size:12.5px">Te escribiremos a ${esc(S.user.email)} cuando alguna tienda lo tenga por debajo de ese precio.</p>
+    <p style="font-size:12.5px">Te escribiremos a ${esc(S.user.email)} cuando alguna tienda lo tenga por debajo de ese precio (clave válida en España).</p>
     <div style="display:flex;gap:8px"><button class="btn btn-gold" id="alertOk" style="flex:1">Crear aviso</button>${S.alerts[g.id]?`<button class="btn btn-line" id="alertDel">Quitar aviso</button>`:""}</div>`,
-  (m,close)=>{m.querySelector("#alertOk").onclick=()=>{const v=parseFloat(m.querySelector("#alertP").value);if(!(v>0)){toast("Escribe un precio válido");return}S.alerts[g.id]=v;LS.set("alerts",S.alerts);if(!S.wish.has(g.id)){S.wish.add(g.id);saveWish()}close();renderBuy();toast("Aviso creado: te escribiremos si baja de "+eur(v))};
-    const d=m.querySelector("#alertDel");if(d)d.onclick=()=>{delete S.alerts[g.id];LS.set("alerts",S.alerts);close();renderBuy();toast("Aviso eliminado")}});
+  (m,close)=>{m.querySelector("#alertOk").onclick=()=>{const v=parseFloat(m.querySelector("#alertP").value);if(!(v>0)){toast("Escribe un precio válido");return}S.alerts[g.id]=v;LS.set("alerts",S.alerts);S.wish.add(g.id);saveWish();syncFav(g.id,true,v);close();renderBuy();toast("Aviso creado: te escribiremos si baja de "+eur(v))};
+    const d=m.querySelector("#alertDel");if(d)d.onclick=()=>{delete S.alerts[g.id];LS.set("alerts",S.alerts);syncFav(g.id,true,null);close();renderBuy();toast("Aviso eliminado")}});
 }
 function renderUser(){
   $("#userSlot").innerHTML=S.user?`<button class="avatar" data-act="account" aria-label="Mi cuenta">${S.user.name[0]}</button>`:`<button class="btn btn-gold" data-act="login"><span class="g-ico">G</span><span class="hdr-login-t">Entrar</span></button>`;
@@ -908,15 +1330,26 @@ const LEGAL={
  "aviso-afiliados":["Aviso de afiliación",`<p>OfertaGG es un comparador de precios de videojuegos. <b>No vendemos juegos</b> ni gestionamos pagos ni claves: cuando pulsas "Ir a comprar", te llevamos a la tienda que has elegido y la compra se hace allí, bajo sus condiciones.</p>
 <p>Algunos de los enlaces de esta web son <b>enlaces de afiliado</b>. Si compras a través de ellos, la tienda puede pagarnos una pequeña comisión. <b>Para ti el precio es exactamente el mismo.</b> Estas comisiones nos ayudan a mantener la web gratuita.</p>
 <p>Las comisiones no influyen en el orden de los precios: siempre mostramos primero la oferta más barata, sea de la tienda que sea.</p>
-<p>Los precios se actualizan de forma automática varias veces por semana y pueden cambiar en la tienda en cualquier momento. El precio válido es siempre el que aparece en la tienda al hacer la compra.</p>`],
+<p>Los precios se actualizan de forma automática todos los días y pueden cambiar en la tienda en cualquier momento. El precio válido es siempre el que aparece en la tienda al hacer la compra.</p>`],
+ "como-funciona":["Cómo funciona OfertaGG",`<p>OfertaGG es un <b>comparador de precios</b> de claves de videojuegos, tarjetas regalo, monedas de juegos y suscripciones. Cada día leemos el catálogo de las tiendas con las que trabajamos y te enseñamos quién lo tiene más barato.</p>
+<h2>Nuestras reglas</h2>
+<p><b>1. Solo claves y códigos.</b> Nada de cuentas compartidas, "gifts" ni recargas que te pidan la contraseña.</p>
+<p><b>2. Que funcione en España.</b> El precio principal es siempre el de una clave Global o Europa. Las claves de otras regiones salen aparte y con aviso. En las tarjetas regalo te decimos el país de cada una.</p>
+<p><b>3. Precios honestos.</b> Solo tachamos un precio si el descuento es real (oferta oficial de Steam u oferta de la tienda con fecha de fin). Nunca inventamos un "antes".</p>
+<p><b>4. La más barata primero.</b> Ganemos o no comisión, el orden es siempre de más barata a más cara.</p>
+<p><b>5. Mystery box con aviso.</b> Son claves aleatorias y lo decimos claro: no eliges el juego.</p>
+<h2>¿Cómo ganamos dinero?</h2>
+<p>Algunas tiendas nos pagan una pequeña comisión cuando compras desde nuestros enlaces. Para ti el precio es el mismo.</p>`],
  "privacidad":["Política de privacidad",`<p><b>Responsable:</b> OfertaGG. Contacto: <span class="sel">${CONTACT_EMAIL}</span>.</p>
-<p><b>Qué datos tratamos.</b> Ahora mismo OfertaGG no tiene registro de usuarios ni formularios, así que no recogemos tu nombre ni tu correo. Tu lista de deseos y tus preferencias se guardan solo en tu navegador (almacenamiento local) y no nos llegan.</p>
-<p><b>Datos técnicos.</b> Nuestro proveedor de alojamiento, Netlify, registra de forma automática datos técnicos de las visitas (como la dirección IP y el navegador) para servir la web y protegerla. Las fuentes tipográficas se cargan desde Google Fonts, que también recibe la dirección IP de quien visita la web.</p>
+<p><b>Si no entras con Google:</b> no recogemos tu nombre ni tu correo. Tu lista de deseos se guarda solo en tu navegador (almacenamiento local) y no nos llega.</p>
+<p><b>Si entras con Google:</b> Google nos da tu <b>nombre, tu correo y un identificador de tu cuenta</b>. Nunca vemos tu contraseña. Guardamos esos datos junto con los juegos de tu lista y los precios de aviso que elijas, en una base de datos de Cloudflare (dentro de la UE/EE. UU. según su red), para <b>avisarte por correo</b> cuando un juego de tu lista baje de precio o salga a la venta. La base legal es tu consentimiento al entrar. Los correos se envían con Resend (proveedor de envío de correo), que solo recibe tu dirección y el contenido del aviso. No vendemos ni cedemos tus datos a nadie más ni los usamos para publicidad.</p>
+<p><b>Cuánto tiempo.</b> Mientras tengas la cuenta. Puedes dejar de recibir correos con el enlace de cada correo o en "Mi cuenta", y <b>borrar tu cuenta y todos tus datos</b> al instante desde "Mi cuenta".</p>
+<p><b>Datos técnicos.</b> Nuestro proveedor de alojamiento, Cloudflare, registra de forma automática datos técnicos de las visitas (como la dirección IP y el navegador) para servir la web y protegerla. Usamos Cloudflare Web Analytics para contar visitas de forma anónima, sin cookies. Las fuentes tipográficas se cargan desde Google Fonts, que también recibe la dirección IP de quien visita la web.</p>
 <p><b>Enlaces a tiendas.</b> Cuando pulsas un enlace a una tienda, sales de OfertaGG. A partir de ahí se aplica la política de privacidad de esa tienda.</p>
 <p><b>Tus derechos.</b> Puedes pedirnos acceso, rectificación o supresión de tus datos escribiendo a <span class="sel">${CONTACT_EMAIL}</span>. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).</p>
-<p>Cuando activemos el acceso con Google y los avisos por correo, actualizaremos esta política antes de empezar a usarlos.</p>`],
+`],
  "cookies":["Política de cookies",`<p>OfertaGG <b>no usa cookies de publicidad ni de seguimiento</b>.</p>
-<p>Solo usamos el almacenamiento local de tu navegador para recordar tu lista de deseos y tus preferencias. Es información que se queda en tu dispositivo y puedes borrarla cuando quieras desde los ajustes de tu navegador.</p>
+<p>Solo usamos el almacenamiento local de tu navegador para recordar tu lista de deseos, tus preferencias y, si entras con Google, tu sesión. Al pulsar "Entrar con Google" se carga el botón de Google, que puede usar sus propias cookies para el inicio de sesión. Es información que se queda en tu dispositivo y puedes borrarla cuando quieras desde los ajustes de tu navegador.</p>
 <p>Las tiendas a las que enlazamos pueden usar sus propias cookies cuando entras en su web, incluidas las que identifican que llegas desde un enlace de afiliado. Consulta la política de cookies de cada tienda.</p>`],
  "contacto":["Contacto",`<p>¿Has visto un precio mal, quieres proponer un juego o eres una tienda y quieres colaborar con nosotros?</p>
 <p>Escríbenos a: <span class="sel big">${CONTACT_EMAIL}</span></p>
@@ -938,22 +1371,31 @@ function viewWish(){
 const sIn=$("#q"), sBox=$("#sugg"); let sIdx=-1, sItems=[];
 function hl(name,q){if(!q)return esc(name);const n=norm(name);const i=n.indexOf(q);if(i<0)return esc(name);return esc(name.slice(0,i))+"<mark>"+esc(name.slice(i,i+q.length))+"</mark>"+esc(name.slice(i+q.length))}
 function score(g,q){const n=norm(g.n);if(n.startsWith(q))return 3;if(n.split(" ").some(w=>w.startsWith(q)))return 2;if(n.includes(q))return 1;if(norm(g.dev.concat(g.pub).join(" ")).includes(q))return .5;return 0}
+const ABBR={gta:"grand theft auto",rdr:"red dead redemption",cod:"call of duty",re:"resident evil",ff:"final fantasy",cs:"counter strike",mk:"mortal kombat",ac:"assassin s creed",fh:"forza horizon",tlou:"the last of us",botw:"zelda",gow:"god of war",pes:"efootball",fifa:"ea sports fc"};
+const expand=q=>q.split(" ").map(w=>ABBR[w]||w).join(" ");
 function suggest(){
-  const raw=sIn.value.trim(), q=norm(raw);
+  const raw=sIn.value.trim(), q=expand(norm(raw));
   if(!q){
     const trend=[...GAMES].filter(g=>!g.soon).sort((a,b)=>RK(b)-RK(a)).slice(0,5);
     sItems=trend;
     sBox.innerHTML=`<div class="sugg-h"><span class="eyebrow">Tendencias</span></div>${trend.map((g,i)=>sRow(g,"",i)).join("")}
+      <div class="sugg-h"><span class="eyebrow">Secciones</span></div><div class="sugg-chips">${PCATS.map(([k,t])=>`<a class="chip" href="#${k}">${t}</a>`).join("")}</div>
       <div class="sugg-h"><span class="eyebrow">Géneros</span></div><div class="sugg-chips">${GENRE_ORDER.slice(0,9).map(gn=>`<a class="chip" href="#juegos-${slug(gn)}">${gn}</a>`).join("")}</div>`;
   } else {
     const gens=GENRE_ORDER.filter(gn=>norm(gn).startsWith(q));
+    const pq=q.replace(/\bpavos?\b/,"v bucks").replace(/\bpsn\b/,"playstation").replace(/\bplay\b/,"playstation");
+    const wantMy=/myst|sorpresa|aleator|random|box/.test(q);
+    const pr=PRODS.filter(p=>p.cat!=="mystery"||wantMy).map(p=>{const t=norm(p.n+" "+BR(p.brand).n+" "+(PD.cats[p.cat]||""));return {p,s:pq.split(" ").every(w=>t.includes(w))?(t.startsWith(pq)?2:1):0}}).filter(x=>x.s).sort((a,b)=>b.s-a.s||a.p.p-b.p.p).slice(0,4).map(x=>x.p);
+    const cats=PCATS.filter(([k,t])=>norm(t).includes(q)||(k==="monedas"&&/pavo|bucks|robux|points|moneda/.test(q))||(k==="tarjetas"&&/tarjeta|gift|saldo|psn|eshop/.test(q))||(k==="suscripciones"&&/pass|plus|online|suscrip/.test(q))||(k==="mystery"&&/myst|sorpresa|aleator/.test(q)));
     sItems=GAMES.map(g=>({g,s:score(g,q)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s||RK(b.g)-RK(a.g)).slice(0,6).map(x=>x.g);
-    sBox.innerHTML=(gens.length?`<div class="sugg-chips" style="padding-top:12px">${gens.map(gn=>`<a class="chip" href="#juegos-${slug(gn)}">Género: ${gn}</a>`).join("")}</div>`:"")+
-      (sItems.length?`<div class="sugg-h"><span class="eyebrow">Juegos</span><span class="eyebrow">Mejor precio</span></div>${sItems.map((g,i)=>sRow(g,q,i)).join("")}`:`<div class="sugg-empty">No encontramos "${esc(raw)}". Revisa cómo está escrito o prueba con otra palabra.</div>`)+
+    sBox.innerHTML=(gens.length||cats.length?`<div class="sugg-chips" style="padding-top:12px">${cats.map(([k,t])=>`<a class="chip" href="#${k}">${t}</a>`).join("")}${gens.map(gn=>`<a class="chip" href="#juegos-${slug(gn)}">Género: ${gn}</a>`).join("")}</div>`:"")+
+      (sItems.length?`<div class="sugg-h"><span class="eyebrow">Juegos</span><span class="eyebrow">Mejor precio</span></div>${sItems.map((g,i)=>sRow(g,q,i)).join("")}`:pr.length?"":`<div class="sugg-empty">No encontramos "${esc(raw)}". Revisa cómo está escrito o prueba con otra palabra.</div>`)+
+      (pr.length?`<div class="sugg-h"><span class="eyebrow">Tarjetas y códigos</span><span class="eyebrow">Mejor precio</span></div>${pr.map(p=>`<div class="sugg-item" role="option" data-sp="${p.id}"><div class="mini-card" style="background:none">${gcard(p)}</div><div style="min-width:0"><div class="sugg-name">${esc(p.n)}</div><div class="sugg-meta">${esc(PD.cats[p.cat]||"")}</div></div><div class="sugg-price num">${eur(p.p)}<div>${store(p.o[0].s)}</div></div></div>`).join("")}`:"")+
       `<button class="sugg-all" data-all>Ver todos los resultados de "${esc(raw)}" →</button>`;
   }
   sIdx=-1; sBox.hidden=false;
   sBox.querySelectorAll("[data-sg]").forEach(r=>r.onmousedown=e=>{e.preventDefault();go("#juego-"+r.dataset.sg)});
+  sBox.querySelectorAll("[data-sp]").forEach(r=>r.onmousedown=e=>{e.preventDefault();go("#producto-"+r.dataset.sp)});
   sBox.querySelectorAll("a.chip").forEach(a=>a.onmousedown=e=>{e.preventDefault();go(a.getAttribute("href"))});
   const all=sBox.querySelector("[data-all]");if(all)all.onmousedown=e=>{e.preventDefault();go("#buscar-"+encodeURIComponent(raw))};
 }
@@ -965,7 +1407,7 @@ sIn.addEventListener("blur",()=>setTimeout(()=>sBox.hidden=true,120));
 sIn.addEventListener("keydown",e=>{
   const rows=[...sBox.querySelectorAll(".sugg-item")];
   if(e.key==="ArrowDown"||e.key==="ArrowUp"){e.preventDefault();sIdx=(sIdx+(e.key==="ArrowDown"?1:-1)+rows.length)%rows.length;rows.forEach((r,i)=>r.classList.toggle("on",i===sIdx));rows[sIdx]&&rows[sIdx].scrollIntoView({block:"nearest"})}
-  if(e.key==="Enter"){e.preventDefault();if(sIdx>=0&&rows[sIdx])go("#juego-"+rows[sIdx].dataset.sg);else if(sIn.value.trim())go("#buscar-"+encodeURIComponent(sIn.value.trim()))}
+  if(e.key==="Enter"){e.preventDefault();if(sIdx>=0&&rows[sIdx])go(rows[sIdx].dataset.sp?"#producto-"+rows[sIdx].dataset.sp:"#juego-"+rows[sIdx].dataset.sg);else if(sIn.value.trim())go("#buscar-"+encodeURIComponent(sIn.value.trim()))}
   if(e.key==="Escape"){sBox.hidden=true;sIn.blur()}});
 document.addEventListener("keydown",e=>{if(e.key==="/"&&!/input|textarea|select/i.test(document.activeElement.tagName)){e.preventDefault();sIn.focus()}});
 
@@ -978,8 +1420,8 @@ document.addEventListener("click",e=>{if(!mega.hidden&&!mega.contains(e.target))
 /* global delegation */
 document.addEventListener("click",e=>{
   const w=e.target.closest("[data-wish]");
-  if(w){e.preventDefault();e.stopPropagation();const id=+w.dataset.wish;
-    if(S.wish.has(id)){S.wish.delete(id);toast("Quitado de tu lista")}else{S.wish.add(id);toast(S.user?"Añadido a tu lista · te avisaremos si baja":"Añadido a tu lista de deseos")}
+  if(w){e.preventDefault();e.stopPropagation();const id=isNaN(+w.dataset.wish)?w.dataset.wish:+w.dataset.wish;
+    if(S.wish.has(id)){S.wish.delete(id);toast("Quitado de tu lista");syncFav(id,false)}else{S.wish.add(id);syncFav(id,true);toast(S.user?"Añadido · te avisaremos si baja o sale":"Añadido a tu lista · entra con Google para recibir avisos")}
     saveWish();
     document.querySelectorAll(`.heart[data-wish="${id}"]`).forEach(h=>{const on=S.wish.has(id);h.classList.toggle("on",on);h.innerHTML=on?ICON.heart:ICON.heartO});
     if(G&&G.id===id&&$("#buy"))renderBuy();
@@ -995,7 +1437,11 @@ function route(){
   const h=decodeURIComponent(location.hash.slice(1));
   clearInterval(heroT); mega.hidden=true;
   document.querySelectorAll(".nav [data-nav]").forEach(a=>a.classList.toggle("on",h.startsWith(a.dataset.nav)&&a.dataset.nav!==""||(!h&&a.dataset.nav==="")));
-  if(h.startsWith("juego-")) viewGame(+h.slice(6));
+  document.querySelectorAll(".tabbar [data-tab-nav]").forEach(a=>{const k=a.dataset.tabNav;a.classList.toggle("on",k?(h===k||(k==="juegos"&&(h.startsWith("juego")||PF_BY_SLUG[h]))||(k==="tarjetas"&&/^(tarjetas|monedas|suscripciones|mystery|marca-|producto-)/.test(h))):!h)});
+  if(h.startsWith("producto-")) viewProduct(h.slice(9));
+  else if(h.startsWith("marca-")) {const b=h.slice(6);const p=PRODS.find(x=>x.brand===b);viewProducts(p?p.cat:"tarjetas",b)}
+  else if(["tarjetas","monedas","suscripciones","mystery"].includes(h)) viewProducts(h);
+  else if(h.startsWith("juego-")) viewGame(+h.slice(6));
   else if(h.startsWith("juegos-")) viewCatalog("all",h.slice(7));
   else if(h==="juegos") viewCatalog("all");
   else if(h==="ofertas"||h==="novedades"||h==="proximamente"||h==="gratis") viewCatalog(h);
@@ -1005,11 +1451,17 @@ function route(){
   else if(LEGAL[h]) viewLegal(h);
   else viewHome();
   window.scrollTo(0,0);
+  const mb=document.querySelector(".mbuy");document.body.classList.toggle("has-mbuy",!!mb);
 }
 window.addEventListener("hashchange",route);
-$("#updTxt").textContent=`Precios del ${fmtD(UPD)}`;
+
 if(!D.demo)$("#demoBar").hidden=true;
 renderUser(); updWish(); route();
+/* resto del catálogo de Kinguin y Loaded (site/tienda2.json): se carga cuando la web ya se ve */
+setTimeout(()=>getJ("tienda2.json").then(T=>{
+  T.games.forEach(g=>{CV[g.id]=g.cv;g.o.forEach(o=>{o.was=o.p;o.exp=null;o.since=null});const x=Object.assign({ab:g.sd||"",feats:[],langs:[],req:"",reqr:"",vid:0,hero:false,mc:null,ach:0,dlc:0,base:0,g:[],sd:"",dev:[],pub:[],ns:true,sh:1,rec:0,free:false,soon:false,rel:null,age:0},g);x.o.forEach(o=>{o.pf=o.pf||"pc";o.pv=o.pv||"PC";o.end=null;o.sinceD=null});x.relD=null;x.b=best(x);x.pfs=PF_ORDER.filter(k=>liveOffers(x).some(o=>o.pf===k));x.nw=null;x.hot=false;x.af=true;GAMES.push(x);BYID[x.id]=x});
+  const h=location.hash;if(/^#(buscar-|pc|playstation|xbox|switch|juegos|ofertas)/.test(h)||/^#juego-/.test(h)&&!G)route();
+}).catch(()=>{}),1500);
 })();
 </script>
 <!-- Cloudflare Web Analytics (sin cookies) --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "8e40c011df3545b4a6baae2da6e9e786"}'></script>
