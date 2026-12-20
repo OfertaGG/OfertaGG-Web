@@ -17,8 +17,13 @@ Variables (secrets de GitHub):
 import json, os, re, sys, time, difflib, urllib.request
 import xml.etree.ElementTree as ET
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import productos   # tarjetas regalo, monedas, suscripciones y mystery box
+
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 OUT = os.path.join(ROOT, "feeds", "kinguin.json")
+OUT_PROD = os.path.join(ROOT, "feeds", "kinguin_productos.json")
+OUT_CAT = os.path.join(ROOT, "feeds", "kinguin_catalogo.json")   # juegos que aún no están en la web (update.py los añade)
 NAMES_EN = os.path.join(ROOT, "config", "nombres_en.json")
 FEED = os.environ.get("KINGUIN_FEED_URL") or "https://feeds.kinguin.net/xml/AFF_multicurrency_en_AED.xml"
 REF = (os.environ.get("KINGUIN_REF") or "").strip()
@@ -36,6 +41,9 @@ PLATFORMS = {
     "Nintendo Switch": ("switch", "Switch"),
     "Nintendo": ("switch", "Switch"),
     "Nintendo Switch 2": ("switch", "Switch 2"),
+    # PC sin Steam: se reconocen por el nombre, como las consolas
+    "EA App": ("pc", "EA App"), "Epic Games": ("pc", "Epic Games"), "GOG.com": ("pc", "GOG"), "Ubisoft": ("pc", "Ubisoft Connect"),
+    "Rockstar Games": ("pc", "Rockstar"), "Battle.net": ("pc", "Battle.net"), "MS Store (PC)": ("pc", "Microsoft Store"),
 }
 MAX_VS_STEAM = {"pc": 1.3, "xbox": 1.6, "ps": 1.6, "switch": 1.6}   # precios absurdos fuera
 
@@ -46,7 +54,8 @@ EDITION = re.compile(r"\b((?:digital |super |special |next level |vault |revolut
 REGION_TOKENS = (r"(?:EU/NA|EU|EMEA|NA|US|UK|CA|AU|NZ|DE|FR|IT|ES|PL|UA|TR|CN|JP|IN|KR|HK|BR|MX|AR|CO|CL|PE|ZA|SA|AE|"
                  r"ASIA(?:/Oceania)?|SEA(?:/Oceania)?|LATAM(?:/RU/CIS)?|Latin America|South America|North America|"
                  r"European Union|RU/CIS|TR/RU/CIS/LATAM|CIS|RoW|ROW|MEA|Global|WW)")
-CUT_PLATFORM = re.compile(r"\s(?:PC\s+)?(?:Steam|XBOX|Xbox|PS4|PS5|PSN|PlayStation|Nintendo|Switch|Windows 10)\b.*$")
+CUT_PLATFORM = re.compile(r"\s(?:PC\s+)?(?:Steam|XBOX|Xbox|PS4|PS5|PSN|PlayStation|Nintendo|Switch|Windows 10|EA App|Origin|Epic Games|GOG(?:\.com)?|"
+                          r"Ubisoft(?: Connect)?|Uplay|Rockstar(?: Games)?|Battle\.net|Microsoft Store|MS Store)\b.*$")
 BAD_WORDS = re.compile(r"Account|Access|Gift|Altergift|VPN|Bundle|Pack\b|\bDLC\b(?!.*Pre-Order)|Season Pass|Upgrade|Currency|Points|"
                        r"Coins|Credits|Subscription|Membership|Mystery|Random", re.I)
 
@@ -105,6 +114,17 @@ def build_aliases(ids, names_en, cfg):
             y = years.get(a)
             if y and y not in n.split():
                 al[a].add(f"{n} {y}")
+    # sin la edición: "Sekiro: Shadows Die Twice - GOTY Edition" también es "Sekiro Shadows Die Twice" (así se venden en consola)
+    plain = {}
+    for a in ids:
+        if a in names_en:
+            core, ed = split_title(names_en[a])
+            # solo ediciones que contienen el juego base (no "Definitive"/"Remastered", que a veces son otro juego)
+            if re.search(r"goty|game of the year|complete|deluxe|gold|ultimate|legendary|collector|premium", ed, re.I):
+                plain.setdefault(norm(core), []).append(a)
+    for n, lst in plain.items():
+        if len(lst) == 1 and n and n not in bases:
+            al[lst[0]].add(n)
     for b, lst in bases.items():
         if len(lst) == 1 and b and "remake" not in b.split():
             al[lst[0]].add(b + " remake")
@@ -183,7 +203,12 @@ def nums(s):
 
 
 def close(c, n):
-    return c == n or (nums(c) == nums(n) and difflib.SequenceMatcher(None, c, n).ratio() >= 0.92)
+    if c == n:
+        return True
+    diff = set(c.split()) ^ set(n.split())
+    if any(re.search(r"\d", t) for t in diff):      # "Operator" no es "Operator8", "Dark Souls II" no es "III"
+        return False
+    return nums(c) == nums(n) and difflib.SequenceMatcher(None, c, n).ratio() >= 0.92
 
 
 def same_game(core, names):
@@ -191,6 +216,29 @@ def same_game(core, names):
     o algo con otro nombre. El año se ignora ('Resident Evil 4 (2023)' = 'Resident Evil 4')."""
     c = norm(core)
     return any(close(c, n) or close(no_years(c), no_years(n)) for n in names)
+
+
+def with_ref(link):
+    return link + ("&" if "?" in link else "?") + "ref=" + REF if REF else link
+
+
+def read_product(el):
+    """Tarjetas regalo, monedas, suscripciones y mystery box (ver productos.py)."""
+    pt = el.findtext(G + "product_type") or ""
+    if pt not in ("PREPAID", "SUBSCRIPTION", "RANDOM_KEY"):
+        return None
+    if (el.findtext(G + "availability") or "") != "in stock":
+        return None
+    eur = next((pd for pd in el.iter("price_details") if pd.findtext("currency") == "EUR"), None)
+    if eur is None:
+        return None
+    try:
+        price = float(eur.findtext("price"))
+    except (TypeError, ValueError):
+        return None
+    link = (eur.findtext("link") or "").strip()
+    return productos.classify(el.findtext("title"), pt, el.findtext(G + "platform"), el.findtext(G + "region"), price,
+                              with_ref(link) if link else "", (el.findtext(G + "image_link") or "").strip(), "kinguin")
 
 
 def read_item(el):
@@ -240,18 +288,27 @@ def main():
 
     src = sys.argv[1] if len(sys.argv) > 1 else None   # para probar con un archivo local
     stream = open(src, "rb") if src else urllib.request.urlopen(urllib.request.Request(FEED, headers=UA), timeout=120)
-    pc_items, console_items, n = [], [], 0
+    pc_items, console_items, cat_items, prod_rows, n = [], [], [], [], 0
     for _, el in ET.iterparse(stream, events=("end",)):
         if el.tag != "item":
             continue
         n += 1
         it = read_item(el)
+        pr = None if it else read_product(el)
         el.clear()
+        if pr:
+            prod_rows.append(pr)
         if not it:
             continue
-        if it["pf"] == "pc":
-            if it["sid"] in idset and "CD Key" in it["title"]:
+        if it["pf"] == "pc" and it["pv"] == "PC":      # clave de Steam
+            if "CD Key" not in it["title"]:
+                continue
+            if it["sid"] in idset:
                 pc_items.append(it)
+            else:
+                # muchas claves de Steam de Kinguin no traen el número de Steam (o traen el de otra versión):
+                # se reconocen por el nombre, como las de consola; si no es ningún juego de la lista, va al catálogo
+                console_items.append(it)
         else:
             console_items.append(it)
     if n < 1000:
@@ -275,12 +332,14 @@ def main():
             offers.append((it["sid"], it))
     for it in console_items:
         a = it["sid"] if it["sid"] in idset else by_name.get(norm(it["core"]))
-        if a is None:
+        if a is None and not (it["pf"] == "pc" and it["pv"] == "PC"):   # claves de Steam sin número: solo nombre exacto
             c = norm(it["core"])
             hit = [h for h in difflib.get_close_matches(c, by_name.keys(), n=3, cutoff=0.92) if close(c, h)]
             a = by_name[hit[0]] if hit else None
         if a is not None:
             offers.append((a, it))
+        else:
+            cat_items.append(it)
 
     best, imgs = {}, {}
     for a, it in offers:
@@ -291,14 +350,20 @@ def main():
             continue
         k = (a, it["pf"], it["pv"], it["edition"], it["region"])
         if k not in best or it["price"] < best[k]["price"]:
-            link = it["link"]
-            url = link + ("&" if "?" in link else "?") + "ref=" + REF if REF else link
+            url = with_ref(it["link"])
             best[k] = dict(appid=a, store="kinguin", platform=it["pf"], version=it["pv"], edition=it["edition"],
                            region=it["region"], price=it["price"], was=it["price"], ends="", url=url)
     rows = sorted(best.values(), key=lambda o: (o["appid"], o["platform"], o["version"], o["edition"], o["region"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump({str(k): v for k, v in imgs.items()}, open(os.path.join(ROOT, "config", "portadas.json"), "w", encoding="utf-8"), indent=0)
     json.dump(rows, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(prod_rows, open(OUT_PROD, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    cat_rows = [dict(name=it["core"], store="kinguin", platform=it["pf"], version=it["pv"], edition=it["edition"], region=it["region"],
+                     price=it["price"], url=with_ref(it["link"]), img=it["img"], sid=it["sid"])
+                for it in cat_items if it["region"] in ("Europa", "Global") and it["core"]]
+    json.dump(cat_rows, open(OUT_CAT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    log(f"Kinguin: {len(cat_rows)} ofertas de juegos que aún no están en la web (catálogo de tiendas)")
+    log(f"Kinguin: {len(prod_rows)} ofertas de tarjetas, monedas, suscripciones y mystery box")
     per = {}
     for o in rows:
         per[o["platform"]] = per.get(o["platform"], 0) + 1

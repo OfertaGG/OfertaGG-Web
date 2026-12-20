@@ -98,7 +98,19 @@ def vale(appid, origen, rango):
     return name if rec >= MIN_RESENAS or (nuevo and rec >= MIN_RESENAS_NUEVO) else None
 
 
+LIMITE_ARCHIVOS = 17500   # Cloudflare publica como mucho 20.000 archivos: dejamos margen
+
+
+def archivos_web():
+    site = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "site")
+    return sum(len(fs) for _, _, fs in os.walk(site))
+
+
 def main():
+    n = archivos_web()
+    if n > LIMITE_ARCHIVOS:
+        log(f"La web ya tiene {n} archivos (límite de Cloudflare: 20.000). Hoy no añado juegos.")
+        return
     cfg = json.load(open(CFG, encoding="utf-8"))
     tengo = set(cfg["juegos"])
     hoy = datetime.date.today()

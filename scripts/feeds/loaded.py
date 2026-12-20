@@ -20,22 +20,33 @@ import base64, csv, json, os, re, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kinguin import ROOT, EDITION, norm, close, clean_parens, build_aliases, english_names, log   # mismas reglas que Kinguin
+import productos   # tarjetas regalo, monedas, suscripciones y mystery box
 
 OUT = os.path.join(ROOT, "feeds", "loaded.json")
+OUT_PROD = os.path.join(ROOT, "feeds", "loaded_productos.json")
+OUT_CAT = os.path.join(ROOT, "feeds", "loaded_catalogo.json")   # juegos que aún no están en la web (update.py los añade)
 SID = (os.environ.get("IMPACT_SID") or "").strip()
 TOKEN = (os.environ.get("IMPACT_TOKEN") or "").strip()
-CATALOG = (os.environ.get("LOADED_CATALOG") or "12138").strip()
+CATALOG = (os.environ.get("LOADED_CATALOG") or "12138,12163").strip()   # EUR inglés + EUR español (mismos productos; el español trae descripciones en español)
 MAX_VS_STEAM = {"pc": 1.3, "xbox": 1.6, "ps": 1.6, "switch": 1.6}
 
 BAD = re.compile(r"\bDLC\b|Soundtrack|Season Pass|Expansion|Upgrade|Pack\b|Bundle|Currency|Points|Coins|Credits|"
                  r"Gift Card|Wallet|Subscription|Membership|Artbook|Costume|Skin\b|Pre-?Purchase Bonus", re.I)
+ES_WORDS = re.compile(r"\b(?:el|los|las|del|una|para|juego|con|mundo)\b", re.I)   # descripción en español (catálogo 12163)
 SUFFIX = re.compile(r"\s+(PC|Mac|Steam|Xbox.*|PS4.*|PS5.*|PlayStation.*|Switch.*|Nintendo.*)$", re.I)
+
+
+LAUNCHERS = {"ea app": "EA App", "origin": "EA App", "epic games launcher": "Epic Games", "epic games": "Epic Games", "gog": "GOG",
+             "gog.com": "GOG", "ubisoft connect": "Ubisoft Connect", "uplay": "Ubisoft Connect", "rockstar games launcher": "Rockstar",
+             "battle.net": "Battle.net", "microsoft store": "Microsoft Store"}
 
 
 def platform_of(p):
     p = (p or "").lower()
     if p == "steam":
         return "pc", "PC"
+    if p in LAUNCHERS:                       # juegos de PC que no son de Steam (EA, Epic, GOG, Ubisoft...)
+        return "pc", LAUNCHERS[p]
     if "xbox" in p:
         if "one" in p and "series" in p:
             return "xbox", "Xbox One / Series X|S"
@@ -92,7 +103,14 @@ def items_from_api():
         log("AVISO: faltan IMPACT_SID / IMPACT_TOKEN -> no actualizo Loaded")
         sys.exit(0)
     auth = base64.b64encode(f"{SID}:{TOKEN}".encode()).decode()
-    url = f"https://api.impact.com/Mediapartners/{SID}/Catalogs/{CATALOG}/Items?PageSize=1000"
+    # varios catálogos de Loaded en euros (separados por comas): se juntan y se queda la oferta más barata
+    for n, cat in enumerate(c.strip() for c in CATALOG.split(",") if c.strip()):
+        log(f"Loaded: catálogo {cat}")
+        yield from catalog_items(auth, cat, primero=(n == 0))
+
+
+def catalog_items(auth, cat, primero):
+    url = f"https://api.impact.com/Mediapartners/{SID}/Catalogs/{cat}/Items?PageSize=1000"
     page = 0
     while url:
         page += 1
@@ -107,6 +125,9 @@ def items_from_api():
                 log("  reintento Impact", i + 1, e)
                 time.sleep(5 + i * 10)
         else:
+            if not primero:
+                log(f"  el catálogo {cat} no responde, sigo con los demás")
+                return
             log("Impact no responde; no toco feeds/loaded.json")
             sys.exit(0)
         for it in data.get("Items", []):
@@ -144,13 +165,24 @@ def main():
 
     src = sys.argv[1] if len(sys.argv) > 1 else None
     items = items_from_file(src) if src else items_from_api()
-    best, n = {}, 0
+    best, prod_rows, cat_rows, n = {}, [], [], 0
     for it in items:
         n += 1
         name = get(it, "Name")
-        if not name or BAD.search(name):
+        if not name:
             continue
         if get(it, "StockAvailability", "Stock Availability").lower() not in ("instock", "in stock", ""):
+            continue
+        try:       # ¿es una tarjeta regalo, monedas o una suscripción?
+            pr = productos.classify(name, "", get(it, "Text3"), get(it, "Text1"), float(get(it, "CurrentPrice", "Current Price") or 0),
+                                    get(it, "Url"), get(it, "ImageUrl", "Image Url"), "loaded")
+        except ValueError:
+            pr = None
+        if pr:
+            if (get(it, "Currency") or "EUR").upper() == "EUR":
+                prod_rows.append(pr)
+            continue
+        if BAD.search(name):
             continue
         pf, pv = platform_of(get(it, "Text3"))
         if not pf:
@@ -172,6 +204,12 @@ def main():
             hits = [h for h in by_name if close(c, h)]
             a = by_name[hits[0]] if hits else None
         if a is None:
+            rg = region_of(get(it, "Text1"))
+            if rg in ("Europa", "Global") and core:
+                desc = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", get(it, "Description") or "")).strip()
+                cat_rows.append(dict(name=core, store="loaded", platform=pf, version=pv, edition=edition, region=rg,
+                                     price=price, url=url, img=get(it, "ImageUrl", "Image Url"),
+                                     desc=desc[:420] if ES_WORDS.search(desc) else ""))
             continue
         base = steam_base.get(a)
         if base and edition == "Standard" and price > base * MAX_VS_STEAM[pf]:
@@ -187,6 +225,10 @@ def main():
     rows = sorted(best.values(), key=lambda o: (o["appid"], o["platform"], o["version"], o["edition"], o["region"]))
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     json.dump(rows, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(prod_rows, open(OUT_PROD, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    json.dump(cat_rows, open(OUT_CAT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    log(f"Loaded: {len(cat_rows)} ofertas de juegos que aún no están en la web (catálogo de tiendas)")
+    log(f"Loaded: {len(prod_rows)} ofertas de tarjetas, monedas y suscripciones")
     per = {}
     for o in rows:
         per[o["platform"]] = per.get(o["platform"], 0) + 1
