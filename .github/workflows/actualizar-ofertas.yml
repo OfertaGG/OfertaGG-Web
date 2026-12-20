@@ -1,4 +1,5 @@
 # Robot de OfertaGG: se ejecuta solo en GitHub, gratis.
+#  - Juegos, tarjetas regalo, pavos y monedas, suscripciones y mystery box: todo se actualiza solo.
 #  - Cada día a las 5:00 (hora de España): revisión completa de todos los juegos y precios
 #    (Steam, Kinguin, Loaded...). Cloudflare publica gratis, así que ya no hay que ahorrar.
 #  - Cada día a las 17:00: repaso rápido de los precios de las tiendas (las ofertas cambian durante el día).
@@ -48,11 +49,11 @@ jobs:
         if: steps.modo.outputs.modo == 'completo' && hashFiles('feeds/demo.json') != ''
         run: python scripts/demo_feeds.py --novedades
 
-      # Juegos nuevos: los más vendidos, novedades y próximos lanzamientos de Steam (máx. 25 al día)
+      # Juegos nuevos: los más vendidos, novedades y próximos lanzamientos de Steam (máx. 40 al día)
       - name: Descubrir juegos nuevos
         if: steps.modo.outputs.modo == 'completo'
         continue-on-error: true
-        run: python scripts/descubrir.py
+        run: python scripts/descubrir.py 40
 
       # Feeds reales de los afiliados (si uno falla, la web se actualiza igual con los demás)
       - name: Feed de Kinguin
@@ -81,6 +82,13 @@ jobs:
       - name: Páginas SEO
         continue-on-error: true   # si fallara, los precios se guardan igual
         run: python scripts/seo_pages.py
+
+      # Revisa que todos los enlaces de compra lleven tu ID de afiliado (avisos en amarillo si algo falla)
+      - name: Revisar enlaces de afiliado
+        continue-on-error: true
+        run: python scripts/revisar_enlaces.py
+        env:
+          KINGUIN_REF: ${{ secrets.KINGUIN_REF }}
 
       - name: Guardar cambios
         run: |
