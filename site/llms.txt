@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch), tarjetas regalo (PSN, Xbox, Nintendo eShop, Steam), pavos de Fortnite y otras monedas, y suscripciones (Game Pass, PS Plus). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 21 de diciembre de 2026. 5081 juegos y 300 tarjetas regalo, monedas, suscripciones y mystery box.
+Precios comprobados el 21 de diciembre de 2026. 5084 juegos y 298 tarjetas regalo, monedas, suscripciones y mystery box.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -50,6 +50,31 @@ Precios comprobados el 21 de diciembre de 2026. 5081 juegos y 300 tarjetas regal
 - [World of Warcraft · tiempo de juego baratos · precios de hoy](https://ofertagg.com/suscripciones/world-of-warcraft-tiempo-de-juego/)
 - [Game Pass, PS Plus y Switch Online baratos](https://ofertagg.com/suscripciones/)
 - [Mystery box: claves de Steam aleatorias](https://ofertagg.com/mystery-box/)
+- [Juegos de Leon Kennedy (Resident Evil) y su precio más barato](https://ofertagg.com/leon/)
+- [Juegos de Grace Ashcroft (Resident Evil) y su precio más barato](https://ofertagg.com/grace/)
+- [Juegos de Jill Valentine (Resident Evil) y su precio más barato](https://ofertagg.com/jill/)
+- [Juegos de Ada Wong (Resident Evil) y su precio más barato](https://ofertagg.com/ada/)
+- [Juegos de Claire Redfield (Resident Evil) y su precio más barato](https://ofertagg.com/claire/)
+- [Juegos de Lady Dimitrescu (Resident Evil) y su precio más barato](https://ofertagg.com/dimitrescu/)
+- [Juegos de Mia Winters (Resident Evil) y su precio más barato](https://ofertagg.com/mia/)
+- [Juegos de Albert Wesker (Resident Evil) y su precio más barato](https://ofertagg.com/wesker/)
+- [Juegos de Cammy (Street Fighter) y su precio más barato](https://ofertagg.com/cammy/)
+- [Juegos de Chun-Li (Street Fighter) y su precio más barato](https://ofertagg.com/chunli/)
+- [Juegos de Juri (Street Fighter) y su precio más barato](https://ofertagg.com/juri/)
+- [Juegos de Nina Williams (Tekken) y su precio más barato](https://ofertagg.com/nina/)
+- [Juegos de Eve (Stellar Blade) y su precio más barato](https://ofertagg.com/eve/)
+- [Juegos de Aloy (Horizon) y su precio más barato](https://ofertagg.com/aloy/)
+- [Juegos de Mai Shiranui (Fatal Fury) y su precio más barato](https://ofertagg.com/mai/)
+- [Juegos de Shermie (The King of Fighters) y su precio más barato](https://ofertagg.com/shermie/)
+- [Juegos de Leona Heidern (The King of Fighters) y su precio más barato](https://ofertagg.com/leona/)
+- [Juegos de Baiken (Guilty Gear) y su precio más barato](https://ofertagg.com/baiken/)
+- [Juegos de Mileena (Mortal Kombat) y su precio más barato](https://ofertagg.com/mileena/)
+- [Juegos de Tifa Lockhart (Final Fantasy VII) y su precio más barato](https://ofertagg.com/tifa/)
+- [Juegos de 2B (NieR) y su precio más barato](https://ofertagg.com/2b/)
+- [Juegos de Bayonetta (Bayonetta) y su precio más barato](https://ofertagg.com/bayonetta/)
+- [Juegos de Lara Croft (Tomb Raider) y su precio más barato](https://ofertagg.com/lara/)
+- [Juegos de Lucía Caminos (GTA VI) y su precio más barato](https://ofertagg.com/lucia/)
+- [Los juegos de nuestros vídeos, al mejor precio](https://ofertagg.com/videos/)
 
 ## Juegos populares (precio más barato de la clave de Steam)
 - [Terraria](https://ofertagg.com/juego/terraria/): desde 4,87 € en Steam
@@ -57,9 +82,9 @@ Precios comprobados el 21 de diciembre de 2026. 5081 juegos y 300 tarjetas regal
 - [Garry's Mod](https://ofertagg.com/juego/garry-s-mod/): desde 4,99 € en Steam
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
 - [Stardew Valley](https://ofertagg.com/juego/stardew-valley/): desde 8,39 € en Steam
-- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 12,20 € en Kinguin
-- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 33,52 € en Kinguin
-- [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 12,99 € en Kinguin
+- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 12,63 € en Kinguin
+- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 33,47 € en Kinguin
+- [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 13,21 € en Kinguin
 - [HELLDIVERS™ 2](https://ofertagg.com/juego/helldiverstm-2/): desde 21,59 € en Loaded
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 29,99 € en Loaded
 - [Left 4 Dead 2](https://ofertagg.com/juego/left-4-dead-2/): desde 1,93 € en Steam
@@ -67,17 +92,17 @@ Precios comprobados el 21 de diciembre de 2026. 5081 juegos y 300 tarjetas regal
 - [Baldur's Gate 3](https://ofertagg.com/juego/baldur-s-gate-3/): desde 38,99 € en Steam
 - [Dead by Daylight](https://ofertagg.com/juego/dead-by-daylight/): desde 6,65 € en Kinguin
 - [Phasmophobia](https://ofertagg.com/juego/phasmophobia/): desde 13,29 € en Steam
-- [Among Us](https://ofertagg.com/juego/among-us/): desde 2,39 € en Loaded
+- [Among Us](https://ofertagg.com/juego/among-us/): desde 2,36 € en Kinguin
 - [Geometry Dash](https://ofertagg.com/juego/geometry-dash/): desde 2,49 € en Steam
 - [ARK: Survival Evolved](https://ofertagg.com/juego/ark-survival-evolved/): desde 9,76 € en Steam
 - [The Forest](https://ofertagg.com/juego/the-forest/): desde 3,19 € en Steam
-- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 7,31 € en Kinguin
-- [Valheim](https://ofertagg.com/juego/valheim/): desde 17,65 € en Kinguin
+- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 7,39 € en Steam
+- [Valheim](https://ofertagg.com/juego/valheim/): desde 17,99 € en Loaded
 - [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 0,94 € en Steam
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 4,94 € en Steam
-- [Palworld](https://ofertagg.com/juego/palworld/): desde 17,45 € en Kinguin
-- [Lethal Company](https://ofertagg.com/juego/lethal-company/): desde 9,75 € en Steam
+- [Palworld](https://ofertagg.com/juego/palworld/): desde 17,42 € en Kinguin
 - [Hollow Knight: Silksong](https://ofertagg.com/juego/hollow-knight-silksong/): desde 11,99 € en Loaded
+- [Lethal Company](https://ofertagg.com/juego/lethal-company/): desde 9,75 € en Steam
 - [BeamNG.drive](https://ofertagg.com/juego/beamng-drive/): desde 18,00 € en Steam
 - [Portal 2](https://ofertagg.com/juego/portal-2/): desde 1,93 € en Steam
 - [DayZ](https://ofertagg.com/juego/dayz/): desde 21,59 € en Steam
