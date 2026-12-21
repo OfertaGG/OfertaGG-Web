@@ -48,8 +48,7 @@ def main():
     for g in data["games"]:
         for o in g.get("o", []):
             check(g["n"], o["s"], o.get("url"), o.get("p"))
-    tj = os.path.join(SITE, "tienda.json")      # juegos del catálogo de Kinguin y Loaded
-    if os.path.exists(tj):
+    for tj in sorted(glob.glob(os.path.join(SITE, "tienda*.json"))):      # juegos del catálogo de Kinguin y Loaded (dos archivos)
         for g in json.load(open(tj, encoding="utf-8"))["games"]:
             for o in g.get("o", []):
                 check(g["n"], o["s"], o.get("url"), o.get("p"))

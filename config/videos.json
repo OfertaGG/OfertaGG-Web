@@ -1,0 +1,29 @@
+{
+ "_ayuda": "Páginas cortas para los vídeos: ofertagg.com/<url>/ . Para añadir un personaje, copia una línea y cambia los datos. 'juegos' = nombre EXACTO del juego en la web.",
+ "personajes": [
+  {"url": "leon", "n": "Leon Kennedy", "saga": "Resident Evil", "juegos": ["Resident Evil Requiem", "Resident Evil 4", "Resident Evil 2", "Resident Evil 6"]},
+  {"url": "grace", "n": "Grace Ashcroft", "saga": "Resident Evil", "juegos": ["Resident Evil Requiem"]},
+  {"url": "jill", "n": "Jill Valentine", "saga": "Resident Evil", "juegos": ["Resident Evil 3", "Resident Evil", "Resident Evil 5", "Resident Evil Revelations"]},
+  {"url": "ada", "n": "Ada Wong", "saga": "Resident Evil", "juegos": ["Resident Evil 2", "Resident Evil 4", "Resident Evil 6"]},
+  {"url": "claire", "n": "Claire Redfield", "saga": "Resident Evil", "juegos": ["Resident Evil 2", "Resident Evil Revelations 2"]},
+  {"url": "dimitrescu", "n": "Lady Dimitrescu", "saga": "Resident Evil", "juegos": ["Resident Evil Village"]},
+  {"url": "mia", "n": "Mia Winters", "saga": "Resident Evil", "juegos": ["Resident Evil 7 Biohazard", "Resident Evil Village"]},
+  {"url": "wesker", "n": "Albert Wesker", "saga": "Resident Evil", "juegos": ["Resident Evil", "Resident Evil 5", "Resident Evil 0"]},
+  {"url": "cammy", "n": "Cammy", "saga": "Street Fighter", "juegos": ["Street Fighter™ 6", "Street Fighter V", "Street Fighter 30th Anniversary Collection"]},
+  {"url": "chunli", "n": "Chun-Li", "saga": "Street Fighter", "juegos": ["Street Fighter™ 6", "Street Fighter V", "Street Fighter 30th Anniversary Collection"]},
+  {"url": "juri", "n": "Juri", "saga": "Street Fighter", "juegos": ["Street Fighter™ 6", "Street Fighter V"]},
+  {"url": "nina", "n": "Nina Williams", "saga": "Tekken", "juegos": ["TEKKEN 8", "TEKKEN 7"]},
+  {"url": "eve", "n": "Eve", "saga": "Stellar Blade", "juegos": ["Stellar Blade™"]},
+  {"url": "aloy", "n": "Aloy", "saga": "Horizon", "juegos": ["Horizon Zero Dawn™ remasterizado", "Horizon Forbidden West™ Complete Edition"]},
+  {"url": "mai", "n": "Mai Shiranui", "saga": "Fatal Fury", "juegos": ["FATAL FURY: City of the Wolves", "THE KING OF FIGHTERS XV", "The King of Fighters XIV"]},
+  {"url": "shermie", "n": "Shermie", "saga": "The King of Fighters", "juegos": ["THE KING OF FIGHTERS XV"]},
+  {"url": "leona", "n": "Leona Heidern", "saga": "The King of Fighters", "juegos": ["THE KING OF FIGHTERS XV", "The King of Fighters XIV"]},
+  {"url": "baiken", "n": "Baiken", "saga": "Guilty Gear", "juegos": ["GUILTY GEAR -STRIVE-"]},
+  {"url": "mileena", "n": "Mileena", "saga": "Mortal Kombat", "juegos": ["Mortal Kombat 1", "Mortal Kombat X"]},
+  {"url": "tifa", "n": "Tifa Lockhart", "saga": "Final Fantasy VII", "juegos": ["FINAL FANTASY VII REMAKE INTERGRADE", "FINAL FANTASY VII REBIRTH", "Final Fantasy VII"]},
+  {"url": "2b", "n": "2B", "saga": "NieR", "juegos": ["NieR:Automata™"]},
+  {"url": "bayonetta", "n": "Bayonetta", "saga": "Bayonetta", "juegos": ["Bayonetta", "Bayonetta 3"]},
+  {"url": "lara", "n": "Lara Croft", "saga": "Tomb Raider", "juegos": ["Shadow of the Tomb Raider: Definitive Edition", "Rise of the Tomb Raider™", "Tomb Raider Game of the Year", "Tomb Raider I-III Remastered Starring Lara Croft"]},
+  {"url": "lucia", "n": "Lucía Caminos", "saga": "GTA VI", "juegos": ["Grand Theft Auto VI"]}
+ ]
+}

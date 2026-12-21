@@ -343,7 +343,8 @@ def build_catalog(main_games):
     groups = {}
     for r in rows:
         r["name"] = re.sub(r"\s+(EN|ENG|English|Multilanguage|RU|DE|FR|PL)\b.*Language.*$|\s+(EN|ENG) Only$", "", r["name"], flags=re.I).strip(" -:")
-        r["name"] = re.sub(r"\s+(?:[A-Z]{2}|ROW|EMEA)$", "", r["name"]).strip()          # "... CH", "... UK": código de país suelto
+        # "... CH", "... UK": código de país suelto. Solo países: "XV", "II", "VI", "HD" o "VR" son parte del nombre del juego
+        r["name"] = re.sub(r"\s+(?:EU|UK|GB|US|NA|CA|MX|BR|AR|CO|CL|PE|CH|AT|DE|FR|ES|PT|NL|BE|DK|NO|FI|PL|CZ|RO|HU|TR|RU|UA|AE|SA|ZA|EG|NG|JP|KR|CN|HK|TW|SG|MY|AU|NZ|EN|ROW|EMEA)$", "", r["name"]).strip()
         m = re.match(r"^(.+?)\s*[-:–]?\s+((?:(?:Superstar|Deluxe|Ultimate|Gold|Premium|Complete|Definitive|Special|Digital|Legendary|Legend|Champions?|"
                      r"Collector'?s|Anniversary|Enhanced|Launch|Day One|Cross-Gen|Vault|Eclipse|Silver|Platinum|Royal|Super|Season|Year One|"
                      r"Game of the Year|GOTY|Standard|Pro|Plus|Founder'?s|Hero|Elite|Master|Mamba|Kobe|All-Star|Next Level)\s+){1,2}Edition)$", r["name"], re.I)

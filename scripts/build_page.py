@@ -4,7 +4,7 @@ Solo hace falta ejecutarlo si cambias el diseño (no los precios)."""
 import os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 rd=lambda p:open(os.path.join(R,p),encoding="utf-8").read()
-body=rd("src/shell.html").replace("/*CSS*/",rd("src/style.css")).replace("/*APP*/",rd("src/app.js"))
+body=rd("src/shell.html").replace("/*CSS*/",rd("src/style.css")).replace("/*APP*/",rd("src/app.js")).replace("/*CODIGO*/null",rd("config/codigo.json").strip() if os.path.exists(os.path.join(R,"config/codigo.json")) else "null")
 i=body.index('<div class="demo"')
 head=('<!doctype html>\n<html lang="es">\n<head>\n<meta charset="utf-8">\n'
  '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">\n'

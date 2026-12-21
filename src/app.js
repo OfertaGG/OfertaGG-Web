@@ -274,7 +274,7 @@ function renderPBuy(p){
     <div class="offers" role="radiogroup" aria-label="Elige tienda">${p.o.map((o,i)=>`<label class="offer${PSEL===i?" on":""}"><input type="radio" name="ppick" value="${i}" ${PSEL===i?"checked":""}><span class="radio"></span>
       <span class="offer-m">${store(o.s)}<span class="offer-sub"><span>${esc(countryTxt(p,o.c))}</span></span></span>
       <span class="price">${i===0?`<span class="best-badge">Más barato</span>`:""}<span class="now num">${eur(o.p)}</span></span></label>`).join("")}</div>
-    ${(()=>{const o=PSEL!=null?p.o[PSEL]:null;return o?`<a class="btn btn-gold go" href="${esc(o.url)}" target="_blank" rel="sponsored noopener">Ir a comprar en ${STORES[o.s].n} · ${eur(o.p)} ${ICON.ext}</a>`:`<button class="btn btn-gold go" disabled>Elige una tienda para continuar</button>`})()}
+    ${(()=>{const o=PSEL!=null?p.o[PSEL]:null;return o?`<a class="btn btn-gold go" href="${esc(o.url)}" target="_blank" rel="sponsored noopener">Ir a comprar en ${STORES[o.s].n} · ${eur(o.p)} ${ICON.ext}</a>${codeBox(o.s)}`:`<button class="btn btn-gold go" disabled>Elige una tienda para continuar</button>`})()}
     <p class="buy-foot" style="margin:0">Te llevamos a la tienda que elijas; la compra se hace allí. Precios comprobados el ${fmtDL(UPD)}. Pueden cambiar en la tienda.</p>`;
   el.querySelectorAll("[name=ppick]").forEach(r=>r.onchange=()=>{PSEL=+r.value;renderPBuy(p);const go=$("#pbuy .go");go&&go.focus({preventScroll:true})});
 }
@@ -567,11 +567,19 @@ function renderBuy(){
       <span class="offer-m">${store(o.s)}<span class="offer-sub"><span>${o.official?"Tienda oficial":PLATS[o.pf].key} · ${o.pv!=="PC"&&o.pv!==PLATS[o.pf].n?esc(o.pv)+" · ":""}${o.rg}</span>${o.end?`<span class="clock">${ICON.clock}${leftTxt(o.end)} · ${fmtD(o.end)}</span>`:o.official&&off>0?`<span class="clock">Oferta de Steam</span>`:`<span>Precio normal</span>`}</span></span>
       <span class="price">${i===0?`<span class="best-badge">Más barato</span>`:isNew(o)?`<span class="best-badge" style="color:var(--gold)">Nueva</span>`:""}<span class="now num">${eur(o.p)}</span>${off>0?`<span class="was num">${eur(o.was)}</span>`:""}</span></label>`}).join("")||`<div class="empty">No hay ofertas para esta edición y región.</div>`}</div>
     ${SOON_STORES.length?`<div class="soon-box"><span>Muy pronto también compararemos:</span><div>${SOON_STORES.map(k=>`<span class="st-soon">${store(k)}</span>`).join("")}</div></div>`:""}
-    ${(()=>{const o=sel.pick!=null?g.o[sel.pick]:null;return o?`<a class="btn btn-gold go" href="${o.url||STEAM(g.id)}" target="_blank" rel="noopener sponsored">Ir a comprar en ${STORES[o.s].n} · ${eur(o.p)} ${ICON.ext}</a>`:`<button class="btn btn-gold go" disabled>Elige una tienda para continuar</button>`})()}
+    ${(()=>{const o=sel.pick!=null?g.o[sel.pick]:null;return o?`<a class="btn btn-gold go" href="${o.url||STEAM(g.id)}" target="_blank" rel="noopener sponsored">Ir a comprar en ${STORES[o.s].n} · ${eur(o.p)} ${ICON.ext}</a>${codeBox(o.s)}`:`<button class="btn btn-gold go" disabled>Elige una tienda para continuar</button>`})()}
     <p class="buy-foot" style="margin:0">Te llevamos a la tienda que elijas; la compra se hace allí. ${D.demo?'<b style="color:var(--gold)">Demo:</b> por ahora todos los enlaces abren la página del juego en Steam.':""}</p>
     ${wishBtns(g)}`;
   bindBuy();
 }
+/* código de descuento propio (config/codigo.json): solo sale en su tienda y hasta su fecha */
+const COD=/*CODIGO*/null;
+function codeBox(s){
+  if(!COD||COD.tienda!==s||new Date()>new Date(COD.hasta+"T23:59:59"))return "";
+  const d=new Date(COD.hasta+"T12:00:00").toLocaleDateString("es-ES",{day:"numeric",month:"long"});
+  return `<button type="button" class="codebox" data-code="${esc(COD.codigo)}"><span>Código <b>${esc(COD.codigo)}</b> · ${esc(COD.texto)} en ${STORES[s].n}<small>Pégalo antes de pagar · hasta el ${d}</small></span><i>Copiar</i></button>`}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-code]");if(!b)return;
+  navigator.clipboard&&navigator.clipboard.writeText(b.dataset.code).then(()=>{b.querySelector("i").textContent="¡Copiado!"}).catch(()=>{})});
 function wishBtns(g){const on=S.wish.has(g.id);const al=S.alerts[g.id];return `<div class="buy-actions"><button class="btn btn-line${on?" on":""}" data-wish="${g.id}">${on?ICON.heart+"En tu lista":ICON.heartO+"Lista de deseos"}</button><button class="btn btn-line${al?" on":""}" data-act="alert">${ICON.bell}${al?"Aviso: "+al+" €":"Avisar si baja"}</button></div>`}
 function bindBuy(){
   const el=$("#buy");

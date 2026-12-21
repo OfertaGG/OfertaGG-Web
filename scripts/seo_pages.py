@@ -26,6 +26,7 @@ TIENDA = json.load(open(TJ, encoding="utf-8"))["games"] if os.path.exists(TJ) el
 TIENDA = TIENDA[:4000]   # página para Google: todos los de consola y los más vendidos de PC (el resto, solo en el comparador)
 MAIN_IDS = {g["id"] for g in GAMES}
 GAMES = GAMES + TIENDA
+NOIDX = '<meta name="robots" content="noindex,follow">'
 UPDATED = datetime.datetime.fromisoformat(D["updated"].replace("Z", "+00:00"))
 TODAY = datetime.date.today()
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -73,11 +74,12 @@ def card(g):
     return (f'<a class="card" href="{gurl(g)}"><img loading="lazy" src="{esc(himg(g))}" alt="{esc(g["n"])}" width="460" height="215">'
             f'<span class="cn">{esc(g["n"])}</span><span class="cp">{price}</span></a>')
 
-def page(path, title, desc, body, ld=None, img=None):
+NOINDEX = set()
+def page(path, title, desc, body, ld=None, img=None, canon=None):
     lds = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False, separators=(",", ":"))}</script>' for x in (ld or []))
     doc = f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{URL}{path}">
+<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{URL}{canon or path}">{NOIDX if canon else ""}
 <meta property="og:type" content="website"><meta property="og:site_name" content="OfertaGG"><meta property="og:locale" content="es_ES">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{URL}{path}">
 <meta property="og:image" content="{img if img and img.startswith('http') else URL + (img or '/img/logo.png')}"><meta name="twitter:card" content="summary_large_image">
@@ -95,6 +97,7 @@ def page(path, title, desc, body, ld=None, img=None):
     d = os.path.join(SITE, path.strip("/"))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(doc)
+    if canon: NOINDEX.add(path)
     PAGES.append(path); TITLES[path] = title.replace(" | OfertaGG", "")
 
 # Empezar de cero (los juegos nunca se borran, pero si uno cambia de nombre no queda una página vieja)
@@ -314,10 +317,72 @@ body += "".join(f'<a href="{gen_path(x)}">{esc(x)}</a>' for x in sorted(by_genre
 body += "".join(f'<h2 id="l-{k}">{k}</h2><ul class="az">' + "".join(f'<li><a href="{gurl(g)}">{esc(g["n"])}</a></li>' for g in v) + "</ul>" for k, v in az.items())
 page("/juegos/", "Todos los juegos y sus precios | OfertaGG", f"Lista de los {len(GAMES)} juegos que compara OfertaGG, con su precio más barato en PC, Xbox, PlayStation y Switch.", body)
 
+# ---------- páginas para la gente que viene de los vídeos ----------
+# /videos/ (la de la biografía), /yt/ /ig/ /tt/ /x/ /fb/ (la misma, para saber en Cloudflare de qué red llega cada visita)
+# y una corta por personaje: ofertagg.com/leon/ . Se cambian en config/videos.json y config/codigo.json
+def leer(n, defecto):
+    f = os.path.join(R, "config", n)
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else defecto
+COD = leer("codigo.json", {})
+COD_OK = bool(COD.get("codigo")) and TODAY <= datetime.date.fromisoformat(COD.get("hasta", "2000-01-01"))
+def codigo_box():
+    if not COD_OK: return ""
+    h = datetime.date.fromisoformat(COD["hasta"])
+    return (f'<div class="code" data-hasta="{COD["hasta"]}"><div><small>Código para {STORES[COD["tienda"]]}</small><b>{esc(COD["codigo"])}</b><span>{esc(COD["texto"])} · hasta el {h.day} de {MESES[h.month - 1]}</span></div>'
+            f'<button type="button" data-c="{esc(COD["codigo"])}" onclick="navigator.clipboard.writeText(this.dataset.c).then(()=>{{this.textContent=\'¡Copiado!\'}})">Copiar código</button></div>')
+def mejor(g):      # la oferta más barata que se activa en España, en la plataforma que sea (primero PC)
+    return best(g, "pc") or next((best(g, k) for k in PF_ORDER if best(g, k)), None)
+def vcard(g):      # tarjeta con botón directo a la tienda y precio de Steam para comparar
+    o = mejor(g)
+    if not o: return card(g)
+    st = next((x for x in offers(g) if x["s"] == "steam"), None)
+    vs = f'<small class="mut">Hoy en Steam: {eur(st["p"])}</small>' if st and o["s"] != "steam" and st["p"] > o["p"] else ""
+    return (f'<div class="card v"><a href="{gurl(g)}"><img loading="lazy" src="{esc(himg(g))}" alt="{esc(g["n"])}" width="460" height="215"><span class="cn">{esc(g["n"])} <small class="mut">· {PLATS[o.get("pf", "pc")][0]}</small></span></a>'
+            f'<span class="cp"><b class="pr">{eur(o["p"])}</b> {vs}</span><a class="buy" href="{esc(link(g, o))}" target="_blank" rel="nofollow sponsored noopener">Ver en {esc(STORES[o["s"]])}</a><a class="more" href="{gurl(g)}">Comparar todas las tiendas</a></div>')
+POR_NOMBRE = {}
+for g in GAMES: POR_NOMBRE.setdefault(slugify(g["n"]), g)
+OCUPADAS = {p.strip("/").split("/")[0] for p in PAGES} | {"img", "juego", "juegos", "videos", "yt", "ig", "tt", "x", "fb"}
+PERS = []
+for v in leer("videos.json", {}).get("personajes", []):
+    js = [POR_NOMBRE[slugify(n)] for n in v["juegos"] if slugify(n) in POR_NOMBRE]
+    js = [g for g in js if mejor(g)]
+    if not re.fullmatch(r"[a-z0-9-]+", v["url"]) or v["url"] in OCUPADAS:
+        print("  página corta no válida o ya usada:", v["url"]); continue
+    if not js:
+        print("  sin juegos con precio:", v["url"]); continue
+    OCUPADAS.add(v["url"]); PERS.append((v, js))
+for v, js in PERS:
+    lo = min(js, key=lambda g: mejor(g)["p"])
+    h1 = f'Juegos de {v["n"]}'
+    otros = [(w, x) for w, x in PERS if w["saga"] == v["saga"] and w is not v][:8]
+    page(f'/{v["url"]}/', f'{h1} ({v["saga"]}) y su precio más barato | OfertaGG',
+         f'{"El juego" if len(js) == 1 else f"{len(js)} juegos"} de {v["n"]} al mejor precio: desde {eur(mejor(lo)["p"])}. Claves que se activan en España, comparadas el {FECHA}.',
+         f'<nav class="crumbs"><a href="/">Inicio</a> › <a href="/videos/">Los vídeos</a> › {esc(v["n"])}</nav><h1>{esc(h1)}</h1>'
+         f'<p class="lead">¿Vienes del vídeo? {"Este es el juego donde sale" if len(js) == 1 else "Estos son juegos donde sale"} {esc(v["n"])}, con la tienda más barata de hoy.</p>{codigo_box()}'
+         f'<div class="grid">{"".join(vcard(g) for g in js)}</div>'
+         + (f'<h2>Más de {esc(v["saga"])}</h2><p class="chips">' + "".join(f'<a href="/{w["url"]}/">{esc(w["n"])}</a>' for w, _ in otros) + "</p>" if otros else "")
+         + '<p><a class="btn" href="/videos/">Todos los personajes y chollos →</a></p>', None, himg(js[0]))
+# chollos de hoy: claves más baratas que el precio de HOY en Steam (rebajas incluidas), de juegos muy conocidos
+chollos = []
+for g in GAMES:
+    b, st = best(g, "pc"), next((x for x in offers(g) if x["s"] == "steam"), None)
+    if b and st and b["s"] != "steam" and (g.get("rec") or 0) >= 15000 and 1 <= b["p"] <= 25 and st["p"] - b["p"] >= 4:
+        chollos.append(g)
+chollos.sort(key=lambda g: -(g.get("rec") or 0))
+if PERS:
+    cuerpo = ('<h1>¿Vienes de un vídeo? Aquí están los juegos</h1><p class="lead">Elige el personaje o busca tu juego. Te decimos qué tienda lo tiene más barato hoy.</p>'
+              + '<form class="find" action="/" onsubmit="location.href=\'/#buscar-\'+encodeURIComponent(this.q.value);return false"><input name="q" placeholder="Busca un juego: GTA, FC, Elden Ring…" aria-label="Busca un juego" required><button>Buscar</button></form>'
+              + codigo_box()
+              + '<h2>Por personaje</h2><div class="pers">' + "".join(f'<a href="/{v["url"]}/"><img loading="lazy" src="{esc(himg(js[0]))}" alt="" width="460" height="215"><b>{esc(v["n"])}</b><span>desde {eur(min(mejor(g)["p"] for g in js))}</span></a>' for v, js in PERS) + "</div>"
+              + (f'<h2>Más baratos que en Steam hoy</h2><p class="mut small">Comparado con el precio de Steam del {FECHA}, rebajas incluidas.</p><div class="grid">' + "".join(vcard(g) for g in chollos[:12]) + "</div>" if len(chollos) >= 4 else "")
+              + '<h2>Más ofertas</h2><p class="chips"><a href="/juegos-pc-menos-de-5-euros/">Juegos por menos de 5 €</a><a href="/tarjetas-regalo/">Tarjetas regalo</a><a href="/monedas/">Pavos y Robux</a><a href="/juegos-playstation-baratos/">PlayStation</a><a href="/claves-xbox-baratas/">Xbox</a><a href="/juegos-switch-baratos/">Switch</a></p>')
+    for p in ("videos", "yt", "ig", "tt", "x", "fb"):
+        page(f"/{p}/", "Los juegos de nuestros vídeos, al mejor precio | OfertaGG", f"Los juegos que salen en los vídeos de OfertaGG con su precio más barato hoy ({FECHA}).", cuerpo, None, himg(PERS[0][1][0]), canon=None if p == "videos" else "/videos/")
+
 # ---------- CSS, sitemap y llms.txt ----------
 shutil.copyfile(os.path.join(R, "src", "seo.css"), os.path.join(SITE, "seo.css"))
 lastmod = UPDATED.date().isoformat()
-urls = [("/", "1.0")] + [(p, "0.8" if not p.startswith("/juego/") else "0.6") for p in PAGES]
+urls = [("/", "1.0")] + [(p, "0.8" if not p.startswith("/juego/") else "0.6") for p in PAGES if p not in NOINDEX]
 open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "\n".join(f"  <url><loc>{URL}{p}</loc><lastmod>{lastmod}</lastmod><priority>{pr}</priority></url>" for p, pr in urls) + "\n</urlset>\n")
@@ -325,7 +390,7 @@ top = sorted((g for g in GAMES if best(g, "pc")), key=lambda g: -(g.get("rec") o
 open(os.path.join(SITE, "llms.txt"), "w", encoding="utf-8").write(
     f"# OfertaGG\n\n> Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch), tarjetas regalo (PSN, Xbox, Nintendo eShop, Steam), pavos de Fortnite y otras monedas, y suscripciones (Game Pass, PS Plus). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»\n\n"
     f"Precios comprobados el {FECHA}. {len(GAMES)} juegos y {len(PD['items'])} tarjetas regalo, monedas, suscripciones y mystery box.\n\n## Páginas\n- [Todos los juegos]({URL}/juegos/)\n"
-    + "".join(f"- [{TITLES[p]}]({URL}{p})\n" for p in PAGES if not p.startswith("/juego/") and p != "/juegos/")
+    + "".join(f"- [{TITLES[p]}]({URL}{p})\n" for p in PAGES if not p.startswith("/juego/") and p != "/juegos/" and p not in NOINDEX)
     + "\n## Juegos populares (precio más barato de la clave de Steam)\n"
     + "".join(f"- [{g['n']}]({URL}{gurl(g)}): desde {eur(best(g, 'pc')['p'])} en {STORES.get(best(g, 'pc')['s'])}\n" for g in top))
 open(OLD, "w", encoding="utf-8").write("\n".join(p.strip("/") for p in PAGES if not p.startswith("/juego/")))
