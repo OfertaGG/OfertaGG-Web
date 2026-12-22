@@ -106,7 +106,30 @@ def archivos_web():
     return sum(len(fs) for _, _, fs in os.walk(site))
 
 
+def anadir():
+    """config/anadir.json: juegos famosos que añadimos a mano, otros nombres con los que los venden y cambios en los juegos sin Steam.
+    Se junta con config/juegos.json (así nunca se pisa lo que el robot va descubriendo)."""
+    f = os.path.join(ROOT, "config", "anadir.json")
+    if not os.path.exists(f):
+        return
+    a = json.load(open(f, encoding="utf-8"))
+    cfg = json.load(open(CFG, encoding="utf-8"))
+    antes = json.dumps(cfg, sort_keys=True)
+    tengo = set(cfg["juegos"])
+    nuevos = [i for i in dict.fromkeys(a.get("juegos", [])) if i not in tengo]
+    cfg["juegos"] += nuevos
+    for i, nombres in a.get("alias", {}).items():
+        lst = cfg.setdefault("alias", {}).setdefault(i, [])
+        lst += [x for x in nombres if x not in lst]
+    for j in cfg.get("sin_steam", []):
+        j.update(a.get("sin_steam", {}).get(str(j["id"]), {}))
+    if json.dumps(cfg, sort_keys=True) != antes:
+        json.dump(cfg, open(CFG, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    log(f"config/anadir.json: {len(nuevos)} juegos nuevos")
+
+
 def main():
+    anadir()
     n = archivos_web()
     if n > LIMITE_ARCHIVOS:
         log(f"La web ya tiene {n} archivos (límite de Cloudflare: 20.000). Hoy no añado juegos.")

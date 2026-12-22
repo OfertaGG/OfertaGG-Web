@@ -23,9 +23,16 @@ GAMES = D["games"]
 # catálogo de tiendas (todos los juegos de Kinguin y Loaded que no están en la lista principal), ver update.py
 TJ = os.path.join(SITE, "tienda.json")
 TIENDA = json.load(open(TJ, encoding="utf-8"))["games"] if os.path.exists(TJ) else []
+# direcciones que ya existían (config/urls.json): el juego conserva su página aunque hoy no esté entre los 4.000 primeros
+UF = os.path.join(R, "config", "urls.json")          # {dirección: número del juego}, todas las que hemos usado
+urls_old = json.load(open(UF, encoding="utf-8")) if os.path.exists(UF) else {}
+T2 = os.path.join(SITE, "tienda2.json")
+_resto = TIENDA[4000:] + (json.load(open(T2, encoding="utf-8"))["games"] if os.path.exists(T2) else [])
+_ya = set(urls_old.values())
+SIGUEN = [g for g in _resto if str(g.get("sid") or g["id"]) in _ya][:1500]
 TIENDA = TIENDA[:4000]   # página para Google: todos los de consola y los más vendidos de PC (el resto, solo en el comparador)
 MAIN_IDS = {g["id"] for g in GAMES}
-GAMES = GAMES + TIENDA
+GAMES = GAMES + TIENDA + SIGUEN
 NOIDX = '<meta name="robots" content="noindex,follow">'
 UPDATED = datetime.datetime.fromisoformat(D["updated"].replace("Z", "+00:00"))
 TODAY = datetime.date.today()
@@ -36,6 +43,9 @@ STORES = {"steam": "Steam", "eneba": "Eneba", "instant": "Instant Gaming", "king
           "loaded": "Loaded", "gamivo": "Gamivo", "fanatical": "Fanatical", "g2a": "G2A"}
 PLATS = {"pc": ("PC", "Clave de Steam"), "xbox": ("Xbox", "Clave de Xbox"),
          "ps": ("PlayStation", "Código de PlayStation"), "switch": ("Switch", "Código de Nintendo eShop")}
+def kname(o):   # GOG, Rockstar, Microsoft Store... no son claves de Steam
+    pv = o.get("pv") or "PC"
+    return f"Clave de {pv}" if o.get("pf", "pc") == "pc" and pv != "PC" else PLATS[o.get("pf", "pc")][1]
 PF_ORDER = ["pc", "xbox", "ps", "switch"]
 REGION_OK = {"Global": True, "Europa": True, "Resto del mundo": False}
 
@@ -137,7 +147,7 @@ for g in GAMES:
             if ok and o.get("ed") == "Standard" and u: ld_offers.append(o)
         b = best(g, k)
         head = f'desde <b>{eur(b["p"])}</b> en {esc(STORES.get(b["s"], b["s"]))}' if b else "solo en otras regiones ahora mismo"
-        rows.append(f'<section class="pf"><h2>{PLATS[k][0]} <span>· {PLATS[k][1]} · {head}</span></h2><div class="tw"><table><thead><tr><th>Tienda</th><th>Edición</th><th>Región</th><th>Precio</th><th></th></tr></thead><tbody>{"".join(trs)}</tbody></table></div></section>')
+        rows.append(f'<section class="pf"><h2>{PLATS[k][0]} <span>· {esc(kname(b) if b else PLATS[k][1])} · {head}</span></h2><div class="tw"><table><thead><tr><th>Tienda</th><th>Edición</th><th>Región</th><th>Precio</th><th></th></tr></thead><tbody>{"".join(trs)}</tbody></table></div></section>')
     bpc = best(g, "pc") or next((best(g, k) for k in PF_ORDER if best(g, k)), None)
     nstores = len({o["s"] for o in offers(g)})
     if g.get("free"):
@@ -146,7 +156,7 @@ for g in GAMES:
     else:
         title = f"{g['n']}: precio más barato en {join_es(pnames)} | OfertaGG"
         desc = (f"Compara el precio de {g['n']} en {nstores} tienda{'s' if nstores != 1 else ''}. "
-                + (f"{PLATS[bpc.get('pf','pc')][1]} desde {eur(bpc['p'])} en {STORES.get(bpc['s'], bpc['s'])}. " if bpc else "")
+                + (f"{kname(bpc)} desde {eur(bpc['p'])} en {STORES.get(bpc['s'], bpc['s'])}. " if bpc else "")
                 + "Solo regiones que se activan en España.")
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "OfertaGG", "item": URL + "/"},
@@ -167,13 +177,13 @@ for g in GAMES:
     if g.get("rec"): facts.append(f"<li><b>Reseñas en Steam:</b> {g['rec']:,}".replace(",", ".") + "</li>")
     faq = []
     if bpc and not g.get("free"):
-        faq.append((f"¿Dónde es más barato {g['n']}?", f"Ahora mismo, la {PLATS[bpc.get('pf','pc')][1].lower()} más barata que se activa en España está en {STORES.get(bpc['s'], bpc['s'])} por {eur(bpc['p'])} (edición Standard, región {bpc.get('rg')}). Precios comprobados el {FECHA}."))
+        faq.append((f"¿Dónde es más barato {g['n']}?", f"Ahora mismo, la {kname(bpc)[0].lower() + kname(bpc)[1:]} más barata que se activa en España está en {STORES.get(bpc['s'], bpc['s'])} por {eur(bpc['p'])} (edición Standard, región {bpc.get('rg')}). Precios comprobados el {FECHA}."))
     faq.append((f"¿En qué plataformas puedo comprar {g['n']}?", f"En OfertaGG comparamos {g['n']} para {join_es(pnames)}."))
     faq.append(("¿Las claves funcionan en España?", "Las claves Global y Europa se activan en España. Las de «Resto del mundo» no: las marcamos en rojo y nunca las usamos como precio principal."))
     ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
     hero = ""
     if g.get("free"): hero = '<p class="big">Gratis para jugar</p>'
-    elif bpc: hero = f'<p class="big">{("<s>" + eur(bpc["was"]) + "</s> ") if is_deal(bpc) else ""}<b>desde {eur(bpc["p"])}</b></p><p class="mut">{PLATS[bpc.get("pf","pc")][1]} · {esc(STORES.get(bpc["s"], bpc["s"]))} · región {esc(bpc.get("rg"))}</p>'
+    elif bpc: hero = f'<p class="big">{("<s>" + eur(bpc["was"]) + "</s> ") if is_deal(bpc) else ""}<b>desde {eur(bpc["p"])}</b></p><p class="mut">{esc(kname(bpc))} · {esc(STORES.get(bpc["s"], bpc["s"]))} · región {esc(bpc.get("rg"))}</p>'
     body = f"""<nav class="crumbs"><a href="/">Inicio</a> › <a href="/juegos/">Juegos</a> › {esc(g['n'])}</nav>
 <article class="game"><img class="hdr" src="{esc(himg(g))}" alt="{esc(g['n'])}" width="460" height="215">
 <div><h1>{esc(g['n'])}: precio más barato</h1>{hero}
@@ -378,6 +388,31 @@ if PERS:
               + '<h2>Más ofertas</h2><p class="chips"><a href="/juegos-pc-menos-de-5-euros/">Juegos por menos de 5 €</a><a href="/tarjetas-regalo/">Tarjetas regalo</a><a href="/monedas/">Pavos y Robux</a><a href="/juegos-playstation-baratos/">PlayStation</a><a href="/claves-xbox-baratas/">Xbox</a><a href="/juegos-switch-baratos/">Switch</a></p>')
     for p in ("videos", "yt", "ig", "tt", "x", "fb"):
         page(f"/{p}/", "Los juegos de nuestros vídeos, al mejor precio | OfertaGG", f"Los juegos que salen en los vídeos de OfertaGG con su precio más barato hoy ({FECHA}).", cuerpo, None, himg(PERS[0][1][0]), canon=None if p == "videos" else "/videos/")
+
+# ---------- direcciones antiguas ----------
+# Si un juego cambia de nombre o pasa del catálogo a tener ficha propia, su dirección vieja lleva a la nueva (site/_redirects).
+gkey = lambda g: str(g.get("sid") or g["id"])
+by_key, now_slugs = {}, set(slugs.values())
+for g in GAMES: by_key.setdefault(gkey(g), slugs[g["id"]])
+manual = {}
+try: manual = json.load(open(os.path.join(R, "config", "anadir.json"), encoding="utf-8")).get("redirecciones", {})
+except (OSError, ValueError): pass
+def destino(s, k):
+    if s in manual: return manual[s] if manual[s] in now_slugs else None
+    if by_key.get(str(k)): return by_key[str(k)]
+    corto = re.sub(r"(-(eu|uk|pc|10|windows|cd|key))+-?$", "", s)      # "...-eu-pc-windows-cd-key"
+    corto = re.sub(r"-the$", "", corto)
+    if corto != s:
+        for x in [corto] + [corto + f for f in ("-the-complete-edition", "-the-definitive-edition", "-the-revolution")]:
+            if x in now_slugs: return x
+        base = re.sub(r"-(elite|master-assassin|complete|vault|ultimate|deluxe|gold|premium)-edition$", "", corto)
+        if base in now_slugs: return base
+    return None
+reds = sorted((s, d) for s, d in ((s, destino(s, k)) for s, k in urls_old.items() if s not in now_slugs) if d and d != s)
+open(os.path.join(SITE, "_redirects"), "w", encoding="utf-8").write("".join(f"/juego/{s}/ /juego/{d}/ 301\n" for s, d in reds[:1900]))   # Cloudflare admite 2.000
+urls_old.update({slugs[g["id"]]: gkey(g) for g in GAMES})
+json.dump(urls_old, open(UF, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"), sort_keys=True)
+print(f"Direcciones antiguas redirigidas: {len(reds)}")
 
 # ---------- CSS, sitemap y llms.txt ----------
 shutil.copyfile(os.path.join(R, "src", "seo.css"), os.path.join(SITE, "seo.css"))

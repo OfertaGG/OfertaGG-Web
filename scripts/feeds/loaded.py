@@ -19,7 +19,7 @@ Para probar con un archivo exportado desde Impact (TSV):
 import base64, csv, json, os, re, sys, time, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from kinguin import ROOT, EDITION, norm, close, clean_parens, build_aliases, english_names, log   # mismas reglas que Kinguin
+from kinguin import ROOT, cut_edition, norm, close, clean_parens, build_aliases, english_names, full_name, log   # mismas reglas que Kinguin
 import productos   # tarjetas regalo, monedas, suscripciones y mystery box
 
 OUT = os.path.join(ROOT, "feeds", "loaded.json")
@@ -38,7 +38,7 @@ SUFFIX = re.compile(r"\s+(PC|Mac|Steam|Xbox.*|PS4.*|PS5.*|PlayStation.*|Switch.*
 
 LAUNCHERS = {"ea app": "EA App", "origin": "EA App", "epic games launcher": "Epic Games", "epic games": "Epic Games", "gog": "GOG",
              "gog.com": "GOG", "ubisoft connect": "Ubisoft Connect", "uplay": "Ubisoft Connect", "rockstar games launcher": "Rockstar",
-             "battle.net": "Battle.net", "microsoft store": "Microsoft Store"}
+             "battle.net": "Battle.net", "microsoft store": "Microsoft Store", "windows": "Microsoft Store"}   # "Windows" = Minecraft y otros de Microsoft
 
 
 def platform_of(p):
@@ -47,6 +47,8 @@ def platform_of(p):
         return "pc", "PC"
     if p in LAUNCHERS:                       # juegos de PC que no son de Steam (EA, Epic, GOG, Ubisoft...)
         return "pc", LAUNCHERS[p]
+    if "xbox" not in p and re.search(r"windows|microsoft", p):
+        return "pc", "Microsoft Store"
     if "xbox" in p:
         if "one" in p and "series" in p:
             return "xbox", "Xbox One / Series X|S"
@@ -78,14 +80,7 @@ def region_of(r):
 def split_name(name):
     core = clean_parens(name)
     core = SUFFIX.sub("", core).strip(" -–:")
-    edition = "Standard"
-    m = EDITION.search(core)
-    if m:
-        edition = m.group(1).strip().title().replace("'S", "'s").replace("Goty", "GOTY")
-        core = core[:m.start()].strip(" :-–")
-        if edition.lower() in ("standard", "standard edition"):
-            edition = "Standard"
-    return core, edition
+    return cut_edition(core)
 
 
 def get(d, *keys):
@@ -165,7 +160,7 @@ def main():
 
     src = sys.argv[1] if len(sys.argv) > 1 else None
     items = items_from_file(src) if src else items_from_api()
-    best, prod_rows, cat_rows, n = {}, [], [], 0
+    best, prod_rows, cat_rows, n, otras, vistos = {}, [], [], 0, {}, {}
     for it in items:
         n += 1
         name = get(it, "Name")
@@ -186,6 +181,7 @@ def main():
             continue
         pf, pv = platform_of(get(it, "Text3"))
         if not pf:
+            otras[get(it, "Text3") or "(vacío)"] = otras.get(get(it, "Text3") or "(vacío)", 0) + 1
             continue
         cur = get(it, "Currency")
         if cur and cur.upper() != "EUR":
@@ -198,11 +194,15 @@ def main():
         if price <= 0 or not url:
             continue
         core, edition = split_name(name)
-        c = norm(core)
+        full = full_name(core, edition, by_name)      # "Sleeping Dogs" + "Definitive Edition" = el juego de la lista
+        c = full or norm(core)
+        if full:
+            edition = "Standard"
         a = by_name.get(c)
         if a is None:
-            hits = [h for h in by_name if close(c, h)]
-            a = by_name[hits[0]] if hits else None
+            if c not in vistos:                # el catálogo repite cada juego (inglés y español): se compara una sola vez
+                vistos[c] = next((by_name[h] for h in by_name if close(c, h)), None)
+            a = vistos[c]
         if a is None:
             rg = region_of(get(it, "Text1"))
             if rg in ("Europa", "Global") and core:
@@ -229,6 +229,7 @@ def main():
     json.dump(cat_rows, open(OUT_CAT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     log(f"Loaded: {len(cat_rows)} ofertas de juegos que aún no están en la web (catálogo de tiendas)")
     log(f"Loaded: {len(prod_rows)} ofertas de tarjetas, monedas y suscripciones")
+    log(f"Loaded: plataformas que no usamos: {otras}")
     per = {}
     for o in rows:
         per[o["platform"]] = per.get(o["platform"], 0) + 1

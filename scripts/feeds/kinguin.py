@@ -51,12 +51,16 @@ EDITION = re.compile(r"\b((?:digital |super |special |next level |vault |revolut
                      r"collector'?s|commander|all-star|legendary|standard|game of the year|goty|director'?s cut|enhanced|cross-gen|next level|vault|revolution|champions?|anniversary|year \d)"
                      r"(?: edition| bundle)?)$", re.I)
 # Códigos de región que Kinguin mete en el título
-REGION_TOKENS = (r"(?:EU/NA|EU|EMEA|NA|US|UK|CA|AU|NZ|DE|FR|IT|ES|PL|UA|TR|CN|JP|IN|KR|HK|BR|MX|AR|CO|CL|PE|ZA|SA|AE|"
+REGION_TOKENS = (r"(?:EU/NA|EU/UK|EU|EMEA|NA|US|UK|CA|AU|NZ|DE|FR|IT|ES|PL|UA|TR|CN|JP|IN|KR|HK|BR|MX|AR|CO|CL|PE|ZA|SA|AE|"
                  r"ASIA(?:/Oceania)?|SEA(?:/Oceania)?|LATAM(?:/RU/CIS)?|Latin America|South America|North America|"
                  r"European Union|RU/CIS|TR/RU/CIS/LATAM|CIS|RoW|ROW|MEA|Global|WW)")
 CUT_PLATFORM = re.compile(r"\s(?:PC\s+)?(?:Steam|XBOX|Xbox|PS4|PS5|PSN|PlayStation|Nintendo|Switch|Windows 10|EA App|Origin|Epic Games|GOG(?:\.com)?|"
                           r"Ubisoft(?: Connect)?|Uplay|Rockstar(?: Games)?|Battle\.net|Microsoft Store|MS Store)\b.*$")
-BAD_WORDS = re.compile(r"Account|Access|Gift|Altergift|VPN|Bundle|Pack\b|\bDLC\b(?!.*Pre-Order)|Season Pass|Upgrade|Currency|Points|"
+# "... PC Windows CD Key", "... EU PC CD Key", "... for Windows + Launcher": fuera del nombre (si no, el juego sale suelto con un nombre raro)
+CUT_KEY = re.compile(r"\s(?:for\s+)?(?:(?:PC|Windows|10|11|10/11|\+|/|Launcher)\s+)+(?:CD\s+)?Key\b.*$")
+CUT_FOR = re.compile(r"\s+for\s+(?:PC|Windows)\b.*$")
+# "Minecraft for Windows 10" es la versión antigua solo Bedrock (no es la "Java & Bedrock" que se compra hoy); Żabka = promo de un súper polaco
+BAD_WORDS = re.compile(r"^Minecraft (?:for )?Windows 10|Żabka|for Mac\b|Account|Access|Gift|Altergift|VPN|Bundle|Pack\b|\bDLC\b(?!.*Pre-Order)|Season Pass|Upgrade|Currency|Points|"
                        r"Coins|Credits|Subscription|Membership|Mystery|Random", re.I)
 
 
@@ -158,7 +162,7 @@ def english_names(ids):
 def region_of(title, rg):
     """Global / Europa / Resto del mundo. Ante la duda, 'Resto del mundo' (no se recomienda en España)."""
     t = " " + re.sub(r"\(.*?\)", " ", title) + " "
-    if re.search(r" (EU|EU/NA|EMEA|European Union) ", t):
+    if re.search(r" (EU|EU/NA|EU/UK|EMEA|European Union) ", t):
         return "Europa"
     if re.search(r" " + REGION_TOKENS + r" ", t):
         return "Global" if re.search(r" (Global|WW) ", t) else "Resto del mundo"
@@ -170,23 +174,34 @@ def region_of(title, rg):
     return "Resto del mundo"
 
 
+def cut_edition(core):
+    """Separa la edición del nombre: 'Hades Deluxe Edition' -> ('Hades', 'Deluxe Edition')"""
+    m = EDITION.search(core)
+    if not m:
+        return core, "Standard"
+    name, edition = core[:m.start()].strip(" :-–"), m.group(1).strip()
+    if re.search(r"\bthe$", name, re.I):
+        if not re.search(r" (?:edition|cut)$", edition, re.I):      # "Homefront: The Revolution" es el nombre entero
+            return core, "Standard"
+        name = name[:-3].strip(" :-–")                              # "... Trilogy - The Definitive Edition"
+    if not name:
+        return core, "Standard"
+    edition = edition.title().replace("'S", "'s").replace("Goty", "GOTY")
+    return name, "Standard" if edition.lower() in ("standard", "standard edition") else edition
+
+
 def split_title(title):
     """'Resident Evil Village Gold Edition EU XBOX One CD Key' -> ('Resident Evil Village', 'Gold Edition')"""
     core = clean_parens(title)
+    core = CUT_KEY.sub("", core)
     core = CUT_PLATFORM.sub("", core)
+    core = CUT_FOR.sub("", core)
     core = re.sub(r"\s+PRE-ORDER\b", "", core, flags=re.I)
     core = re.sub(r"\s+\+\s*Pre-Order Bonus.*$", "", core, flags=re.I)
     core = re.sub(r"\s+v\d+\b", "", core)
     for _ in range(2):
         core = re.sub(r"\s+" + REGION_TOKENS + r"$", "", core).strip()
-    edition = "Standard"
-    m = EDITION.search(core)
-    if m:
-        edition = m.group(1).strip().title().replace("'S", "'s").replace("Goty", "GOTY")
-        core = core[:m.start()].strip(" :-–")
-        if edition.lower() in ("standard", "standard edition"):
-            edition = "Standard"
-    return core, edition
+    return cut_edition(core)
 
 
 ROMAN = {"i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xv", "xvi"}
@@ -205,10 +220,15 @@ def nums(s):
 def close(c, n):
     if c == n:
         return True
+    if 2 * min(len(c), len(n)) < 0.92 * (len(c) + len(n)):     # largos muy distintos: imposible que se parezcan (ahorra casi todo el tiempo)
+        return False
     diff = set(c.split()) ^ set(n.split())
     if any(re.search(r"\d", t) for t in diff):      # "Operator" no es "Operator8", "Dark Souls II" no es "III"
         return False
-    return nums(c) == nums(n) and difflib.SequenceMatcher(None, c, n).ratio() >= 0.92
+    if nums(c) != nums(n):
+        return False
+    sm = difflib.SequenceMatcher(None, c, n)
+    return sm.quick_ratio() >= 0.92 and sm.ratio() >= 0.92
 
 
 def same_game(core, names):
@@ -216,6 +236,14 @@ def same_game(core, names):
     o algo con otro nombre. El año se ignora ('Resident Evil 4 (2023)' = 'Resident Evil 4')."""
     c = norm(core)
     return any(close(c, n) or close(no_years(c), no_years(n)) for n in names)
+
+
+def full_name(core, edition, names):
+    """¿La edición es parte del nombre del juego de la lista? 'Sleeping Dogs' + 'Definitive Edition' = 'Sleeping Dogs: Definitive Edition'.
+    names = conjunto o diccionario de nombres conocidos. Devuelve el nombre completo o None."""
+    if edition == "Standard":
+        return None
+    return next((k for k in (norm(f"{core} {edition}"), norm(f"{core} the {edition}")) if k in names), None)
 
 
 def with_ref(link):
@@ -244,11 +272,13 @@ def read_product(el):
 def read_item(el):
     """Datos básicos de un producto, o None si no es una clave de juego para PC/consola."""
     plat = (el.findtext(G + "platform") or "").strip()
+    title = (el.findtext("title") or "").strip()
+    if plat == "Other" and re.search(r"\bWindows\b.*\bKey\b", title):   # claves de la tienda de Windows que Kinguin deja en "Other"
+        plat = "MS Store (PC)"
     if plat not in PLATFORMS:
         return None
     if (el.findtext(G + "product_type") or "") not in ("GAME", "PREORDER"):
         return None
-    title = (el.findtext("title") or "").strip()
     if "Key" not in title or BAD_WORDS.search(title):
         return None
     if (el.findtext(G + "availability") or "") != "in stock":
@@ -328,10 +358,15 @@ def main():
 
     offers = []
     for it in pc_items:
-        if same_game(it["core"], aliases[it["sid"]]):
+        if full_name(it["core"], it["edition"], aliases[it["sid"]]):
+            offers.append((it["sid"], dict(it, edition="Standard")))
+        elif same_game(it["core"], aliases[it["sid"]]):
             offers.append((it["sid"], it))
     for it in console_items:
-        a = it["sid"] if it["sid"] in idset else by_name.get(norm(it["core"]))
+        full = full_name(it["core"], it["edition"], by_name)
+        if full:
+            it = dict(it, edition="Standard")
+        a = it["sid"] if it["sid"] in idset else by_name.get(full or norm(it["core"]))
         if a is None and not (it["pf"] == "pc" and it["pv"] == "PC"):   # claves de Steam sin número: solo nombre exacto
             c = norm(it["core"])
             hit = [h for h in difflib.get_close_matches(c, by_name.keys(), n=3, cutoff=0.92) if close(c, h)]

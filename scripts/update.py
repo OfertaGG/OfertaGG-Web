@@ -348,7 +348,7 @@ def build_catalog(main_games):
         m = re.match(r"^(.+?)\s*[-:–]?\s+((?:(?:Superstar|Deluxe|Ultimate|Gold|Premium|Complete|Definitive|Special|Digital|Legendary|Legend|Champions?|"
                      r"Collector'?s|Anniversary|Enhanced|Launch|Day One|Cross-Gen|Vault|Eclipse|Silver|Platinum|Royal|Super|Season|Year One|"
                      r"Game of the Year|GOTY|Standard|Pro|Plus|Founder'?s|Hero|Elite|Master|Mamba|Kobe|All-Star|Next Level)\s+){1,2}Edition)$", r["name"], re.I)
-        if m and len(m.group(1)) > 2:
+        if m and len(m.group(1)) > 2 and not re.search(r"\bthe$", m.group(1).strip(" -:–"), re.I):
             r["name"], r["edition"] = m.group(1).strip(" -:–"), m.group(2).strip().title()
         core, ed = split_title(r["name"])
         if ed != "Standard" and core:
