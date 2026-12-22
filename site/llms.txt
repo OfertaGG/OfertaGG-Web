@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch), tarjetas regalo (PSN, Xbox, Nintendo eShop, Steam), pavos de Fortnite y otras monedas, y suscripciones (Game Pass, PS Plus). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 22 de diciembre de 2026. 5400 juegos y 302 tarjetas regalo, monedas, suscripciones y mystery box.
+Precios comprobados el 22 de diciembre de 2026. 5484 juegos y 303 tarjetas regalo, monedas, suscripciones y mystery box.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -44,7 +44,6 @@ Precios comprobados el 22 de diciembre de 2026. 5400 juegos y 302 tarjetas regal
 - [Apex Coins baratos · precios de hoy](https://ofertagg.com/monedas/apex-coins/)
 - [Pavos (V-Bucks), Robux y monedas de juegos baratas](https://ofertagg.com/monedas/)
 - [Xbox Game Pass baratos · precios de hoy](https://ofertagg.com/suscripciones/xbox-game-pass/)
-- [PlayStation Plus baratos · precios de hoy](https://ofertagg.com/suscripciones/playstation-plus/)
 - [Nintendo Switch Online baratos · precios de hoy](https://ofertagg.com/suscripciones/nintendo-switch-online/)
 - [EA Play baratos · precios de hoy](https://ofertagg.com/suscripciones/ea-play/)
 - [World of Warcraft · tiempo de juego baratos · precios de hoy](https://ofertagg.com/suscripciones/world-of-warcraft-tiempo-de-juego/)
@@ -82,8 +81,8 @@ Precios comprobados el 22 de diciembre de 2026. 5400 juegos y 302 tarjetas regal
 - [Garry's Mod](https://ofertagg.com/juego/garry-s-mod/): desde 4,99 € en Steam
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
 - [Stardew Valley](https://ofertagg.com/juego/stardew-valley/): desde 8,39 € en Steam
-- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 12,57 € en Kinguin
-- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 33,20 € en Kinguin
+- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 13,06 € en Kinguin
+- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 32,99 € en Kinguin
 - [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 13,21 € en Kinguin
 - [HELLDIVERS™ 2](https://ofertagg.com/juego/helldiverstm-2/): desde 21,59 € en Loaded
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 29,99 € en Loaded
@@ -97,7 +96,7 @@ Precios comprobados el 22 de diciembre de 2026. 5400 juegos y 302 tarjetas regal
 - [Minecraft](https://ofertagg.com/juego/minecraft/): desde 11,99 € en Loaded
 - [ARK: Survival Evolved](https://ofertagg.com/juego/ark-survival-evolved/): desde 9,76 € en Steam
 - [The Forest](https://ofertagg.com/juego/the-forest/): desde 3,19 € en Steam
-- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 7,39 € en Steam
+- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 7,29 € en Kinguin
 - [Valheim](https://ofertagg.com/juego/valheim/): desde 17,99 € en Loaded
 - [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 0,94 € en Steam
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 4,94 € en Steam

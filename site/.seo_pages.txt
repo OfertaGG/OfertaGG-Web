@@ -36,7 +36,6 @@ monedas/league-of-legends-rp
 monedas/apex-coins
 monedas
 suscripciones/xbox-game-pass
-suscripciones/playstation-plus
 suscripciones/nintendo-switch-online
 suscripciones/ea-play
 suscripciones/world-of-warcraft-tiempo-de-juego
