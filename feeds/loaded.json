@@ -642,8 +642,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
-"price": 3.79,
-"was": 3.79,
+"price": 3.69,
+"was": 3.69,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ST13883WW&u=https%3A%2F%2Fwww.loaded.com%2Falan-wake-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -2868,6 +2868,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DBDSPEDXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdead-by-daylight-xbox-one-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 387990,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 19.19,
+"was": 19.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SCPMCPC&u=https%3A%2F%2Fwww.loaded.com%2Fscrap-mechanic-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 389730,
 "store": "loaded",
 "platform": "pc",
@@ -3546,8 +3558,8 @@
 "version": "PC",
 "edition": "Standard",
 "region": "Global",
-"price": 4.99,
-"was": 4.99,
+"price": 5.39,
+"was": 5.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BAYONETPC&u=https%3A%2F%2Fwww.loaded.com%2Fbayonetta-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -4814,6 +4826,18 @@
 {
 "appid": 633230,
 "store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Ultimate Edition",
+"region": "Global",
+"price": 15.79,
+"was": 15.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=NABOSSUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fnaruto-to-boruto-shinobi-striker-ultimate-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 633230,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox One / Series X|S",
 "edition": "Standard",
@@ -4846,6 +4870,18 @@
 "was": 7.99,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BATTTECPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattletech-pc-steam-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 641990,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Game Of The Year Edition",
+"region": "Global",
+"price": 4.79,
+"was": 4.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ESC2GOTYPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-escapists-2-game-of-the-year-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 641990,
@@ -5428,18 +5464,6 @@
 "store": "loaded",
 "platform": "pc",
 "version": "PC",
-"edition": "Deluxe",
-"region": "Global",
-"price": 7.99,
-"was": 7.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SCARNEUDPC&u=https%3A%2F%2Fwww.loaded.com%2Fscarlet-nexus-deluxe-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 775500,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
 "edition": "Standard",
 "region": "Global",
 "price": 5.99,
@@ -6000,18 +6024,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 871980,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox One / Series X|S",
-"edition": "Standard",
-"region": "Europa",
-"price": 6.79,
-"was": 6.79,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSVXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 881020,
 "store": "loaded",
 "platform": "pc",
@@ -6166,18 +6178,6 @@
 "was": 7.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCR3ASCLIRES_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-creed-iii-remastered-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 916440,
-"store": "loaded",
-"platform": "pc",
-"version": "Ubisoft Connect",
-"edition": "Standard",
-"region": "Europa",
-"price": 11.19,
-"was": 11.19,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ANN1800PC&u=https%3A%2F%2Fwww.loaded.com%2Fanno-1800-pc-uplay-cd-key%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 920210,
@@ -8858,6 +8858,18 @@
 {
 "appid": 1364780,
 "store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 11.19,
+"was": 11.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SRTFT6PC&u=https%3A%2F%2Fwww.loaded.com%2Fstreet-fighter-6-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1364780,
+"store": "loaded",
 "platform": "xbox",
 "version": "Xbox Series X|S",
 "edition": "Standard",
@@ -8904,6 +8916,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=JJBAASBPC&u=https%3A%2F%2Fwww.loaded.com%2Fjojo-s-bizarre-adventure-all-star-battle-r-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1372110,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Ultimate Edition",
+"region": "Global",
+"price": 23.39,
+"was": 23.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=JOBADASBRUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fjojo-s-bizarre-adventure-all-star-battle-r-ultimate-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1382070,
 "store": "loaded",
 "platform": "pc",
@@ -8926,6 +8950,18 @@
 "was": 13.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=GUGESTRPC&u=https%3A%2F%2Fwww.loaded.com%2Fguilty-gear-strive-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1384160,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox Play Anywhere",
+"edition": "Standard",
+"region": "Europa",
+"price": 15.59,
+"was": 15.59,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=GGSXOXSPX_EU&u=https%3A%2F%2Fwww.loaded.com%2Fguilty-gear-strive-xbox-one-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1385380,
@@ -9720,6 +9756,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TQEEYXO_WW&u=https%3A%2F%2Fwww.loaded.com%2Fthe-quarry-xbox-one-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1577120,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 6.79,
+"was": 6.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TQEEYXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fthe-quarry-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1583230,
 "store": "loaded",
 "platform": "pc",
@@ -10294,6 +10342,18 @@
 "was": 7.69,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=VCNPSPC&u=https%3A%2F%2Fwww.loaded.com%2Fvolcano-princess-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 1672810,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 11.79,
+"was": 11.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MIOPC&u=https%3A%2F%2Fwww.loaded.com%2Fmio-memories-in-orbit-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1677280,
@@ -11304,6 +11364,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SPRRBTWRSYUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fsuper-robot-wars-y-ultimate-edition-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1911610,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 12.49,
+"was": 12.49,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WNDBLNPC&u=https%3A%2F%2Fwww.loaded.com%2Fwindblown-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1912410,
 "store": "loaded",
 "platform": "xbox",
@@ -12036,6 +12108,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CRNSTNDAWNDPC&u=https%3A%2F%2Fwww.loaded.com%2Fcronos-the-new-dawn-deluxe-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 2101960,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 17.39,
+"was": 17.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=CRNSTNDAWNPC&u=https%3A%2F%2Fwww.loaded.com%2Fcronos-the-new-dawn-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 2104890,
 "store": "loaded",
 "platform": "pc",
@@ -12490,18 +12574,6 @@
 "was": 30.49,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCVCEXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-valhalla-complete-edition-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 2208920,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox One / Series X|S",
-"edition": "Standard",
-"region": "Europa",
-"price": 10.69,
-"was": 10.69,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ASCRVALXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-valhalla-xbox-one-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2215200,
@@ -13512,18 +13584,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ARKSAXPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fark-survival-ascended-xbox-series-x-s-pc-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 2401970,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Europa",
-"price": 18.59,
-"was": 18.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=ATYICMPC&u=https%3A%2F%2Fwww.loaded.com%2Face-attorney-investigations-collection-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 2407270,
 "store": "loaded",
 "platform": "pc",
@@ -13546,6 +13606,18 @@
 "was": 16.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AILIMITPC&u=https%3A%2F%2Fwww.loaded.com%2Fai-limit-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2414270,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 14.39,
+"was": 14.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SUNDRFLKPC&u=https%3A%2F%2Fwww.loaded.com%2Fsunderfolk-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2414270,
@@ -14026,30 +14098,6 @@
 "was": 10.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DNSHATKPC&u=https%3A%2F%2Fwww.loaded.com%2Fdenshattack-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 2527390,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Digital Deluxe",
-"region": "Europa",
-"price": 27.09,
-"was": 27.09,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DDRDRDDTPC&u=https%3A%2F%2Fwww.loaded.com%2Fdead-rising-deluxe-remaster-digital-deluxe-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 2527390,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Europa",
-"price": 19.19,
-"was": 19.19,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DDRDRTPC&u=https%3A%2F%2Fwww.loaded.com%2Fdead-rising-deluxe-remaster-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2527500,
@@ -15954,8 +16002,8 @@
 "version": "PC",
 "edition": "Deluxe Edition",
 "region": "Europa",
-"price": 28.89,
-"was": 28.89,
+"price": 35.89,
+"was": 35.89,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PRGMTPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fpragmata-deluxe-edition-pc-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
@@ -16294,6 +16342,18 @@
 "was": 27.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WWE26XS&u=https%3A%2F%2Fwww.loaded.com%2Fwwe-2k26-xbox-series-x-s%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 3717330,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Europa",
+"price": 9.19,
+"was": 9.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=YKM25PC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fyakuza-kiwami-pc-2025-steam-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 3717330,
@@ -17038,18 +17098,6 @@
 "was": 34.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FTBM27PC&u=https%3A%2F%2Fwww.loaded.com%2Ffootball-manager-27-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 4570720,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Deluxe Edition",
-"region": "Global",
-"price": 18.59,
-"was": 18.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DSADEPC&u=https%3A%2F%2Fwww.loaded.com%2Fdragonsword-awakening-deluxe-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 4570720,

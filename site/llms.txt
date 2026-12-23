@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch), tarjetas regalo (PSN, Xbox, Nintendo eShop, Steam), pavos de Fortnite y otras monedas, y suscripciones (Game Pass, PS Plus). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 23 de diciembre de 2026. 5575 juegos y 302 tarjetas regalo, monedas, suscripciones y mystery box.
+Precios comprobados el 23 de diciembre de 2026. 5671 juegos y 297 tarjetas regalo, monedas, suscripciones y mystery box.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -81,9 +81,9 @@ Precios comprobados el 23 de diciembre de 2026. 5575 juegos y 302 tarjetas regal
 - [Garry's Mod](https://ofertagg.com/juego/garry-s-mod/): desde 4,99 € en Steam
 - [Cyberpunk 2077](https://ofertagg.com/juego/cyberpunk-2077/): desde 17,99 € en Steam
 - [Stardew Valley](https://ofertagg.com/juego/stardew-valley/): desde 8,39 € en Steam
-- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 13,06 € en Kinguin
-- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 32,97 € en Kinguin
-- [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 13,21 € en Kinguin
+- [Red Dead Redemption 2](https://ofertagg.com/juego/red-dead-redemption-2/): desde 12,68 € en Kinguin
+- [Black Myth: Wukong](https://ofertagg.com/juego/black-myth-wukong/): desde 32,60 € en Kinguin
+- [The Witcher 3: Wild Hunt — Remastered](https://ofertagg.com/juego/the-witcher-3-wild-hunt-remastered/): desde 13,18 € en Kinguin
 - [HELLDIVERS™ 2](https://ofertagg.com/juego/helldiverstm-2/): desde 21,59 € en Loaded
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 29,99 € en Loaded
 - [Left 4 Dead 2](https://ofertagg.com/juego/left-4-dead-2/): desde 1,93 € en Steam
