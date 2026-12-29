@@ -18,6 +18,19 @@
 "cat": "tarjetas",
 "store": "loaded",
 "country": "ES",
+"price": 47.49,
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PSN50EURES&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-network-psn-card-50-eur-spain%3F__currency%3Deur&intsrc=APIG_12138",
+"title": "PLAYSTATION STORE GIFT CARD - 50 EUR (Spain)",
+"img": "https://cdn.loaded.com/500x706/media/catalog/product/5/0/50_eur_spain.jpg",
+"val": 50.0,
+"unit": "€",
+"pf": "ps"
+},
+{
+"brand": "psn",
+"cat": "tarjetas",
+"store": "loaded",
+"country": "ES",
 "price": 191.99,
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PSN200EURES&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-store-gift-card-200-eur-spain%3F__currency%3Deur&intsrc=APIG_12138",
 "title": "PlayStation Store Gift Card - 200 EUR (Spain)",
@@ -65,19 +78,6 @@
 "val": 5.0,
 "unit": "€",
 "pf": "xbox"
-},
-{
-"brand": "psn",
-"cat": "tarjetas",
-"store": "loaded",
-"country": "ES",
-"price": 47.49,
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PSN50EURES&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-network-psn-card-50-eur-spain%3F__currency%3Deur&intsrc=APIG_12138",
-"title": "PLAYSTATION STORE GIFT CARD - 50 EUR (Spain)",
-"img": "https://cdn.loaded.com/500x706/media/catalog/product/5/0/50_eur_spain.jpg",
-"val": 50.0,
-"unit": "€",
-"pf": "ps"
 },
 {
 "brand": "xbox",
@@ -392,20 +392,6 @@
 "cat": "suscripciones",
 "store": "loaded",
 "country": "EU",
-"price": 13.19,
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=1MXBGPUNS_EU&u=https%3A%2F%2Fwww.loaded.com%2F1-month-xbox-game-pass-ultimate-non-stackable-xbox-one-pc-eu%3F__currency%3Deur&intsrc=APIG_12138",
-"title": "1 Month Xbox Game Pass Ultimate Xbox One/Xbox Series X|S/PC (EU) (Non-Stackable)",
-"img": "https://cdn.loaded.com/500x706/media/catalog/product/g/p/gpu_1m_nonstackabe.png",
-"val": 1,
-"unit": "meses",
-"plan": "Ultimate",
-"pf": "xbox"
-},
-{
-"brand": "gamepass",
-"cat": "suscripciones",
-"store": "loaded",
-"country": "EU",
 "price": 43.19,
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=3MXGPUXOEU&u=https%3A%2F%2Fwww.loaded.com%2F3-month-xbox-game-pass-ultimate-xbox-one-pc-eu%3F__currency%3Deur&intsrc=APIG_12138",
 "title": "3 Month Xbox Game Pass Ultimate Xbox One / PC (EU & UK)",
@@ -416,17 +402,18 @@
 "pf": "xbox"
 },
 {
-"brand": "eshop",
-"cat": "tarjetas",
+"brand": "gamepass",
+"cat": "suscripciones",
 "store": "loaded",
 "country": "EU",
-"price": 47.99,
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=NINESC50EUR&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-50-eur%3F__currency%3Deur&intsrc=APIG_12138",
-"title": "Nintendo eShop Gift Card - 50 EUR",
-"img": "https://cdn.loaded.com/500x706/media/catalog/product/n/i/nintendo_eshop_card_-_50_eur.png",
-"val": 50.0,
-"unit": "€",
-"pf": "switch"
+"price": 13.19,
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=1MXBGPUNS_EU&u=https%3A%2F%2Fwww.loaded.com%2F1-month-xbox-game-pass-ultimate-non-stackable-xbox-one-pc-eu%3F__currency%3Deur&intsrc=APIG_12138",
+"title": "1 Month Xbox Game Pass Ultimate Xbox One/Xbox Series X|S/PC (EU) (Non-Stackable)",
+"img": "https://cdn.loaded.com/500x706/media/catalog/product/g/p/gpu_1m_nonstackabe.png",
+"val": 1,
+"unit": "meses",
+"plan": "Ultimate",
+"pf": "xbox"
 },
 {
 "brand": "nso",
@@ -613,19 +600,6 @@
 "unit": "meses",
 "plan": "Ultimate",
 "pf": "xbox"
-},
-{
-"brand": "eshop",
-"cat": "tarjetas",
-"store": "loaded",
-"country": "EU",
-"price": 47.99,
-"url": "https://go.loaded.com/c/7957250/1626228/18216?prodsku=NINESC50EUR&u=https%3A%2F%2Fwww.loaded.com%2Fes_es%2Fnintendo-eshop-card-50-eur%3F__currency%3Deur&intsrc=APIG_12163",
-"title": "Tarjeta Nintendo eShop - 50 EUR",
-"img": "https://cdn.loaded.com/500x706/media/catalog/product/n/i/nintendo_eshop_card_-_50_eur.png",
-"val": 50.0,
-"unit": "€",
-"pf": "switch"
 },
 {
 "brand": "valorant",
