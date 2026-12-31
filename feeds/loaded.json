@@ -456,18 +456,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=5026555058377&u=https%3A%2F%2Fwww.loaded.com%2Fborderlands-2-pc%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 55150,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 5.59,
-"was": 5.59,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=WH40000SMAEPC&u=https%3A%2F%2Fwww.loaded.com%2Fwarhammer-40-000-space-marine-anniversary-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 55230,
 "store": "loaded",
 "platform": "pc",
@@ -6060,6 +6048,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 871980,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox One / Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 6.79,
+"was": 6.79,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DGMSVXO_EU&u=https%3A%2F%2Fwww.loaded.com%2Fdigimon-survive-xbox-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 881020,
 "store": "loaded",
 "platform": "pc",
@@ -6900,6 +6900,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FFTYTCTIVAPC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-tactics-the-ivalice-chronicles-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 1004640,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 30.49,
+"was": 30.49,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=FFTTICXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-tactics-the-ivalice-chronicles-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 1020790,
 "store": "loaded",
 "platform": "pc",
@@ -7152,18 +7164,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BDGT3XS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fbaldurs-gate-3-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 1088850,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox One / Series X|S",
-"edition": "Standard",
-"region": "Europa",
-"price": 10.79,
-"was": 10.79,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MGOGXOXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmarvel-s-guardians-of-the-galaxy-xbox-one-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 1089090,
 "store": "loaded",
 "platform": "pc",
@@ -7378,18 +7378,6 @@
 "was": 8.59,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PSN4GPC_EU&u=https%3A%2F%2Fwww.loaded.com%2Fpersona-4-golden-pc-eu-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1113000,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 8.99,
-"was": 8.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=PSN4GPC&u=https%3A%2F%2Fwww.loaded.com%2Fpersona-4-golden-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1113120,
@@ -7738,18 +7726,6 @@
 "was": 19.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DNAKNGPC&u=https%3A%2F%2Fwww.loaded.com%2Fdune-awakening-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 1172710,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Ultimate Edition",
-"region": "Global",
-"price": 47.99,
-"was": 47.99,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=DNAKNGUEPC&u=https%3A%2F%2Fwww.loaded.com%2Fdune-awakening-ultimate-edition-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 1174180,
@@ -9972,18 +9948,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TQEEYXO_WW&u=https%3A%2F%2Fwww.loaded.com%2Fthe-quarry-xbox-one-ww%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 1577120,
-"store": "loaded",
-"platform": "xbox",
-"version": "Xbox Series X|S",
-"edition": "Standard",
-"region": "Europa",
-"price": 6.79,
-"was": 6.79,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=TQEEYXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fthe-quarry-xbox-series-x-s-eu%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 1583230,
 "store": "loaded",
 "platform": "pc",
@@ -11832,18 +11796,6 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MAFIATOCXS&u=https%3A%2F%2Fwww.loaded.com%2Fmafia-the-old-country-xbox-series-x-s%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
-"appid": 1942280,
-"store": "loaded",
-"platform": "pc",
-"version": "PC",
-"edition": "Standard",
-"region": "Global",
-"price": 2.49,
-"was": 2.49,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BROTATOPC&u=https%3A%2F%2Fwww.loaded.com%2Fbrotato-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
 "appid": 1943950,
 "store": "loaded",
 "platform": "pc",
@@ -12442,6 +12394,18 @@
 "was": 5.39,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=BPHM2PC&u=https%3A%2F%2Fwww.loaded.com%2Fblasphemous-2-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2116120,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 14.39,
+"was": 14.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=INRDRPC&u=https%3A%2F%2Fwww.loaded.com%2Fincursion-red-river-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2124490,
@@ -13930,6 +13894,18 @@
 "was": 16.79,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=AILIMITPC&u=https%3A%2F%2Fwww.loaded.com%2Fai-limit-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
+"appid": 2414270,
+"store": "loaded",
+"platform": "pc",
+"version": "PC",
+"edition": "Standard",
+"region": "Global",
+"price": 14.39,
+"was": 14.39,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SUNDRFLKPC&u=https%3A%2F%2Fwww.loaded.com%2Fsunderfolk-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 2414270,
@@ -16032,6 +16008,18 @@
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRTHNPC&u=https%3A%2F%2Fwww.loaded.com%2Fmarathon-pc-steam%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
+"appid": 3065800,
+"store": "loaded",
+"platform": "xbox",
+"version": "Xbox Series X|S",
+"edition": "Standard",
+"region": "Europa",
+"price": 17.19,
+"was": 17.19,
+"ends": "",
+"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=MRTNXS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fmarathon-xbox-series-xs-eu%3F__currency%3Deur&intsrc=APIG_12138"
+},
+{
 "appid": 3079210,
 "store": "loaded",
 "platform": "pc",
@@ -17710,18 +17698,6 @@
 "was": 55.19,
 "ends": "",
 "url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=LGISMNSN3S&u=https%3A%2F%2Fwww.loaded.com%2Fluigis-mansion-3-switch%3F__currency%3Deur&intsrc=APIG_12138"
-},
-{
-"appid": 90000013,
-"store": "loaded",
-"platform": "switch",
-"version": "Switch",
-"edition": "Standard",
-"region": "Europa",
-"price": 55.19,
-"was": 55.19,
-"ends": "",
-"url": "https://go.loaded.com/c/7957250/1625375/18216?prodsku=SPMPJS_EU&u=https%3A%2F%2Fwww.loaded.com%2Fsuper-mario-party-jamboree-switch-eu%3F__currency%3Deur&intsrc=APIG_12138"
 },
 {
 "appid": 90000014,
