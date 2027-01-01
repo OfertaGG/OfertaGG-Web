@@ -2,7 +2,7 @@
 
 > Comparador de precios de claves de videojuegos en español (PC/Steam, Xbox, PlayStation y Switch), tarjetas regalo (PSN, Xbox, Nintendo eShop, Steam), pavos de Fortnite y otras monedas, y suscripciones (Game Pass, PS Plus). Compara Steam con tiendas de claves como Kinguin y solo usa como precio principal regiones que se activan en España (Global y Europa). Eslogan: «El mismo juego. Menos dinero.»
 
-Precios comprobados el 1 de enero de 2027. 5763 juegos y 253 tarjetas regalo, monedas, suscripciones y mystery box.
+Precios comprobados el 1 de enero de 2027. 5762 juegos y 253 tarjetas regalo, monedas, suscripciones y mystery box.
 
 ## Páginas
 - [Todos los juegos](https://ofertagg.com/juegos/)
@@ -44,7 +44,6 @@ Precios comprobados el 1 de enero de 2027. 5763 juegos y 253 tarjetas regalo, mo
 - [Apex Coins baratos · precios de hoy](https://ofertagg.com/monedas/apex-coins/)
 - [Pavos (V-Bucks), Robux y monedas de juegos baratas](https://ofertagg.com/monedas/)
 - [Xbox Game Pass baratos · precios de hoy](https://ofertagg.com/suscripciones/xbox-game-pass/)
-- [PlayStation Plus baratos · precios de hoy](https://ofertagg.com/suscripciones/playstation-plus/)
 - [Nintendo Switch Online baratos · precios de hoy](https://ofertagg.com/suscripciones/nintendo-switch-online/)
 - [EA Play baratos · precios de hoy](https://ofertagg.com/suscripciones/ea-play/)
 - [World of Warcraft · tiempo de juego baratos · precios de hoy](https://ofertagg.com/suscripciones/world-of-warcraft-tiempo-de-juego/)
@@ -89,7 +88,7 @@ Precios comprobados el 1 de enero de 2027. 5763 juegos y 253 tarjetas regalo, mo
 - [ELDEN RING](https://ofertagg.com/juego/elden-ring/): desde 30,19 € en Loaded
 - [Left 4 Dead 2](https://ofertagg.com/juego/left-4-dead-2/): desde 1,93 € en Steam
 - [Euro Truck Simulator 2](https://ofertagg.com/juego/euro-truck-simulator-2/): desde 4,99 € en Steam
-- [Baldur's Gate 3](https://ofertagg.com/juego/baldur-s-gate-3/): desde 37,21 € en Kinguin
+- [Baldur's Gate 3](https://ofertagg.com/juego/baldur-s-gate-3/): desde 37,27 € en Kinguin
 - [Dead by Daylight](https://ofertagg.com/juego/dead-by-daylight/): desde 6,16 € en Kinguin
 - [Phasmophobia](https://ofertagg.com/juego/phasmophobia/): desde 13,29 € en Steam
 - [Among Us](https://ofertagg.com/juego/among-us/): desde 2,39 € en Loaded
@@ -97,7 +96,7 @@ Precios comprobados el 1 de enero de 2027. 5763 juegos y 253 tarjetas regalo, mo
 - [Minecraft](https://ofertagg.com/juego/minecraft/): desde 12,09 € en Loaded
 - [ARK: Survival Evolved](https://ofertagg.com/juego/ark-survival-evolved/): desde 9,76 € en Steam
 - [The Forest](https://ofertagg.com/juego/the-forest/): desde 3,19 € en Steam
-- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 6,69 € en Kinguin
+- [Hollow Knight](https://ofertagg.com/juego/hollow-knight/): desde 6,90 € en Kinguin
 - [Valheim](https://ofertagg.com/juego/valheim/): desde 18,09 € en Loaded
 - [PAYDAY 2](https://ofertagg.com/juego/payday-2/): desde 0,94 € en Steam
 - [The Binding of Isaac: Rebirth](https://ofertagg.com/juego/the-binding-of-isaac-rebirth/): desde 4,94 € en Steam
